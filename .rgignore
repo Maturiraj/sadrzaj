@@ -1,0 +1,6 @@
+# Pretraživanje preskače velik sadržaj i stare kopije.
+# Za rad na sadržaju: rg --no-ignore <uzorak> <putanja>
+/scripts/.*/
+/content/**/exams/
+/lib/data/*/secrets/
+*.svg

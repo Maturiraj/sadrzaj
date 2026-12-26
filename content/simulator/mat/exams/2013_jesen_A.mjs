@@ -413,16 +413,15 @@ export const qs = [
 },
   {id:2,type:"mc",warn:"Pazi: prati redoslijed — zbroj u zagradi, pa dijeljenje s C, pa množenje s D.",topic:"br",points:1,
   q:"Učenik je na džepnome računalu zbrojio brojeve A i B. Dobiveni rezultat podijelio je s C. Taj je rezultat pomnožio s D. Koji izraz opisuje taj račun?",
-  opts:["(A + B)/(CD)","(A + B)·D/C","(A + B) : C · D","A + B : C/D"],
+  opts:["[FRAC:A + B|CD]","[FRAC:(A + B)D|C]","(A + B : C) · D","A + B : [FRAC:C|D]"],
   sol:{cl:"B",alt:["B","b","B)","b)","B.","b.","(B)","(b)"]},
   steps:[
-    {txt:"Korak 1: zbroj A + B"},
-    {txt:"Korak 2: podijeliti s C: (A + B)/C"},
-    {txt:"Korak 3: pomnožiti s D: ([FRAC:A + B|C]) · D = (A + B)·[FRAC:D|C]"},
-    {txt:"Analiza: A(AB/CD)—dijele s CD; C—netočan zapis; D—krivi raspored.",final:true,note:"diagnostika"},
-    {txt:"Provjera: A=2,B=3,C=4,D=6 → (2+3)·6/4 = 7,5 = B ✓",final:true,note:"verifikacija"},{txt:"Točan odgovor: B ✓",note:"odgovor",final:true},{txt:"Sažetak postupka: Pravilo: redoslijed računskih operacija — najprije zbrajanje (A+B), pa dijeljenje s C, pa množenje s D.",note:"postupak",final:true},{txt:"Intuicija: Opcija C je ekvivalentna, ali prema standardu zapisa s razlomkom je B (bez znaka dijeljenja).",note:"intuicija",final:true}
+    {txt:"Prvo izračunaj zbroj A + B."},
+    {txt:"Dijeljenjem cijeloga zbroja s C dobivamo [FRAC:A + B|C]."},
+    {txt:"Množenjem s D dobivamo [FRAC:(A + B)D|C]. U izrazu (A + B : C) · D samo se B dijeli s C."},
+    {txt:"Točan odgovor: B",note:"odgovor",final:true}
   ],
-  why:["Pravilo: redoslijed računskih operacija — najprije zbrajanje (A+B), pa dijeljenje s C, pa množenje s D.","Opcija C je ekvivalentna, ali prema standardu zapisa s razlomkom je B (bez znaka dijeljenja).","Česta greška (najčešće): A(AB/CD) — dijele s umnoškom CD, ali treba dijeliti samo s C pa množiti s D.","Provjera: A=2,B=3,C=4,D=5 → (2+3)/4·5 = 5/4·5 = 6,25; B: (2+3)·5/4 = 6,25 ✓","Provjera redom veličine: rezultat je u očekivanom intervalu (npr. postotak između 0 i 100).","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO)."]
+  why:["U izrazu (A + B : C) · D samo se B dijeli s C.","Faktor D množi cijeli količnik pa ga unosimo u brojnik."]
 },
   {id:3,type:"mc",warn:"Pazi: 1 g/cm³ = 1000 kg/m³ → množi s 1000.",topic:"ostalo",points:1,
   q:"Kolika je gustoća od 1,8 g/cm³ izražena u kg/m³?",

@@ -328,21 +328,21 @@ export const qs = [
   ,"Diagnostic: A) 21 cm² ✓; B) 26 cm²; C) 30 cm²; D) 75 cm².","Alt metoda: provjeri preko Pitagorinog poučka ili sličnih trokuta.","Postupak: identificiraj geometrijska svojstva, primijeni teorem (Pitagora, sličnost)."]},
   {id:11,type:"mc",warn:"Pazi: dijeljenje s razlomkom = množenje recipročnim; pojednostavi oba izraza pa usporedi.",topic:"al",points:1,
   q:"Zadana su dva izraza. Prvi je izraz (3a + 4) : (a/2), a drugi (a + 2) : (a/6). Koji je od tih izraza veći i za koliko ako je a pozitivan broj?",
-  opts:["Prvi je izraz veći za 4/a","Prvi je izraz veći za a/4","Drugi je izraz veći za 4/a","Drugi je izraz veći za a/4"],
-  sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
+  opts:["Prvi je izraz veći za [FRAC:a|4]","Prvi je izraz veći za [FRAC:4|a]","Drugi je izraz veći za [FRAC:a|4]","Drugi je izraz veći za [FRAC:4|a]"],
+  sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
   exp:"1. = (3a+4)·2/a = 6 + 8/a. 2. = (a+2)·6/a = 6 + 12/a. 2.−1. = 4/a > 0.",
   steps:[
     {txt:"Prvi izraz: (3a + 4) : (a/2) = (3a + 4)·(2/a) = (6a + 8)/a = 6 + 8/a."},
     {txt:"Drugi izraz: (a + 2) : (a/6) = (a + 2)·(6/a) = (6a + 12)/a = 6 + 12/a."},
-    {txt:"Distractor: A, B (prvi veći) krivi smjer; D (a/4) krivi reciprok.",note:"diagnostika"},
-    {txt:"Razlika: drugi − prvi = (6 + 12/a) − (6 + 8/a) = 4/a > 0 (za a > 0). Drugi je veći za 4/a ⇒ opt C",final:true,note:"verifikacija"}
-  ,{txt:"Postupak: identificiraj tip zadatka, primijeni formulu, izračunaj.",final:true,note:"postupak"},{txt:"Intuicija: rezultat je očekivane veličine i znaka.",final:true,note:"intuicija"},{txt:"Točan odgovor: C ✓",note:"odgovor",final:true},{txt:"Provjera supstitucijom: uvrsti x = C u L = D; rezultati se moraju podudarati.",note:"verifikacija",final:true}],
+    {txt:"Distractor: A, B (prvi veći) krivi smjer; C (a/4) krivi reciprok.",note:"diagnostika"},
+    {txt:"Razlika: drugi − prvi = (6 + 12/a) − (6 + 8/a) = 4/a > 0 (za a > 0). Drugi je veći za 4/a ⇒ opt D",final:true,note:"verifikacija"}
+  ,{txt:"Postupak: identificiraj tip zadatka, primijeni formulu, izračunaj.",final:true,note:"postupak"},{txt:"Intuicija: rezultat je očekivane veličine i znaka.",final:true,note:"intuicija"},{txt:"Točan odgovor: D ✓",note:"odgovor",final:true}],
   why:[
     "Pravilo: dijeljenje razlomkom: a/(b/c) = a·(c/b).",
     "Intuicija: pojednostavi oba na ISTI oblik (ovdje 6 + nešto/a), pa lako razlika.",
     "Česta greška: zaboraviti recipročnost pri dijeljenju razlomkom.",
     "Provjera ✓: a = 2: prvi = 10, drugi = 12, razlika 2 = 4/2 ✓"
-  ,"Diagnostic: A) Prvi je izraz veći za 4/a; B) Prvi je izraz veći za a/4; C) Drugi je izraz veći za 4/* ✓; D) Drugi je izraz veći za a/*.","Alt metoda: provjeri rezultat drugačijim pristupom.","Postupak: identificiraj tip zadatka, primijeni formulu, izračunaj."]},
+  ,"Diagnostic: A) Prvi je izraz veći za a/4; B) Prvi je izraz veći za 4/a; C) Drugi je izraz veći za a/4; D) Drugi je izraz veći za 4/a ✓.","Alt metoda: provjeri rezultat drugačijim pristupom.","Postupak: identificiraj tip zadatka, primijeni formulu, izračunaj."]},
   {id:12,type:"mc",warn:"Pazi: pažljivo poredaj vremena prema uvjetu (paralelno ili slijedno).",topic:"br",points:1,
   q:"Nakon dobivene telefonske narudžbe osoblju restorana bile su potrebne 3 minute da pripremi lazanje, 12 minuta da ih ispeku te 2 minute da ih upakiraju i predaju dostavljaču. Kojom je prosječnom brzinom dostavljač vozio ako je za 30 minuta od telefonske narudžbe dostavio lazanje na adresu udaljenu 6 km od restorana?",
   opts:["27,7 km/h","33,3 km/h","46,1 km/h","51,6 km/h"],

@@ -339,12 +339,18 @@ export const qs = [
  sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
  steps:[{txt:"f(x) = 4x − x². Izračunaj f(−1), f(2), f(3)."},{txt:"f(−1) = −4 − 1 = −5."},{txt:"f(2) = 8 − 4 = 4."},{txt:"f(3) = 12 − 9 = 3."},{txt:"Pa tablica: x = −1 → −5; x = 2 → 4; x = 3 → 3."},{txt:"A) (−1, 5): krivi predznak.",note:"diagnostika"},{txt:"B) (−1, 5), (2, 4), (3, −3): krivi predznak za −1 i 3.",note:"diagnostika"},{txt:"C) (−1, −5), (2, 3), (3, 4): krivi parovi za 2 i 3.",note:"diagnostika"},{txt:"D) (−1, −5), (2, 4), (3, 3) ✓ — točno.",note:"diagnostika"},{txt:"Provjera: f(−1) = 4(−1) − (−1)² = −4 − 1 = −5 ✓; f(3) = 12 − 9 = 3 ✓. Odgovor: D.",note:"verifikacija",final:true},{txt:"Točan odgovor: D ✓",note:"odgovor",final:true},{txt:"Intuicija: 4x je linearan dio, −x² dominira za velike x → funkcija opada na desno.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: za parnu potenciju (−1)² = +1, ne −1 (potencija obriše predznak).",note:"postupak",final:true}],
  why:["Pravilo: za parnu potenciju (−1)² = +1, ne −1 (potencija obriše predznak).","Intuicija: 4x je linearan dio, −x² dominira za velike x → funkcija opada na desno.","Česta greška: tretirati (−1)² = −1 (krivo) → dobiti f(−1) = −4+1 = −3.","Provjera: f(2) = 8 − 4 = 4 (ne −4), pa A i B otpadaju ✓.","Provjera diskriminantom: D = b²−4ac (D>0 → dva rješenja; D=0 → jedno; D<0 → nema realnih).","Tipičan propust: zaboraviti drugo rješenje (kvadratna ima do 2 korijena); ili kriviti predznak diskriminante."]},
-  {id:5,type:"mc",warn:"Pazi: uvrsti k = −1; |2·(−1) − 3| = 5, |−1| − 2 = −1; pazi na predznake.",topic:"br",points:1,
- q:"Kolika je vrijednost izraza |2k − 3| / (|k| − 2) za k = -1?",
+  {id:5,type:"mc",warn:"Vanjska apsolutna vrijednost obuhvaća cijeli razlomak.",topic:"br",points:1,
+ q:"Kolika je vrijednost izraza |[FRAC:2k − 3|∣k∣ − 2]| za k = −1?",
  opts:["1/3","1","5/3","5"],
  sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
- steps:[{txt:"Izraz |2k−3| / ||k|−2| za k = −1."},{txt:"Brojnik: 2(−1) − 3 = −5; |−5| = 5."},{txt:"Nazivnik: |−1| = 1; 1 − 2 = −1; |−1| = 1."},{txt:"Razlomak: 5/1 = 5."},{txt:"A) 1/3, B) 1, C) 5/3: krive vrijednosti.",note:"diagnostika"},{txt:"D) 5 ✓ — točno.",note:"diagnostika"},{txt:"Provjera: |2·(−1) − 3| = |−5| = 5; ||−1| − 2| = |1−2| = 1; 5/1 = 5 ✓. Odgovor: D.",note:"verifikacija",final:true},{txt:"Točan odgovor: D ✓",note:"odgovor",final:true},{txt:"Intuicija: nested apsolutne se evaluiraju iznutra prema vani.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: apsolutna vrijednost |a| = a ako a ≥ 0, −a ako a < 0.",note:"postupak",final:true}],
- why:["Pravilo: apsolutna vrijednost |a| = a ako a ≥ 0, −a ako a < 0.","Intuicija: nested apsolutne se evaluiraju iznutra prema vani.","Česta greška: zaboraviti vanjsku apsolutnu (raditi samo s |k| − 2 = −1).","Provjera: |−5|/|1−2| = 5/1 = 5 ✓.","Provjera redom veličine: rezultat je u očekivanom intervalu (npr. postotak između 0 i 100).","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO)."]},
+ steps:[
+    {txt:"Za k = −1 brojnik je 2 · (−1) − 3 = −5."},
+    {txt:"Nazivnik je |−1| − 2 = 1 − 2 = −1."},
+    {txt:"Količnik je (−5)/(−1) = 5, pa je njegova apsolutna vrijednost |5| = 5."},
+    {txt:"Točan odgovor: D",note:"odgovor",final:true}
+  ],
+  why:["Apsolutna vrijednost razlomka primjenjuje se nakon dijeljenja.","Unutarnja apsolutna vrijednost u nazivniku djeluje samo na k, prije oduzimanja 2."]
+},
   {id:6,type:"mc",warn:"Pazi: iz x/y = 7 slijedi x = 7y; uvrsti u drugu jednadžbu pa riješi po y.",topic:"al",points:1,
  q:"Koliko je y iz rješenja sustava jednadžba { x/y = 7, 3x = y + 5 }?",
  opts:["-1/4","-1/10","1/10","1/4"],

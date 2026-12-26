@@ -91,8 +91,7 @@
       "label": "Jesenski rok",
       "durationSec": 10800,
       "file": "exams/2021_jesen_A.mjs",
-      "questionCount": 49,
-      "officialKey": false
+      "questionCount": 49
     },
     {
       "key": "2021_ljeto_A",
@@ -442,8 +441,7 @@
       "label": "Jesenski rok",
       "durationSec": 9000,
       "file": "exams/2021_jesen_B.mjs",
-      "questionCount": 40,
-      "officialKey": false
+      "questionCount": 40
     },
     {
       "key": "2021_ljeto_B",

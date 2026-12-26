@@ -387,12 +387,17 @@ export const qs = [
   steps:[{txt:"Identifikacija: tražimo izraz koji NE može biti faktoriziran nad ℝ na dvije linearne funkcije."},{txt:"A) x² + 4 — diskriminanta D = 0² − 4·1·4 = −16 < 0; nema realnih nultočaka; NIJE faktorizirajuće nad ℝ."},{txt:"B) 2xy − x² = x(2y − x) — umnožak dvaju linearnih faktora x i (2y − x) ✓."},{txt:"C) x² − 1 = (x − 1)(x + 1) — razlika kvadrata, dva linearna ✓."},{txt:"D) 3xy + x = x(3y + 1) — umnožak dvaju linearnih ✓."},{txt:"Provjera: x² + 4 = (x − 2i)(x + 2i) — faktorizirajuće nad ℂ, ali NIJE nad ℝ.",note:"verifikacija"},{txt:"Distractor analiza: B, C, D imaju očiglednu faktorizaciju; samo A ne razlaže.",note:"diagnostika"},{txt:"Odgovor: A — x² + 4.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: zbroj kvadrata x² + a² (a ≠ 0) nije faktorizirajući nad ℝ.",note:"intuicija",final:true},{txt:"Definicija: linearan faktor = polinom prvog stupnja (ax + b).",note:"postupak",final:true}],
   why:["Pravilo: kvadratni polinom je faktorizirajuće nad ℝ ⇔ diskriminanta D ≥ 0.","Definicija: linearan faktor = polinom prvog stupnja (ax + b).","Intuicija: zbroj kvadrata x² + a² (a ≠ 0) nije faktorizirajući nad ℝ.","Alt metoda: provjeri da li polinom ima realne nultočke (ako da, faktorizirajuć).","Česta greška: pretpostaviti da svaki polinom mora biti faktorizirajuć nad ℝ.","Tipičan propust: brkati realnu i kompleksnu faktorizaciju.","Veza s gradivom: faktorizacija polinoma, diskriminanta, kompleksni brojevi.","Provjera: x² + 4 nema realnih nultočaka jer x² ≥ 0, x² + 4 ≥ 4 > 0 za sve x ∈ ℝ ✓."]
 },
-  {id:2,type:"mc",warn:"Pazi: svedi sve na √3 (√12 = 2√3, √27 = 3√3), zbroji, pa izjednači s (1/2)√M.",topic:"al",points:1,
-  q:"Koliko iznosi M ako je 3√3 − √12 + √27 = (1/2)√M?",
+  {id:2,type:"mc",warn:"Svedi korijene na višekratnike broja √3. Eksponent 1/2 označava drugi korijen.",topic:"al",points:1,
+  q:"Koliko iznosi M ako je √3 − √12 + √27 = M^(1/2)?",
   opts:["6","12","18","42"],
   sol:{cl:"B",alt:["B","b","B)","b)","B.","b.","(B)","(b)"]},
-  steps:[{txt:"Jednadžba: 3√3 − √12 + √27 = (1/2)√M. Tražimo M."},{txt:"Pojednostavljenje korijena: √12 = √(4·3) = 2√3; √27 = √(9·3) = 3√3."},{txt:"Lijeva strana: 3√3 − 2√3 + 3√3 = (3 − 2 + 3)√3 = 4√3."},{txt:"Postavi: 4√3 = (1/2)√M ⇒ √M = 8√3."},{txt:"Kvadriranje: M = 64 · 3 = 192."},{txt:"Provjera: (1/2)√192 = (1/2)·8√3 = 4√3 ✓.",note:"verifikacija"},{txt:"Distractor analiza: A) 12, B) 36, C) 48 — krivi koeficijenti uz √3.",note:"diagnostika"},{txt:"Odgovor: M = 192.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: cilj — svesti sve korijene na isti √3, pa zbrojiti koeficijente.",note:"intuicija",final:true},{txt:"Definicija: M^([FRAC:1|2]) = √M; kvadriranje obje strane ekvivalentno za pozitivne strane.",note:"postupak",final:true}],
-  why:["Pravilo: √(a·b) = √a · √b za nenegativne a, b; izvlačenje savršenog kvadrata iz korijena.","Definicija: M^([FRAC:1|2]) = √M; kvadriranje obje strane ekvivalentno za pozitivne strane.","Intuicija: cilj — svesti sve korijene na isti √3, pa zbrojiti koeficijente.","Alt metoda: numerički — 4√3 ≈ 6,928; pomnoži s 2 = 13,856; kvadriraj = 192 ✓.","Česta greška: zbroj argumenata korijena (√12 + √27 ≠ √39).","Tipičan propust: zaboraviti faktor 1/2 ispred √M.","Veza s gradivom: pravila korijena, racionalizacija.","Provjera: M = 192 = 64·3 = 8²·3 ✓."]
+  steps:[
+    {txt:"√12 = 2√3 i √27 = 3√3."},
+    {txt:"√3 − 2√3 + 3√3 = 2√3, pa je √M = 2√3."},
+    {txt:"Kvadriranjem obiju strana dobivamo M = (2√3)² = 4 · 3 = 12."},
+    {txt:"Točan odgovor: B",note:"odgovor",final:true}
+  ],
+  why:["√12 = 2√3 i √27 = 3√3.","√3 − 2√3 + 3√3 = 2√3, pa je √M = 2√3.","Kvadriranjem obiju strana dobivamo M = (2√3)² = 4 · 3 = 12."]
 },
   {id:3,type:"mc",warn:"Pazi: znamenke se ponavljaju → permutacije s ponavljanjem 10!/(4!·3!·2!·1!).",topic:"komb",points:1,
   q:"Koliko se različitih deseteroznamenkastih brojeva može napisati korištenjem znamenaka 1, 1, 1, 1, 2, 2, 2, 3, 3, 4?",

@@ -525,10 +525,15 @@ export const qs = [
 },
   {id:24,type:"mc",warn:"Pazi: dodavanje konstante pomiče podatke ali NE mijenja raspršenost → devijacija ostaje ista.",topic:"stat",points:1,
   q:"Što od navedenoga vrijedi za standardnu devijaciju skupa podataka ako svakomu podatku toga skupa dodamo broj 2?",
-  opts:["Smanji se za 2.","Poveća se za 2.","Ostane ista.","Pomnoži se s 2."],
-  sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
-  steps:[{txt:"Definicija standardne devijacije: σ = √([FRAC:1|n] · Σ(xᵢ − x̄)²)."},{txt:"Ako svakomu podatku dodamo k = 2: novi podaci yᵢ = xᵢ + 2; nova sredina ȳ = x̄ + 2."},{txt:"Odstupanja: yᵢ − ȳ = (xᵢ + 2) − (x̄ + 2) = xᵢ − x̄ — ista kao prije!"},{txt:"Pa nova σ = √([FRAC:1|n] · Σ(xᵢ − x̄)²) = stara σ. Standardna devijacija NIJE promijenjena."},{txt:"Provjera s konkretnim primjerom: {1, 2, 3, 4, 5}: x̄ = 3, σ = √(((-2)²+(-1)²+0+1²+2²)/5) = √2 ≈ 1,41. Dodaj 2: {3,4,5,6,7}: ȳ = 5, σ = √2 ✓.",note:"verifikacija"},{txt:"Distractor analiza:\n  A) Smanji se za 2 — krivo, σ ne ovisi o konstantnom pomaku.\n  B) Poveća se za 2 — krivo, σ ne ovisi o konstantnom pomaku.\n  C) Ostane ista — TOČAN (translacija ne mijenja raspršenje).\n  D) Pomnoži se s 2 — krivo, σ se množi s k SAMO kada se svaki podatak MNOŽI s k, ne dodaje.",note:"diagnostika"},{txt:"Odgovor: C — Ostane ista.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: dodavanje konstante svim podacima pomiče cijelu raspodjelu, ali ne mijenja oblik niti širinu.",note:"intuicija",final:true},{txt:"Definicija: σ mjeri RASPRŠENJE oko sredine; raspored je neovisan o tome gdje je centar.",note:"postupak",final:true}],
-  why:["Pravilo: standardna devijacija je INVARIJANTNA na translaciju (dodavanje konstante svim podacima ne mijenja σ); SKALIRA s faktorom |k| pri množenju s k.","Definicija: σ mjeri RASPRŠENJE oko sredine; raspored je neovisan o tome gdje je centar.","Intuicija: dodavanje konstante svim podacima pomiče cijelu raspodjelu, ali ne mijenja oblik niti širinu.","Alt metoda: razmišljati o varijanci σ² = E[(X − E[X])²]; pri Y = X + k, E[Y] = E[X] + k, Y − E[Y] = X − E[X].","Česta greška: pretpostaviti da se sve mjere (srednja, σ, raspon...) jednako mijenjaju pri dodavanju konstante. Sredina i medijan se pomiču za k; σ, varijanca, IQR ostaju isti.","Tipičan propust: brkati pravila za translaciju (+k) i skaliranje (·k).","Veza s gradivom: deskriptivna statistika, raspršenje, normalne raspodjele.","Provjera: konkretan primjer pokazuje σ nepromijenjenu ✓."]
+  opts:["Standardna devijacija ostat će ista.","Standardna devijacija bit će dvostruko manja.","Standardna devijacija bit će dvostruko veća.","Standardna devijacija uvećat će se za dva."],
+  sol:{cl:"A",alt:["A","a","A)","a)","A.","a.","(A)","(a)"]},
+  steps:[
+    {txt:"Ako je yᵢ = xᵢ + 2, onda je i aritmetička sredina ȳ = x̄ + 2."},
+    {txt:"Svako odstupanje ostaje jednako jer je yᵢ − ȳ = (xᵢ + 2) − (x̄ + 2) = xᵢ − x̄."},
+    {txt:"Kvadrati odstupanja ostaju isti, pa se standardna devijacija ne mijenja."},
+    {txt:"Točan odgovor: A",note:"odgovor",final:true}
+  ],
+  why:["Ako je yᵢ = xᵢ + 2, onda je i aritmetička sredina ȳ = x̄ + 2.","Svako odstupanje ostaje jednako jer je yᵢ − ȳ = (xᵢ + 2) − (x̄ + 2) = xᵢ − x̄.","Kvadrati odstupanja ostaju isti, pa se standardna devijacija ne mijenja."]
 },
   {id:25,type:"sa",topic:"al",points:1,
   q:"Izraz x³ + 27 zapišite u obliku umnoška binoma i trinoma.",

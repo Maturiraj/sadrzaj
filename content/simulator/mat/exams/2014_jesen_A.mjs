@@ -1023,23 +1023,16 @@ export const qs = [
 },
   {id:11,type:"mc",warn:"Pazi: f(g(x)) = (2x + 3)/(2x + 4); izjednači s a pa riješi po x (a je parametar).",topic:"fun",points:2,
   q:"Zadane su funkcije f(x) = x/(x + 1) i g(x) = 2x + 3. Za koji x vrijedi f(g(x)) − a = 0?",
-  opts:["x = a − 3/5 − a","x = a − 3/2a − 2","x = 4a − 3/a − 5","x = 4a − 3/2 − 2a"],
+  opts:["x = [FRAC:a − 3|5 − a]","x = [FRAC:a − 3|2a − 2]","x = [FRAC:4a − 3|a − 5]","x = [FRAC:4a − 3|2 − 2a]"],
   sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
   ex:"(f∘g)(x)=f(2x+3)=(2x+3)/((2x+3)+1)=(2x+3)/(2x+4). Npr. za x=0: f(g(0))=f(3)=3/4.",
   steps:[
-    {txt:"f(g(x)) = g(x)/(g(x) + 1) = (2x + 3)/(2x + 4)",note:"Strategija: riješiti svaku jednadžbu i provjeriti je li rješenje u ℕ = {1, 2, 3, ...}"},
-    {txt:"f(g(x)) = a: (2x + 3)/(2x + 4) = a",note:"(2x+4)/5=1 → 2x+4=5 → x=1/2 ∉ ℕ ✗"},
-    {txt:"2x + 3 = a(2x + 4) = 2ax + 4a",note:"x²-3=0 → x=±√3 ∉ ℕ ✗"},
-    {txt:"2x − 2ax = 4a − 3 ⇒ x(2 − 2a) = 4a − 3",note:"2^(x+1)=1/4=2^(−2) → x+1=−2 → x=−3 ∉ ℕ ✗"},
-    {txt:"x = [FRAC:4a − 3|2 − 2a]",note:"log₂x=3 → x=8 ∈ ℕ ✓ → samo jedna jednadžba → A",final:true},{txt:"Intuicija: Postavljamo (f∘g)(x) = a (neki parametar koji se traži u opcijama) i riješimo za x algebraom.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: (f∘g)(x) = f(g(x)). Uvrstiti g(x) = 2x+3 u f: f(g(x)) = (2x+3)/((2x+3)+1) = (2x+3)/(2x+4).",note:"postupak",final:true},{txt:"Alt metoda: Izjednačiti (2x+3)/(2x+4) = a → 2x+3 = a(2x+4) → riješiti za x → x = (a−3)/(4−2a).",note:"verifikacija",final:true},{txt:"Točan odgovor: D ✓",note:"odgovor",final:true},{txt:"Česta greška: Greškom računati (g∘f)(x) = g(f(x)) umjesto (f∘g)(x) — redoslijed je bitan.",note:"diagnostika",final:true}
+    {txt:"Uvrsti g(x) u f. Za x ≠ −2 vrijedi f(g(x)) = [FRAC:2x + 3|2x + 4]."},
+    {txt:"Iz 2x + 3 = a(2x + 4) slijedi (2 − 2a)x = 4a − 3."},
+    {txt:"Za a ≠ 1 vrijedi x = [FRAC:4a − 3|2 − 2a]. Za a = 1 jednadžba nema rješenja."},
+    {txt:"Točan odgovor: D",note:"odgovor",final:true}
   ],
-  why:[
-    "Pravilo: (f∘g)(x) = f(g(x)). Uvrstiti g(x) = 2x+3 u f: f(g(x)) = (2x+3)/((2x+3)+1) = (2x+3)/(2x+4).",
-    "Intuicija: Postavljamo (f∘g)(x) = a (neki parametar koji se traži u opcijama) i riješimo za x algebraom.",
-    "Česta greška: Greškom računati (g∘f)(x) = g(f(x)) umjesto (f∘g)(x) — redoslijed je bitan.",
-    "Alt metoda: Izjednačiti (2x+3)/(2x+4) = a → 2x+3 = a(2x+4) → riješiti za x → x = (a−3)/(4−2a).",
-    "Kompozicija: (f ∘ g)(x) = f(g(x)) — uvrstimo g(x) na mjesto x u f."
-  ,"Provjera ekstrema: f'(x₀) = 0 i predznak f'' (ili f') oko x₀ daje min/max."]
+  why:["Uvrsti g(x) u f. Za x ≠ −2 vrijedi f(g(x)) = [FRAC:2x + 3|2x + 4].","Iz 2x + 3 = a(2x + 4) slijedi (2 − 2a)x = 4a − 3.","Za a ≠ 1 vrijedi x = [FRAC:4a − 3|2 − 2a]. Za a = 1 jednadžba nema rješenja."]
 },
   {id:12,img:true,type:"mc",warn:"Pazi: dvije jednadžbe (tan 33° i tan 26°) s istom udaljenošću; oduzmi da eliminiraš antenu.",topic:"trig",points:2,img:true,
   q:"Kolika je visina h kuće prikazane na skici? (Ispred kuće promatrač gleda vrh antene pod kutom 33° i vrh krova pod kutom 26°. Antena je 1,5 m iznad vrha krova.)",

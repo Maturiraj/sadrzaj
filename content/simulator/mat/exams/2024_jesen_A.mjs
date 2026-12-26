@@ -397,7 +397,7 @@ export const qs = [
     {txt:"Kvadriranjem obiju strana dobivamo M = (2√3)² = 4 · 3 = 12."},
     {txt:"Točan odgovor: B",note:"odgovor",final:true}
   ],
-  why:["√12 = 2√3 i √27 = 3√3.","√3 − 2√3 + 3√3 = 2√3, pa je √M = 2√3.","Kvadriranjem obiju strana dobivamo M = (2√3)² = 4 · 3 = 12."]
+  why:["Eksponent 1/2 označuje drugi korijen.","Pri kvadriranju umnoška kvadriraj oba faktora."]
 },
   {id:3,type:"mc",warn:"Pazi: znamenke se ponavljaju → permutacije s ponavljanjem 10!/(4!·3!·2!·1!).",topic:"komb",points:1,
   q:"Koliko se različitih deseteroznamenkastih brojeva može napisati korištenjem znamenaka 1, 1, 1, 1, 2, 2, 2, 3, 3, 4?",

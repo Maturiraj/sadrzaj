@@ -517,7 +517,7 @@ export const qs = [
   ,"Provjera: dobiveni broj pripada traženom skupu (npr. ℕ, ℤ, ℚ, ℝ) — provjeri svojstva.","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO).","Veza s gradivom: skupovi brojeva su hijerarhijski (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ) — osnova za sve matematike."]},
   {id:4,type:"mc",warn:"Pazi: dodaj 3p pa pomnoži s 2 → k = 2(m + 3p).",topic:"al",points:1,
   q:"Čemu je jednako k ako je m = [FRAC:k|2] − 3p?",
-  opts:["k=m+3p","k=m+6p","k=2m+3p","k=2m+6p"],
+  opts:["k = m + 3p","k = m + 6p","k = 2m + 3p","k = 2m + 6p"],
   sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
   exp:"Dodavanjem 3p dobivamo m + 3p = [FRAC:k|2]. Množenjem obiju strana s 2 slijedi k = 2m + 6p.",
   steps:[

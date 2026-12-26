@@ -349,7 +349,7 @@ export const qs = [
     {txt:"Količnik je (−5)/(−1) = 5, pa je njegova apsolutna vrijednost |5| = 5."},
     {txt:"Točan odgovor: D",note:"odgovor",final:true}
   ],
-  why:["Za k = −1 brojnik je 2 · (−1) − 3 = −5.","Nazivnik je |−1| − 2 = 1 − 2 = −1.","Količnik je (−5)/(−1) = 5, pa je njegova apsolutna vrijednost |5| = 5."]
+  why:["Apsolutna vrijednost razlomka primjenjuje se nakon dijeljenja.","Unutarnja apsolutna vrijednost u nazivniku djeluje samo na k, prije oduzimanja 2."]
 },
   {id:6,type:"mc",warn:"Pazi: iz x/y = 7 slijedi x = 7y; uvrsti u drugu jednadžbu pa riješi po y.",topic:"al",points:1,
  q:"Koliko je y iz rješenja sustava jednadžba { x/y = 7, 3x = y + 5 }?",

@@ -475,7 +475,7 @@ export const qs = [
     {txt:"= [FRAC:y|y−1] → odgovor: C ✓",final:true,note:"verifikacija"}
   ,
     {txt:"Analiza distractora: A (y/(y−x)) — zaboravlja da je nazivnik x(y−1) a ne x(y−x). B (−1/x) — dijeli samo x iz brojnika, ne uzima y. D (−1/y) — greškom uzima y iz nazivnika i dodaje negativni predznak.",final:true,note:"diagnostika"},{txt:"Postupak: identificiraj tip zadatka, primijeni formulu, izračunaj.",final:true,note:"postupak"},{txt:"Intuicija: rezultat je očekivane veličine i znaka.",final:true,note:"intuicija"}],
-  why:["Skraćivanje razlomka: tražimo zajednički faktor koji možemo 'odstrijeći'.","Iz xy − x izvučemo x: x(y-1). Sada razlomak glasi x(y-1)/(xy).","Skratimo s x (smijemo jer x ≠ 0): ostaje (y-1)/y.","Greška: skratiti krivo, npr. pisati y-1/y kao (y-1)/y je OK, ali xy/xy = 1 ne y/y = 1.","Provjera: uvrsti x=2, y=3: (6-2)/6 = 4/6 = 2/3, a (y-1)/y = 2/3 ✓","Diagnostic: A) [FRAC:y|y−x]; B) [FRAC:−1|x]; C) [FRAC:y|y−1] ✓; D) [FRAC:−1|y].","Pravilo: primijeni odgovarajuću matematičku tehniku.","Intuicija: rezultat je očekivane veličine i znaka.","Alt metoda: provjeri rezultat drugačijim pristupom.","Postupak: identificiraj tip zadatka, primijeni formulu, izračunaj."]},
+  why:["Dijeliti se smije zajedničkim nenultim faktorom cijeloga brojnika i nazivnika.","Uvjet y ≠ 1 zadržava se nakon kraćenja jer osigurava nenulti nazivnik."]},
 {id:11,img:true,type:"mc",topic:"kv",points:1,
   q:"Kolika je najmanja vrijednost kvadratne funkcije čiji je graf prikazan na slici?",
   warn:"Pazi: ne dati x-koordinatu tjemena (2) umjesto y-koordinate (-3) kao odgovor.",

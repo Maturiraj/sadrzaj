@@ -299,7 +299,7 @@ export const qs = [
     {txt:"U izrazu N = (−3)² kvadrira se cijeli broj −3. Stoga je N = 9 i M ≠ N."},
     {txt:"Točan odgovor: D",note:"odgovor",final:true}
   ],
-  why:["Negativan eksponent daje K = 1/9 i L = −1/9.","U izrazu M = −3² potenciranje ima prednost, pa je M = −9.","U izrazu N = (−3)² kvadrira se cijeli broj −3. Stoga je N = 9 i M ≠ N."]
+  why:["Minus izvan zagrada primjenjuje se nakon potenciranja.","Zagrade određuju je li negativan predznak dio baze."]
 },
   {id:3,type:"mc",warn:"Pazi: na osi apscisa (x) je y-koordinata jednaka 0.",topic:"anal",points:1,
   q:"Koja od navedenih točaka koordinatnoga sustava leži na osi apscisa (osi x)?",
@@ -374,7 +374,7 @@ export const qs = [
 },
   {id:9,type:"mc",warn:"Pazi: pomnoži s m/h → sm/h = t − z → z = t − sm/h.",topic:"al",points:1,
   q:"Čemu je jednako z iz formule s = (h/m)(t−z)?",
-  opts:["z=ht−ms","z=ht+ms","z=[FRAC:ht−ms|h]","z=[FRAC:ht+ms|h]"],
+  opts:["z = ht − ms","z = ht + ms","z = [FRAC:ht − ms|h]","z = [FRAC:ht + ms|h]"],
   sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
   exp:"ms = h(t−z) ⇒ ms = ht−hz ⇒ hz = ht−ms ⇒ z = (ht−ms)/h.",
   steps:[

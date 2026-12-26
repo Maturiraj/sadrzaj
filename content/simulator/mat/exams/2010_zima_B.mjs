@@ -466,7 +466,7 @@ export const qs = [
 {id:10,type:"mc",topic:"al",points:1,
   q:"Koji je rezultat skraćivanja razlomka [FRAC:xy|xy−x], za x ≠ 0, y ≠ 1?",
   warn:"Prije kraćenja izdvoji zajednički faktor u nazivniku.",
-  opts:["[FRAC:y|y−x]","−[FRAC:1|x]","[FRAC:y|y−1]","−[FRAC:1|y]"],
+  opts:["[FRAC:y|y − x]","−[FRAC:1|x]","[FRAC:y|y − 1]","−[FRAC:1|y]"],
   sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
   exp:"[FRAC:xy|xy−x] = [FRAC:xy|x(y−1)] = [FRAC:y|y−1].",
   steps:[

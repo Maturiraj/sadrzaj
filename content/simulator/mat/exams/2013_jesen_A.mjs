@@ -421,7 +421,7 @@ export const qs = [
     {txt:"Množenjem s D dobivamo [FRAC:(A + B)D|C]. U izrazu (A + B : C) · D samo se B dijeli s C."},
     {txt:"Točan odgovor: B",note:"odgovor",final:true}
   ],
-  why:["Prvo izračunaj zbroj A + B.","Dijeljenjem cijeloga zbroja s C dobivamo [FRAC:A + B|C].","Množenjem s D dobivamo [FRAC:(A + B)D|C]. U izrazu (A + B : C) · D samo se B dijeli s C."]
+  why:["U izrazu (A + B : C) · D samo se B dijeli s C.","Faktor D množi cijeli količnik pa ga unosimo u brojnik."]
 },
   {id:3,type:"mc",warn:"Pazi: 1 g/cm³ = 1000 kg/m³ → množi s 1000.",topic:"ostalo",points:1,
   q:"Kolika je gustoća od 1,8 g/cm³ izražena u kg/m³?",

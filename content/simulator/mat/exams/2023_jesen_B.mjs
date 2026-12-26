@@ -333,7 +333,7 @@ function Svg12_2023Bj(){
 export const qs = [
   {id:1,type:"mc",warn:"Pazi: provjeri svaku tvrdnju zasebno.",topic:"br",points:1,
   q:"Koja je od navedenih tvrdnja točna?",
-  opts:["0.46̇7̇ je racionalni broj","[FRAC:1|2] je iracionalni broj","[FRAC:√2|3] je racionalni broj","3.456 je iracionalni broj"],
+  opts:["0,46̇7̇ je racionalni broj","[FRAC:1|2] je iracionalni broj","[FRAC:√2|3] je racionalni broj","3,456 je iracionalni broj"],
   sol:{cl:"A",alt:["A","a","A)","a)","A.","a.","(A)","(a)"]},
   steps:[
     {txt:"Točke nad 6 i 7 označuju period 67. Broj 0,4676767… racionalan je jer mu je decimalni zapis periodičan."},
@@ -341,7 +341,7 @@ export const qs = [
     {txt:"Broj √2 je iracionalan. Dijeljenjem s 3 ostaje iracionalan."},
     {txt:"Točan odgovor: A",note:"odgovor",final:true}
   ],
-  why:["Točke nad 6 i 7 označuju period 67. Broj 0,4676767… racionalan je jer mu je decimalni zapis periodičan.","Brojevi 1/2 i 3,456 imaju konačan decimalni zapis i racionalni su.","Broj √2 je iracionalan. Dijeljenjem s 3 ostaje iracionalan."]
+  why:["Periodičan decimalni zapis može se pretvoriti u razlomak cijelih brojeva.","U jednoj je tvrdnji korijen samo u brojniku i nazivnik je izvan korijena."]
 },
   {id:2,type:"mc",warn:"Pazi: suprotni → a = −b → a + b = 0 (recipročni bi imali a·b = 1).",topic:"br",points:1,
   q:"Koja je jednakost točna za suprotne brojeve a i b?",

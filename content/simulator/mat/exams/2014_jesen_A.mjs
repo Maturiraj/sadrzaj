@@ -1032,7 +1032,7 @@ export const qs = [
     {txt:"Za a ≠ 1 vrijedi x = [FRAC:4a − 3|2 − 2a]. Za a = 1 jednadžba nema rješenja."},
     {txt:"Točan odgovor: D",note:"odgovor",final:true}
   ],
-  why:["Uvrsti g(x) u f. Za x ≠ −2 vrijedi f(g(x)) = [FRAC:2x + 3|2x + 4].","Iz 2x + 3 = a(2x + 4) slijedi (2 − 2a)x = 4a − 3.","Za a ≠ 1 vrijedi x = [FRAC:4a − 3|2 − 2a]. Za a = 1 jednadžba nema rješenja."]
+  why:["Parametar a množi cijeli nazivnik.","Za a = 0 dobiva se x = −3/2 i g(x) = 0, pa je i f(g(x)) = 0."]
 },
   {id:12,img:true,type:"mc",warn:"Pazi: dvije jednadžbe (tan 33° i tan 26°) s istom udaljenošću; oduzmi da eliminiraš antenu.",topic:"trig",points:2,img:true,
   q:"Kolika je visina h kuće prikazane na skici? (Ispred kuće promatrač gleda vrh antene pod kutom 33° i vrh krova pod kutom 26°. Antena je 1,5 m iznad vrha krova.)",

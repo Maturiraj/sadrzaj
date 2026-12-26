@@ -253,16 +253,16 @@ export const qs = [
   ,"Diagnostic: A) 1,8; B) 3,4; C) 5,1 ✓; D) 9,6.","Pravilo: broj se promatra kao racionalan/iracionalan; provjeri vrstu i operaciju.","Intuicija: rezultat između minimalne i maksimalne moguće vrijednosti ✓","Alt metoda: provjeri brojčano supstitucijom ili drugačijim postupkom.","Postupak: razdvoji brojnik i nazivnik, pretvori u istu jedinicu, izračunaj."]
 },
 {id:2,type:"mc",warn:"Pazi: 10^1,5 = 10·√10 ≈ 31,62; pa ·2; zaokruži na 3 decimale.",topic:"br",points:1,
-  q:"Koliko je 2 · 10^(1.5) zaokruženo na tri decimale?",
+  q:"Koliko je 2 · 10^(1,5) zaokruženo na tri decimale?",
   opts:["63,245","63,246","89,442","89,443"],
   sol:{cl:"B",alt:["B","b","B)","b)","B.","b.","(B)","(b)"]},
   steps:[
-    {txt:"Eksponent 1,5 jednak je 3/2, pa je 10^(1.5) = √1000."},
+    {txt:"Eksponent 1,5 jednak je 3/2, pa je 10^(1,5) = √1000."},
     {txt:"2 · √1000 = 63,245553…"},
     {txt:"Četvrta decimala je 5, pa na tri decimale dobivamo 63,246."},
     {txt:"Točan odgovor: B",note:"odgovor",final:true}
   ],
-  why:["Eksponent 1,5 jednak je 3/2, pa je 10^(1.5) = √1000.","2 · √1000 = 63,245553…","Četvrta decimala je 5, pa na tri decimale dobivamo 63,246."]
+  why:["Eksponent 1,5 jednak je 3/2, pa je 10^(1,5) = √1000.","2 · √1000 = 63,245553…","Četvrta decimala je 5, pa na tri decimale dobivamo 63,246."]
 },
 {id:3,type:"mc",warn:"Pazi: cijeli su −5, 0, 6; √3, √5 i razlomci nisu cijeli.",topic:"br",points:1,
   q:"Koliko je cijelih brojeva u skupu {−5, −√3, −[FRAC:1|3], 0, [FRAC:3|4], √5, 6}?",

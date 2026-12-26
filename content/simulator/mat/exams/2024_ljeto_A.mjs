@@ -523,7 +523,7 @@ export const qs = [
   steps:[{txt:"Označavanje: bridovi a = 3k, b = 4k, c = 5k za neki k > 0."},{txt:"Prostorna dijagonala kvadra (Pitagora u 3D): D² = a² + b² + c²."},{txt:"D² = (3k)² + (4k)² + (5k)² = 9k² + 16k² + 25k² = 50k²."},{txt:"D = k·√50 = k·5√2 = 5k·√2."},{txt:"Veza s c: c = 5k, pa D = c·√2."},{txt:"Provjera s k = 1: a = 3, b = 4, c = 5; D = √(9+16+25) = √50 ≈ 7,07; c·√2 = 5·1,414 = 7,07 ✓.",note:"verifikacija"},{txt:"Distractor analiza:\n  A) D = c·√2 — TOČAN (zbog Pitagorinog trojstva 3-4-5 i √50 = 5√2).\n  B) D = c·√3 — to bi bilo za KOCKU s bridom c.\n  C) D = 2c — krivo (D = 7,07 ≠ 10).\n  D) D = 2,4·c — krivo (D/c = √2 ≈ 1,414, ne 2,4).",note:"diagnostika"},{txt:"Odgovor: A — D = c·√2.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: specijalan slučaj — kvadar 3:4:5 ima posebno svojstvo jer 3²+4² = 5² (Pitagorina trojka), pa D postaje izraziv kroz c.",note:"intuicija",final:true},{txt:"Definicija: prostorna dijagonala povezuje suprotne vrhove kvadra; presjekom kroz unutrašnjost.",note:"postupak",final:true}],
   why:["Pravilo: prostorna dijagonala kvadra D = √(a² + b² + c²) (dvostruka primjena Pitagore u 3D).","Definicija: prostorna dijagonala povezuje suprotne vrhove kvadra; presjekom kroz unutrašnjost.","Intuicija: specijalan slučaj — kvadar 3:4:5 ima posebno svojstvo jer 3²+4² = 5² (Pitagorina trojka), pa D postaje izraziv kroz c.","Alt metoda: prvo dijagonala baze d_b = √(a²+b²) = √(9+16) = 5 = c (slučajno!), pa D = √(c² + c²) = c√2.","Česta greška: koristiti formulu za KOCKU (D = a√3) umjesto za KVADAR.","Tipičan propust: brkati prostornu dijagonalu i dijagonalu baze.","Veza s gradivom: Pitagorin poučak u 3D, Pitagorine trojke, kvadar.","Provjera: c·√2 = 5·√2 ≈ 7,07 = √50 ✓."]
 },
-  {id:24,type:"mc",warn:"Pazi: dodavanje konstante pomiče podatke ali NE mijenja raspršenost → devijacija ostaje ista.",topic:"stat",points:1,
+  {id:24,type:"mc",warn:"Usporedi odstupanja od sredine prije i nakon promjene.",topic:"stat",points:1,
   q:"Što od navedenoga vrijedi za standardnu devijaciju skupa podataka ako svakomu podatku toga skupa dodamo broj 2?",
   opts:["Standardna devijacija ostat će ista.","Standardna devijacija bit će dvostruko manja.","Standardna devijacija bit će dvostruko veća.","Standardna devijacija uvećat će se za dva."],
   sol:{cl:"A",alt:["A","a","A)","a)","A.","a.","(A)","(a)"]},
@@ -533,7 +533,7 @@ export const qs = [
     {txt:"Kvadrati odstupanja ostaju isti, pa se standardna devijacija ne mijenja."},
     {txt:"Točan odgovor: A",note:"odgovor",final:true}
   ],
-  why:["Ako je yᵢ = xᵢ + 2, onda je i aritmetička sredina ȳ = x̄ + 2.","Svako odstupanje ostaje jednako jer je yᵢ − ȳ = (xᵢ + 2) − (x̄ + 2) = xᵢ − x̄.","Kvadrati odstupanja ostaju isti, pa se standardna devijacija ne mijenja."]
+  why:["Za podatke 1 i 5 sredina je 3. Za 3 i 7 sredina je 5. U oba su slučaja odstupanja −2 i 2.","Razlikuj dodavanje konstante od množenja svih podataka istom konstantom."]
 },
   {id:25,type:"sa",topic:"al",points:1,
   q:"Izraz x³ + 27 zapišite u obliku umnoška binoma i trinoma.",

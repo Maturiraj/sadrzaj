@@ -27,6 +27,13 @@ describe('podaci sociologije', () => {
   it('tekst nema ostataka uvoza iz PDF-a', () => {
     const text = ({ q, sol }) => JSON.stringify([q, sol ?? null])
     expect(failing((entry) => /[\u0400-\u04ff]|\\\\u[0-9a-f]{4}/i.test(text(entry)))).toEqual([])
+    expect(failing((entry) => /\b(drustv|kljucn|vrsnjac)/i.test(text(entry)))).toEqual([])
     expect(failing(({ q }) => /^\p{Ll}/u.test(q.q))).toEqual([])
+    expect(failing(({ q }) => q.opts?.some((option) => /\p{Ll}\.? \d{1,2}$/u.test(option)))).toEqual([])
+  })
+
+  it('potpitanje nosi najviše jednu oznaku crte za odgovor', () => {
+    expect(failing(({ q }) => /[?.] [^?.]{2,90}: ?_? ?[^?.:]{2,90}: ?_?$/.test(q.q)
+      || /^[^?]{2,90}: ?_? ?[^?:]{2,90}: ?_?$/.test(q.q))).toEqual([])
   })
 })

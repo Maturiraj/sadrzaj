@@ -10,6 +10,7 @@ Ovo je modul aplikacije Maturiraj. Paketi, okvir i zaključane verzije modula su
 - Pojedinačne datoteke: `lib/data/pojmovi.js`, `lib/data/subjectCategories.js`, `lib/data/subjects.js`, `scripts/distraktori-extract.mjs`, `scripts/distraktori-merge.mjs`, `scripts/gen-distractors.mjs`.
 - Uvoz `@/...` može voditi u drugi modul. Vlasnika pokazuje `../app/integration/ownership.json`, a tuđu datoteku mijenjaj u njezinu repozitoriju.
 - `content/` je javan i ne smije sadržavati rješenja. Ona idu u `lib/data/<predmet>/secrets/`.
+- Novo pitanje iz sociologije dobiva i objašnjenje (`exp`) u `secrets/`. Bez njega simulator za svaki klik poziva AI.
 - Generirane datoteke za Discere ne uređuj ručno: generator je `scripts/gen-discere-exams.mjs` u modulu `ispiti`.
 
 ## Provjera
@@ -17,10 +18,10 @@ Ovo je modul aplikacije Maturiraj. Paketi, okvir i zaključane verzije modula su
 Jednom pokreni `npm ci` u `../app`, zatim iz ovog repozitorija:
 
 ```
-node ../app/scripts/integration/provjeri-modul.mjs
+node ../app/scripts/integration/provjeri-modul.mjs sadrzaj
 ```
 
-- Modul još nema svojih testova, pa ovo pokreće sve testove aplikacije. Nove dodaj u `__tests__/sadrzaj/`.
+- Bez područja pokreće sve testove aplikacije.
 - `--dev` pokreće aplikaciju i prati izmjene.
 
 ## Rad

@@ -36,4 +36,10 @@ describe('podaci sociologije', () => {
     expect(failing(({ q }) => /[?.] [^?.]{2,90}: ?_? ?[^?.:]{2,90}: ?_?$/.test(q.q)
       || /^[^?]{2,90}: ?_? ?[^?:]{2,90}: ?_?$/.test(q.q))).toEqual([])
   })
+
+  it('pitanje „koji je od navedenih“ ima ponuđene odgovore, a ogledni odgovor nije samo slovo', () => {
+    expect(failing(({ q, sol }) => ['sa', 'es'].includes(q.type)
+      && !(String(sol?.ans ?? sol?.ex ?? '').trim().length > 1))).toEqual([])
+    expect(failing(({ q }) => ['sa', 'es'].includes(q.type) && /^Koj\p{Ll}+ (se |je |su )?od navedenih/u.test(q.q))).toEqual([])
+  })
 })

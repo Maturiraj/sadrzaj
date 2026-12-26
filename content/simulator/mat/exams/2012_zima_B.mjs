@@ -253,7 +253,7 @@ export const qs = [
   ,"Diagnostic: A) 1,8; B) 3,4; C) 5,1 ✓; D) 9,6.","Pravilo: broj se promatra kao racionalan/iracionalan; provjeri vrstu i operaciju.","Intuicija: rezultat između minimalne i maksimalne moguće vrijednosti ✓","Alt metoda: provjeri brojčano supstitucijom ili drugačijim postupkom.","Postupak: razdvoji brojnik i nazivnik, pretvori u istu jedinicu, izračunaj."]
 },
 {id:2,type:"mc",warn:"Pazi: 10^1,5 = 10·√10 ≈ 31,62; pa ·2; zaokruži na 3 decimale.",topic:"br",points:1,
-  q:"Koliko je 2·10¹·⁵ zaokruženo na tri decimale?",
+  q:"Koliko je 2 · 10^(1,5) zaokruženo na tri decimale?",
   opts:["63,245","63,246","89,442","89,443"],
   sol:{cl:"B",alt:["B","b","B)","b)","B.","b.","(B)","(b)"]},
   steps:[

@@ -299,10 +299,14 @@ export const qs = [
   },
   {id:6,type:"mc",warn:"Pazi: ≥−5 zatvoreno [, < 1/2 otvoreno ⟩ → interval [−5, 1/2⟩.",topic:"br",points:1,
    q:"Koji od navedenih intervala predstavlja skup svih realnih brojeva koji su veći ili jednaki -5 i manji od 1/2?",
-   opts:["[-5, 1/2]","⟨-5, 1/2)","[-5, 1/2⟩","(-5, 1/2)"],
+   opts:["[−5, [FRAC:1|2]]","[−5, [FRAC:1|2]⟩","⟨−5, [FRAC:1|2]]","⟨−5, [FRAC:1|2]⟩"],
    sol:{cl:"B",alt:["B","b","B)","b)","B.","b.","(B)","(b)"]},
-   exp:"Veći ili jednaki -5 → zatvoreno s lijeva: [-5. Manji od 1/2 → otvoreno s desna: 1/2). Dakle: [-5, 1/2⟩.",
-  steps:[{txt:"Q: skup brojeva ≥ -1 i strogo < 3. Treba prepoznati interval."},{txt:"Korak 1 — uvjet \"veći ili jednak -1\" znači interval počinje s -1 i uključuje ga: [-1, ..."},{txt:"Korak 2 — uvjet \"strogo manji od 3\" znači interval završava u 3 ali ne uključuje ga: ..., 3⟩."},{txt:"Spoj: [-1, 3⟩ — zatvoreni lijevi rub, otvoreni desni.",final:true},{txt:"Test granica: x = -1: -1 ≥ -1 ✓ I -1 < 3 ✓ → uključen.",final:true,note:"verifikacija"},{txt:"Test desnog: x = 3: 3 ≥ -1 ✓ ali 3 < 3 NE → isključen ✓.",final:true,note:"verifikacija"},{txt:"Intuicija: \\\"veći ili jednak\\\" = zatvoreno; \\\"strogo veći\\\" = otvoreno; analogno za drugu stranu.",note:"diagnostika",final:true},{txt:"Sažetak postupka: Pravilo notacije intervala: [ ili ] = zatvoreno (uključeno); ⟨ ili ⟩ = otvoreno (isključeno).",note:"postupak",final:true},{txt:"Intuicija: Postupak: identificiraj granice i odluči po simbolu nejednakosti (≥ → [, > → ⟨).",note:"intuicija",final:true},{txt:"Točan odgovor: B ✓",note:"odgovor",final:true}],
+   exp:"Donja je granica uključena jer uvjet glasi x ≥ −5. Gornja je granica isključena jer uvjet glasi x < 1/2.",
+  steps:[
+    {txt:"Uvjet x ≥ −5 uključuje donju granicu intervala."},
+    {txt:"Uvjet x < 1/2 isključuje gornju granicu intervala."},
+    {txt:"Lijevo ide uglata zagrada, a desno otvorena intervalna zagrada."}
+  ],
    why:["Pravilo notacije intervala: [ ili ] = zatvoreno (uključeno); ⟨ ili ⟩ = otvoreno (isključeno).","Postupak: identificiraj granice i odluči po simbolu nejednakosti (≥ → [, > → ⟨).","Intuicija: \"veći ili jednak\" = zatvoreno; \"strogo veći\" = otvoreno; analogno za drugu stranu.","Česta greška: pomiješati ⟨ i [ — ovaj smjer označava UKLJUČIVANJE granice, ne smjer brojeva.","Diagnostic: A) ⟨-1, 3⟩ — ne uključuje -1; B) [-1, 3⟩ — odgovor C ⟨-1, 3] — ne uključuje -1; D) [-1, 3] — uključuje 3.","Provjera: x = -1 mora biti u intervalu; x = 3 ne smije biti u intervalu → B."]
   },
   {id:7,type:"mc",warn:"Pazi: pretvori jedinice — 1 oz = 28,35 g, 1 in³ = (2,54)³ cm³; pa podijeli pažljivo.",topic:"br",points:1,

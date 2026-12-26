@@ -333,23 +333,14 @@ function Svg12_2023Bj(){
 export const qs = [
   {id:1,type:"mc",warn:"Pazi: provjeri svaku tvrdnju zasebno.",topic:"br",points:1,
   q:"Koja je od navedenih tvrdnja točna?",
-  opts:["0,467 je racionalni broj","1/2 je iracionalni broj","2/3 je racionalni broj (pod korijenom)","3,456 je iracionalni broj"],
+  opts:["0,46̇7̇ je racionalni broj","[FRAC:1|2] je iracionalni broj","[FRAC:√2|3] je racionalni broj","3,456 je iracionalni broj"],
   sol:{cl:"A",alt:["A","a","A)","a)","A.","a.","(A)","(a)"]},
   steps:[
-     {txt:"Racionalan broj = može se zapisati kao razlomak p/q (cijeli p, q ≠ 0); iracionalan = ne može."},
-     {txt:"A) 0,467 = 467/1000 — konačna decimala, racionalan ✓"},
-     {txt:"B) 1/2 = 0,5 — već razlomak, racionalan (NE iracionalan)."},
-     {txt:"C) Tvrdnja se odnosi na √(2/3) koji je iracionalan (ne racionalan)."},
-     {txt:"D) 3,456 — konačna decimala, racionalan (ne iracionalan). Odgovor A.",final:true,note:"odgovor"},
-     {txt:"Provjera: 0,467 = 467/1000 ✓; konačne i periodske decimale = racionalni; neperiodske beskonačne = iracionalni",note:"verifikacija"},
-     {txt:"Distraktori: B/C/D pomiješaju 'iracionalan' i 'racionalan'.",note:"diagnostika", final:true},{txt:"Sažetak postupka: Pravilo: konačna decimala = racionalna; periodička decimala = racionalna; neperiodička beskonačna = iracionalna.",note:"postupak",final:true},{txt:"Intuicija: ako broj može stati u 'pravu' decimalnu reprezentaciju (konačnu ili ponavljajuću), racionalan je.",note:"intuicija",final:true}
-   ],
-  why:[
-     "Pravilo: konačna decimala = racionalna; periodička decimala = racionalna; neperiodička beskonačna = iracionalna.",
-     "Intuicija: ako broj može stati u 'pravu' decimalnu reprezentaciju (konačnu ili ponavljajuću), racionalan je.",
-     "Česta greška: pretpostaviti da su sve decimale iracionalne; ili obrnuto.",
-     "Alt metoda (provjera): brojevi sa završetkom u 5 (0,5; 0,25; itd.) su uvijek racionalni ✓"
-   ,"Provjera: 0,467 = 467/1000 ✓; konačne i periodske decimale = racionalni; neperiodske beskonačne = iracionalni","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO)."]
+    {txt:"Točke iznad znamenaka označavaju period. Konačni i periodični decimalni zapisi predstavljaju racionalne brojeve."},
+    {txt:"Razlomak cijelih brojeva s nenultim nazivnikom racionalan je."},
+    {txt:"Dijeljenje iracionalnog broja nenultim racionalnim brojem daje iracionalni broj."}
+  ],
+  why:["Periodičan decimalni zapis može se pretvoriti u razlomak cijelih brojeva.","U jednoj je tvrdnji korijen samo u brojniku i nazivnik je izvan korijena."]
 },
   {id:2,type:"mc",warn:"Pazi: suprotni → a = −b → a + b = 0 (recipročni bi imali a·b = 1).",topic:"br",points:1,
   q:"Koja je jednakost točna za suprotne brojeve a i b?",

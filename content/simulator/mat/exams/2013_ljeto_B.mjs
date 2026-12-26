@@ -289,18 +289,16 @@ export const qs = [
   ],
   why:["Interval (a,b) ne uključuje rubove. -7/2=-3,5. Cijeli između -3,5 i 3: -3,-2,-1,0,1,2 → 6 cijel.","Provjera: izračunaj kalkulatorom da potvrdiš decimalnu aproksimaciju (ili obratno).","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO).","Veza s gradivom: skupovi brojeva su hijerarhijski (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ) — osnova za sve matematike.","Provjera kategorije: uvijek provjeri pripadnost broja skupu (ℕ, ℤ, ℚ, ℝ) prije primjene operacija.","Tipičan propust: smatrati √2 racionalnim ili 0 prirodnim brojem (definicija ℕ se može razlikovati)."]},
   {id:2,type:"mc",warn:"Pazi: 3⁻² = 1/9, −3⁻² = −1/9, (−3)² = 9; usporedi vrijednosti.",topic:"br",points:1,
-  q:"Zadani su brojevi K = 3⁻², L = −3⁻², M = −32, N = (−3)². Što je od navedenoga točno?",
+  q:"Zadani su brojevi K = 3⁻², L = −3⁻², M = −3², N = (−3)². Što je od navedenoga točno?",
   opts:["K=L","K<M","L>N","M≠N"],
   sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
   exp:"K=1/9, L=−1/9, M=−9, N=9. M≠9 = N? M=−9≠N=9 → D točno.",
   steps:[
-    {txt:"K = 3⁻² = 1/9"},
-    {txt:"L = −3⁻² = −1/9"},
-    {txt:"M = −32 = −9"},
-    {txt:"N = (−3)² = +9"},
-    {txt:"M = −9 ≠ 9 = N → M≠N ✓"},{txt:"Analiza distractora: A/B/C: kriva primjena definicije suprotnih skupova.",final:true,note:"diagnostika"},{txt:"Provjera: M={-9} i N={9}; −9≠9 → M≠N ✓",final:true,note:"verifikacija"},{txt:"Točan odgovor: D ✓",note:"odgovor",final:true},{txt:"Sažetak postupka: Provjeri svaki izraz: K=3⁻²=1/9, L=-3⁻²=-1/9, M=-32=-9, N=(-3)²=9. M≠N.",note:"postupak",final:true},{txt:"Intuicija: Dodatak (intuicija).",note:"intuicija",final:true}
+    {txt:"Negativan eksponent daje recipročnu vrijednost. U L minus ostaje izvan potencije."},
+    {txt:"U M se kvadrira samo broj 3, a u N se zbog zagrada kvadrira i predznak."},
+    {txt:"Usporedi dobivene vrijednosti sa svakom ponuđenom tvrdnjom."}
   ],
-  why:["Provjeri svaki izraz: K=3⁻²=1/9, L=-3⁻²=-1/9, M=-32=-9, N=(-3)²=9. M≠N.","Provjera redom veličine: rezultat je u očekivanom intervalu (npr. postotak između 0 i 100).","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO).","Veza s gradivom: skupovi brojeva su hijerarhijski (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ) — osnova za sve matematike.","Provjera kategorije: uvijek provjeri pripadnost broja skupu (ℕ, ℤ, ℚ, ℝ) prije primjene operacija.","Tipičan propust: smatrati √2 racionalnim ili 0 prirodnim brojem (definicija ℕ se može razlikovati)."]},
+  why:["Minus izvan zagrada primjenjuje se nakon potenciranja.","Zagrade određuju je li negativan predznak dio baze."]},
   {id:3,type:"mc",warn:"Pazi: na osi apscisa (x) je y-koordinata jednaka 0.",topic:"anal",points:1,
   q:"Koja od navedenih točaka koordinatnoga sustava leži na osi apscisa (osi x)?",
   opts:["(−1,1)","(0,−3)","(1,−1)","(3,0)"],
@@ -374,7 +372,7 @@ export const qs = [
 },
   {id:9,type:"mc",warn:"Pazi: pomnoži s m/h → sm/h = t − z → z = t − sm/h.",topic:"al",points:1,
   q:"Čemu je jednako z iz formule s = (h/m)(t−z)?",
-  opts:["z=ht−ms","z=ht+ms","z=ht−ms/h","z=ht+ms/h"],
+  opts:["z = ht − ms","z = ht + ms","z = [FRAC:ht − ms|h]","z = [FRAC:ht + ms|h]"],
   sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
   exp:"ms = h(t−z) ⇒ ms = ht−hz ⇒ hz = ht−ms ⇒ z = (ht−ms)/h.",
   steps:[

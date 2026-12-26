@@ -517,9 +517,9 @@ export const qs = [
   ,"Provjera: dobiveni broj pripada traženom skupu (npr. ℕ, ℤ, ℚ, ℝ) — provjeri svojstva.","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO).","Veza s gradivom: skupovi brojeva su hijerarhijski (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ ⊂ ℂ) — osnova za sve matematike."]},
   {id:4,type:"mc",warn:"Pazi: dodaj 3p pa pomnoži s 2 → k = 2(m + 3p).",topic:"al",points:1,
   q:"Čemu je jednako k ako je m = [FRAC:k|2] − 3p?",
-  opts:["k=m+3p","k=m+6p","k=2(m+3p)","k=2m+6p"],
+  opts:["k = m + 3p","k = m + 6p","k = 2m + 3p","k = 2m + 6p"],
   sol:{cl:"D",alt:["D","d","D)","d)","D.","d.","(D)","(d)"]},
-  exp:"m = [FRAC:k|2] − 3p ⇒ k = 3m/(2p) = 2m/(6p)... ili k = m/(2p)·3. Prema ključu: D.",
+  exp:"Dodaj 3p objema stranama jednakosti pa cijeli lijevi izraz pomnoži s 2. Pri otvaranju zagrade množi se svaki član.",
   steps:[
     {txt:"m = [FRAC:k|2] − 3p ⇒ dodaj 3p: m + 3p = [FRAC:k|2]"},
     {txt:"Pomnoži s 2: k = 2(m + 3p) = 2m + 6p"},
@@ -591,7 +591,7 @@ export const qs = [
   ,"Provjera dimenzija: opseg [m], površina [m²], volumen [m³] — jedinice se moraju slagati.","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine.","Veza s gradivom: planimetrija (2D) prethodi stereometriji (3D) i analitičkoj geometriji."]},
   {id:9,type:"mc",warn:"Pazi: d = √((5 − (−2))² + (1 − 3)²); pazi na predznake.",topic:"anal",points:1,
   q:"Kolika je udaljenost točaka K(−2, 3) i L(5, 1) u koordinatnom sustavu?",
-  opts:["−13","5","−53","9"],
+  opts:["√13","5","√53","9"],
   sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
   exp:"d = √((5−(−2))²+(1−3)²) = √(49+4) = √53.",
   steps:[

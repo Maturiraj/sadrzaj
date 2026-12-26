@@ -376,7 +376,7 @@ export const qs = [
 },
   {id:7,type:"mc",warn:"Pazi: faktoriziraj nazivnike (x² − 3x = x(x − 3), 9 − x² = (3 − x)(3 + x)), pa skrati pažljivo.",topic:"al",points:1,
   q:"Što je rezultat sređivanja izraza ([FRAC:4x + 12|x² − 3x] + [FRAC:x|9 − x²]) · [FRAC:x + 3|x + 6] − [FRAC:5|x − 3], za sve x za koje je izraz definiran?",
-  opts:["−2/x","2/x","10(x + 3)/x(x − 3)","2(x − 3)/5x(x + 3)"],
+  opts:["−[FRAC:2|x]","[FRAC:2|x]","[FRAC:10(x + 3)|x(x − 3)]","[FRAC:2(x − 3)|5x(x + 3)]"],
   sol:{cl:"A",alt:["A","a","A)","a)","A.","a.","(A)","(a)"]},
   steps:[
     {txt:"Faktorizacija nazivnika: x² − 3x = x(x − 3); 9 − x² = (3 − x)(3 + x) = −(x − 3)(x + 3)."},

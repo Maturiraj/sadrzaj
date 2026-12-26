@@ -10,7 +10,7 @@ function Svg28_2017Blj(){
   const toY=v=>pad.t+((yMax-v)/(yMax-yMin))*iH;
   // Posuda 3dL: T=2+1.2t, posuda 2dL: T=14+0.8t
   const p1=[],p2=[];
-  for(let t=0;t<=15;t+=0,5){
+  for(let t=0;t<=15;t+=0.5){
     const t1=2+1.2*t,t2=14+0.8*t;
     if(t1<=yMax)p1.push(toX(t).toFixed(1)+","+toY(t1).toFixed(1));
     if(t2<=yMax)p2.push(toX(t).toFixed(1)+","+toY(t2).toFixed(1));

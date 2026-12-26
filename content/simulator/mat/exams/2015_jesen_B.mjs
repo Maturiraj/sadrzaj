@@ -1,6 +1,8 @@
 // AUTO-GENERATED from mat-simulator monolith (v2: SVG co-located + qImages). Do not edit by hand.
 import React from 'react';
 const e = React.createElement;
+let _s15jk = 0;
+const _uid15j = () => "u15j" + (++_s15jk);
 
 function SvgZad28_2015JB(){
   const uid=()=>"t28"+(++_s15jk);

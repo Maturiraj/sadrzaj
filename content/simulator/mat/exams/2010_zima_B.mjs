@@ -465,10 +465,10 @@ export const qs = [
 },
 {id:10,type:"mc",topic:"al",points:1,
   q:"Koji je rezultat skraćivanja razlomka [FRAC:xy|xy−x], za x ≠ 0, y ≠ 1?",
-  warn:"Pazi: ne skratiti krivo, npr.",
-  opts:["y/y−x","−1/x","y/y−1","−1/y"],
+  warn:"Prije kraćenja izdvoji zajednički faktor u nazivniku.",
+  opts:["[FRAC:y|y−x]","−[FRAC:1|x]","[FRAC:y|y−1]","−[FRAC:1|y]"],
   sol:{cl:"C",alt:["C","c","C)","c)","C.","c.","(C)","(c)"]},
-  exp:"(xy − x) / xy = x(y − 1) / xy = (y − 1) / y.",
+  exp:"[FRAC:xy|xy−x] = [FRAC:xy|x(y−1)] = [FRAC:y|y−1].",
   steps:[
     {txt:"Razlomak: [FRAC:xy|xy−x] — faktoriziramo nazivnik: xy − x = x(y − 1)",note:"postav"},
     {txt:"[FRAC:xy|x(y−1)] — skratimo x (x ≠ 0)"},

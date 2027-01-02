@@ -1234,30 +1234,14 @@ export const qs = [
      "Provjera predznaka diskriminantne nejednadžbe: 4k² − 12k − 9 > 0 ima dva korijena, vrijedi izvan njih (parabola s a > 0)."
    ,"Provjera s k = 0 (∈ presjek? (3 − 3√2)/2 ≈ −1,12; 0 > −1,12, NIJE u rješenju): f(x) = −3x² − 3x = −3x(x + 1) — nije uvijek negativna (npr. f(0) = 0). Ispravno odbačeno ✓"]
   },
-  {id:40,type:"sa",topic:"anal",points:4,
-   q:"Pravac prolazi točkom T(8, 16) i s pozitivnim dijelovima koordinatnih osi određuje trokut minimalne moguće površine. Kolika je mjera kuta koji pravac zatvara s osi ordinata?",
-   sol:{ans:"≈ 26°33'54\"\", tj. arctg(1/2)",solFormula:{pre:""},alt:["26°33'54","arctg(1/2)","arctan(1/2)","arctg(0.5)","0.4636 rad"], ex:"Optimizacija površine trokuta: postaviti P(k) kao funkciju nagiba, derivirati, naći stacionarne točke. KRITIČNO: provjeriti je li ekstrem maksimum ili minimum, i postoji li uopće. Ako je P(k) neograničena odozgo, maksimum NE POSTOJI."},
-  steps:[
-     {txt:"Pravac y = kx + l, k < 0 (silazni), prolazi T(8, 16) → l = 16 − 8k."},
-     {txt:"Sjecišta s osima: x-presjek x₀ = −l/k = (8k − 16)/k = 8 − 16/k; y-presjek y₀ = l = 16 − 8k."},
-     {txt:"Površina trokuta: P(k) = (1/2)·x₀·y₀ = (1/2)·(8 − 16/k)·(16 − 8k)."},
-     {txt:"Sredimo: P(k) = (1/2)·[128 − 64k − 256/k + 128] = (1/2)·[256 − 64k − 256/k] = 128 − 32k − 128/k."},
-     {txt:"Analiza limesa: k → 0⁻ (zdesna od 0, gledamo negativne k blizu 0) → P → +∞ (jer −128/k → +∞ za k → 0⁻)."},
-     {txt:"Stoga P(k) je NEOGRANIČENA odozgo na k ∈ (−∞, 0) — maksimum NE POSTOJI."},
-     {txt:"Postoji MINIMUM: P'(k) = −32 + 128/k² = 0 → k² = 4 → k = −2 (zbog k < 0). P(−2) = 128 + 64 + 64 = 256."},
-     {txt:"Kut s y-osi (osi ordinata) za nagib k = −2: tg(kut) = 1/|k| = 1/2 (kut između pravca i okomice/y-osi)."},
-     {txt:"α = arctg(1/2) ≈ 26,5651° = 26°33'54\" — ALI to je za trokut MINIMALNE površine, ne maksimalne."},
-     {txt:"Provjera analize: za pravac kroz T(8, 16) s nagibom k = −2 — y = −2x + 32; x-presjek 16, y-presjek 32; P = (1/2)·16·32 = 256 ✓ (minimum, ne maksimum).",note:"verifikacija"},
-     {txt:"Provjera neograničenosti odozgo: za k = −0,001 — x₀ = 8 + 16000 = 16008; y₀ = 16,008; P ≈ 128 064 (vrlo velika) ✓",note:"verifikacija", final:true},{txt:"Intuicija: ako P → ∞ na rubu domene, max ne postoji (samo minimum može postojati u nutrini).",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: optimizacija funkcije — derivirati, naći nule, OBAVEZNO klasificirati (max/min/sedlasta točka) i provjeriti rubne uvjete.",note:"postupak",final:true},{txt:"Točan odgovor: Mjera kuta ne može se odrediti jer trokut maksimalne površine ne postoji. (26°33 ✓",note:"odgovor",final:true}
-   ],
-   why:[
-     "Pravilo: optimizacija funkcije — derivirati, naći nule, OBAVEZNO klasificirati (max/min/sedlasta točka) i provjeriti rubne uvjete.",
-     "Intuicija: ako P → ∞ na rubu domene, max ne postoji (samo minimum može postojati u nutrini).",
-     "Česta greška: prihvatiti stacionarnu točku kao maksimum bez analize predznaka druge derivacije ili rubova.",
-     "Alt metoda (provjera): druga derivacija P''(k) = −256/k³ > 0 za k < 0 → konveksna → točka k = −2 je MINIMUM (ne maksimum) ✓",
-     "Provjera neograničenosti: vrhunac k → 0⁻ ili k → −∞ — oba slučaja P → +∞, pa supremum nije postignut."
-   ,"Provjera analize: za pravac kroz T(8, 16) s nagibom k = −2 — y = −2x + 32; x-presjek 16, y-presjek 32; P = (1/2)·16·32 = 256 ✓ (minimum, ne maksimum)."]
-  }
+  {id:40,
+    type:"sa",
+    topic:"anal",
+    points:4,
+    q:"Pravac prolazi točkom T(8, 16) i s pozitivnim dijelovima koordinatnih osi određuje trokut maksimalne moguće površine. Kolika je mjera kuta koji pravac zatvara s osi ordinata?",
+    sol:{"ans":"Maksimalna površina ne postoji pa se kut ne može odrediti.","alt":["Maksimum ne postoji","Kut se ne može odrediti","Trokut maksimalne površine ne postoji"]},
+    steps:[{"txt":"Zapiši pravac u obliku y = −ax + 16 + 8a, gdje je a > 0. Odsječci na osima dugi su 8 + 16/a i 16 + 8a.","final":false},{"txt":"Površina je P(a) = 128 + 32a + 128/a. Za proizvoljno velik a i površina je proizvoljno velika. Maksimum ne postoji pa traženi kut nije određen.","final":false},{"txt":"Za minimum vrijedi 32a = 128/a, odnosno a = 2. Samo u toj varijanti kut s osi y iznosi arctan(1/2) ≈ 26°33′54″.","final":true}],
+    why:["Zapiši pravac u obliku y = −ax + 16 + 8a, gdje je a > 0. Odsječci na osima dugi su 8 + 16/a i 16 + 8a.","Površina je P(a) = 128 + 32a + 128/a. Za proizvoljno velik a i površina je proizvoljno velika. Maksimum ne postoji pa traženi kut nije određen.","Za minimum vrijedi 32a = 128/a, odnosno a = 2. Samo u toj varijanti kut s osi y iznosi arctan(1/2) ≈ 26°33′54″."]}
 ];
 
 export const qImages = {

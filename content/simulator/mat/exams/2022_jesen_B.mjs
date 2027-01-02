@@ -893,24 +893,16 @@ export const qs = [
      "Alt metoda (provjera): nova cijena tenisica = 1288 − 0,2·1288 = 0,8·1288 = 1030,40 ✓"
    ,"Provjera: trenirka 920 + tenisice 1030,40 = 1950,40 ✓; uštedjeno 1288 − 1030,40 = 257,60 = 20 % od 1288 ✓","Tipičan propust: zamijeniti predznak pri premještanju člana kroz jednakost; ili podijeliti s izrazom koji može biti 0 (gubi se rješenje)."]
   },
-  {id:29.1,img:true,type:"sa",topic:"geom",points:1,img:true,
-   context:"Zadatak 29 (1. dio od 2):",
-   q:"Duljine stranica pravokutnoga trokuta su x, y, z i vrijedi x² = y² − z². U prazne kvadratiće na skici upišite duljine stranica koje nedostaju.",
-   sol:{ans:"pravokutan trokut: x = hipotenuza (kateta), y = hipotenuza, z = druga kateta — prazne pozicije: x (vrh), z (kvadratić iznad), y (kvadratić ispod)",alt:["y i z","y, z","gornji kvadratić: z, donji: y","z gore, y dolje"]},
-  steps:[
-     {txt:"Iz x² = y² − z² → y² = x² + z². Ovo je Pitagora s y kao hipotenuzom (najduža stranica)."},
-     {txt:"x i z su katete (uz pravi kut), y je hipotenuza."},
-     {txt:"Iz skice: x je već označen kao gornja stranica (suprotna pravom kutu) — ali, ako je x ⟂ z, onda je y nasuprot pravom kutu = hipotenuza."},
-     {txt:"Stoga: jedan prazan kvadratić = z (gore, druga kateta), drugi = y (dolje, hipotenuza)."},
-     {txt:"Provjera: Pitagorin teorem za pravokutni trokut: zbroj kvadrata kateta = kvadrat hipotenuze ✓",note:"verifikacija", final:true},{txt:"Intuicija: izraz x² = y² − z² ekvivalentan je Pitagori uz y kao hipotenuzu.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: u pravokutnom trokutu, hipotenuza je nasuprot pravom kutu i najduža stranica.",note:"postupak",final:true},{txt:"Točan odgovor: pravokutan trokut: x = hipotenuza (kateta), y = hipotenuza, z = druga kateta — p ✓",note:"odgovor",final:true}
-   ],
-   why:[
-     "Pravilo: u pravokutnom trokutu, hipotenuza je nasuprot pravom kutu i najduža stranica.",
-     "Intuicija: izraz x² = y² − z² ekvivalentan je Pitagori uz y kao hipotenuzu.",
-     "Česta greška: brkati katete i hipotenuzu; ili krivo interpretirati 'duljine koje nedostaju'.",
-     "Alt metoda (provjera): logičkom analizom — y najveća, jer je iz formule jasna; ostale dvije su katete."
-   ,"Provjera: Pitagorin teorem za pravokutni trokut: zbroj kvadrata kateta = kvadrat hipotenuze ✓","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine."]
-  },
+  {id:29.1,
+    img:true,
+    type:"sa",
+    topic:"geom",
+    points:1,
+    context:"Zadatak 29 (1. dio od 2):",
+    q:"Duljine stranica pravokutnoga trokuta su x, y, z i vrijedi x² = y² − z². U prazne kvadratiće na skici upišite duljine stranica koje nedostaju.",
+    sol:{"ans":"z uz okomitu katetu, y uz hipotenuzu","alt":["z gore, y dolje","z, y"]},
+    steps:[{"txt":"Prebaci z² na lijevu stranu. Iz x² + z² = y² vidi se da je y hipotenuza jer je njezin kvadrat jednak zbroju kvadrata kateta.","final":false},{"txt":"Uz kosu stranicu nasuprot pravom kutu upiši y, a uz okomitu katetu z. Vodoravna kateta već je označena s x.","final":true}],
+    why:["Prebaci z² na lijevu stranu. Iz x² + z² = y² vidi se da je y hipotenuza jer je njezin kvadrat jednak zbroju kvadrata kateta.","Uz kosu stranicu nasuprot pravom kutu upiši y, a uz okomitu katetu z. Vodoravna kateta već je označena s x."]},
   {id:29.2,type:"sa",topic:"trig",points:1,
    context:"Zadatak 29 (2. dio od 2):",
    q:"Zbroj je mjera dvaju kutova trokuta 76°, a duljina stranice nasuprot trećemu kutu 23 cm. Kolika je mjera kuta nasuprot stranici duljine 16 cm?",

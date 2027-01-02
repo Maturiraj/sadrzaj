@@ -1361,52 +1361,16 @@ export const qs = [
       "Okrugle zagrade jer je < (stroga nejednadžba) — rubovi 2 i 3 nisu uključeni."
     ]
   },
-  {
-    id: "21b",
-    type: "sa",
-    topic: "kv",
-    points: 1,
-    q: "Riješite nejednadžbu 0,1⁵ˣ⁻³ ≤ 1. Rješenje zapišite pomoću intervala.",
-    sol: {
-      ans: "⟨[FRAC:3|5], +∞⟩",
-      solFormula: {
-        pre: "[",
-        frac: [
-          ["3", "5"]
-        ],
-        post: ", +∞⟩"
-      },
-      alt: ["[3/5, +∞⟩", "[0,6; +∞⟩", "x ≥ 3/5", "x ≥ 0,6"]
-    },
-    exp: "1 = 0,1⁰. Dakle 0,1⁵ˣ⁻³ ≤ 0,1⁰. Baza 0,1 < 1 → eksponencijalna je opadajuća → nejednakost se OBRĆE: 5x − 3 ≥ 0 → x ≥ 3/5.",
-    steps: [
-      {
-        txt: "0,1⁵ˣ⁻³ ≤ 1 = 0,1⁰",
-        note: "1 = 0,1⁰"
-      },
-      {
-        txt: "Baza 0,1 < 1  →  eksponent se PREOKREĆE pri ≤",
-        note: "za b < 1: bᵃ ≤ bᶜ ⟺ a ≥ c"
-      },
-      {
-        txt: "5x − 3 ≥ 0  →  5x ≥ 3  →  x ≥ 3/5"
-      },
-      {
-        txt: "→ Rješenje: [3/5, +∞⟩",
-        final: true
-      }
-    ,
-      {
-        txt: "Provjera: x=3/5: (0,1)^(5·3/5−3)=0,1^0=1 ≤ 1 ✓ (rubni); x=1: 0,1^2<1 ✓",
-        note: "verifikacija"
-      }],
-    why: [
-      "Eksponencijalna bᵃ < bᵇ: ako b>1 → a<b (isti smjer). Ako 0<b<1 → a>b (obrat!).",
-      "Baza 0,1 < 1 → obrtamo nejednakost pri usporedbi eksponenata.",
-      "0,1⁰ = 1, pa desna strana postaje 0,1⁰."
-    ],
-    warn: "Ključna zamka: baza 0,1 < 1 → nejednakost se OBRĆE! Kod baze > 1 ne bi se obrtala."
-  },
+  {id:"21b",
+    type:"sa",
+    topic:"kv",
+    points:1,
+    q:"Riješite nejednadžbu 0,1⁵ˣ⁻³ ≤ 1. Rješenje zapišite pomoću intervala.",
+    sol:{"ans":"[[FRAC:3|5], +∞⟩","solFormula":{"pre":"[","frac":[["3","5"]],"post":", +∞⟩"},"alt":["[3/5, +∞⟩","[0,6; +∞⟩","x ≥ 3/5","x ≥ 0,6"]},
+    exp:"Budući da je 0,1 između 0 i 1, potencija pada kad eksponent raste. Usporedi je s 1 = 0,1⁰. Iz 5x−3 ≥ 0 slijedi x ≥ 3/5. Na granici je vrijednost upravo 1 pa je interval [3/5, +∞⟩.",
+    steps:[{"txt":"Budući da je 0,1 između 0 i 1, potencija pada kad eksponent raste. Usporedi je s 1 = 0,1⁰.","final":false},{"txt":"Iz 5x−3 ≥ 0 slijedi x ≥ 3/5. Na granici je vrijednost upravo 1 pa je interval [3/5, +∞⟩.","final":true}],
+    why:["Budući da je 0,1 između 0 i 1, potencija pada kad eksponent raste. Usporedi je s 1 = 0,1⁰.","Iz 5x−3 ≥ 0 slijedi x ≥ 3/5. Na granici je vrijednost upravo 1 pa je interval [3/5, +∞⟩."],
+    warn:"Ključna zamka: baza 0,1 < 1 → nejednakost se OBRĆE! Kod baze > 1 ne bi se obrtala."},
   {
     id: "22a",
     type: "sa",

@@ -389,224 +389,209 @@ export const qs = [
   context:"Zadatak 18 (1. dio od 2):",
   q:"Odredite jednadžbu pravca koji prolazi kroz ishodište i okomit je na pravac s jednadžbom y = −(1/9)x + 2.",
   sol:{ans:"y = 9x", alt:["Y = 9x","y = 9x","y=9x","≈ y = 9x"]},
-  why:["Pravilo: direktna proporcionalnost → linearna funkcija kroz ishodište y = kx.","Intuicija: k je konstanta proporcionalnosti.","Česta greška: dodati slobodni član (y = kx + n).","Provjera ključa: y = 9x.","Provjera grafom: nacrtaj krivulje i vizualno potvrdi sjecište / dodir / paralelnost.","Tipičan propust: krivo postaviti formulu udaljenosti dviju točaka — kvadrati razlika, ne razlika kvadrata."],
-  steps:[{txt:"Direktna proporcionalnost: y = kx. Iz konteksta ključ: y = 9x."},{txt:"k = 9 — odredi iz danih vrijednosti (ako je y₀ dano za x₀: k = y₀/x₀)."},{txt:"Provjera prema ključu: y = 9x.",note:"verifikacija",final:true},{txt:"Točan odgovor: y = 9x ✓",note:"odgovor",final:true},{txt:"Intuicija: k je konstanta proporcionalnosti.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: direktna proporcionalnost → linearna funkcija kroz ishodište y = kx.",note:"postupak",final:true},{txt:"Provjera koordinatama: ako je točka na pravcu y = kx + l, uvrštavanjem x dobijemo y.",note:"verifikacija",final:true},{txt:"Alt provjera: nacrtaj graf na milimetarskom papiru i izmjeri sjecišta/udaljenosti.",note:"verifikacija",final:true}]
+  why:["Nagib zadanog pravca je −1/9. Umnožak nagiba okomitih pravaca iznosi −1 pa traženi nagib iznosi 9.", "Pravac prolazi kroz (0, 0), stoga je slobodni član 0 i vrijedi y = 9x."],
+  steps:[{txt:"Nagib zadanog pravca je −1/9. Umnožak nagiba okomitih pravaca iznosi −1 pa traženi nagib iznosi 9."},{txt:"Pravac prolazi kroz (0, 0), stoga je slobodni član 0 i vrijedi y = 9x.",final:true}]
 },
   {id:18.2, type:"sa", topic:"anal", points:1,
   context:"Zadatak 18 (2. dio od 2):",
   q:"Neka je ⃗AB = 8⃗i − 3⃗j. Koje su koordinate točke A ako je B(-5, 7)?",
   sol:{ans:"A(-13, 10)", alt:["(-13,10)","(-13, 10)","A(-13,10)","A(-13, 10)","(−13, 10)","A(−13, 10)"]},
-  why:["Pravilo: ⃗AB = B − A, pa je A = B − ⃗AB (oduzmi komponente vektora od koordinata točke B).","Intuicija: vektor AB ide OD A DO B; ako znaš B i smjer/dužinu vektora, vraćaš se 'unatrag' do A.","Česta greška: računati A = B + ⃗AB (krivi predznak) ili A = ⃗AB − B (potpuno krivo).","Provjera ključa: A(-13, 10).","Provjera: ⃗AB = B − A = (-5, 7) − (-13, 10) = (-5+13, 7-10) = (8, -3) ✓ (= 8⃗i − 3⃗j).","Tipičan propust: zaboraviti da je ⃗AB = B − A (a NE A − B); ili krivi predznak pri oduzimanju koordinata."],
-  steps:[{txt:"Formula: ⃗AB = B − A → A = B − ⃗AB."},{txt:"Komponente vektora: ⃗AB = (8, -3) iz zapisa 8⃗i − 3⃗j."},{txt:"Izračun: A = B − ⃗AB = (-5, 7) − (8, -3) = (-5 − 8, 7 − (-3)) = (-13, 10).",note:"postupak",final:true},{txt:"Provjera prema ključu: A(-13, 10).",note:"verifikacija",final:true},{txt:"Točan odgovor: A(-13, 10) ✓",note:"odgovor",final:true},{txt:"Intuicija: prva koordinata smanjuje (od -5 idemo 8 jedinica ulijevo na -13); druga raste (od 7 idemo 3 jedinice naviše na 10).",note:"intuicija",final:true},{txt:"Alt provjera (računaj unaprijed): A(-13,10) + ⃗AB(8,-3) = (-5, 7) = B ✓.",note:"verifikacija",final:true}]
+  why:["Iz AB = B − A slijedi A = B − AB.", "Oduzmi koordinate vektora od koordinata točke B. Dobivaš A = (−5 − 8, 7 − (−3)) = (−13, 10)."],
+  steps:[{txt:"Iz AB = B − A slijedi A = B − AB."},{txt:"Oduzmi koordinate vektora od koordinata točke B. Dobivaš A = (−5 − 8, 7 − (−3)) = (−13, 10).",final:true}]
 },
   {id:19.1, type:"sa", topic:"komb", points:1,
   context:"Zadatak 19 (1. dio od 2):",
   q:"Odredite n za koji vrijedi 3 · C(n-1, n-4) = 22 · C(n-2, 2).",
   sol:{ans:"n = 23", alt:["N = 23","n = 23","n=23","23","n=23.","≈ n = 23"]},
-  why:["Pravilo (simetrija): C(n, k) = C(n, n−k). Posebno C(n-1, n-4) = C(n-1, (n-1)-(n-4)) = C(n-1, 3).","Intuicija: kad indeks dna izgleda komplicirano (n-4, n-3...), provjeri može li simetrija binomnog koeficijenta dati jednostavniji oblik.","Česta greška: izračunavati C(n-1, n-4) direktno preko faktorijala s n-4 u nazivniku — daleko jednostavnije s C(n-1, 3).","Provjera ključa: n = 23.","Provjera direktnim računom: 3 · C(22, 19) = 3 · C(22, 3) = 3 · 1540 = 4620; 22 · C(21, 2) = 22 · 210 = 4620 ✓.","Tipičan propust: zaboraviti smanjiti razlomak kad se pojave isti faktori u brojniku i nazivniku (npr. (n-2)(n-3) na obje strane)."],
-  steps:[{txt:"Primijeni simetriju: C(n-1, n-4) = C(n-1, 3) (jer (n-1) - (n-4) = 3)."},{txt:"Raspiši: C(n-1, 3) = (n-1)(n-2)(n-3) / 6 i C(n-2, 2) = (n-2)(n-3) / 2."},{txt:"Uvrsti u jednadžbu: 3 · (n-1)(n-2)(n-3) / 6 = 22 · (n-2)(n-3) / 2."},{txt:"Sredi obje strane: (n-1)(n-2)(n-3) / 2 = 11 · (n-2)(n-3)."},{txt:"Podijeli s (n-2)(n-3), uz uvjet n ≥ 4 (pa su oba ≠ 0): (n-1) / 2 = 11 → n - 1 = 22 → n = 23.",note:"postupak",final:true},{txt:"Provjera prema ključu: n = 23.",note:"verifikacija",final:true},{txt:"Točan odgovor: n = 23 ✓",note:"odgovor",final:true},{txt:"Intuicija: simetrija binomnog koeficijenta dramatično pojednostavljuje pitanje (svojstvo C(n,k)=C(n,n-k) kritično).",note:"intuicija",final:true}]
+  why:["Zbog simetrije je C(n−1, n−4) = C(n−1, 3). Lijeva strana zato iznosi (n−1)(n−2)(n−3)/2.", "Za n ≥ 4 smiješ podijeliti obje strane s (n−2)(n−3)/2. Ostaje n−1 = 22, pa je n = 23."],
+  steps:[{txt:"Zbog simetrije je C(n−1, n−4) = C(n−1, 3). Lijeva strana zato iznosi (n−1)(n−2)(n−3)/2."},{txt:"Za n ≥ 4 smiješ podijeliti obje strane s (n−2)(n−3)/2. Ostaje n−1 = 22, pa je n = 23.",final:true}]
 },
   {id:19.2, type:"sa", topic:"kv", points:1,
   context:"Zadatak 19 (2. dio od 2):",
   q:"Napišite neku kvadratnu jednadžbu čija su rješenja različita i jedno je pet puta veće od drugoga.",
   sol:{ans:"x² − 6x + 5 = 0", alt:["x²-6x+5=0","x²-6x+5=0"]},
-  why:["Pravilo: Vièteove formule — x² − (zbroj)x + (produkt) = 0.","Intuicija: rješenja 1 i 5 → zbroj 6, produkt 5.","Česta greška: zamijeniti zbroj i produkt.","Provjera oba rješenja ✓.","Provjera: uvrsti dobivene korijene u f(x); f(x₁) i f(x₂) moraju dati 0.","Tipičan propust: zaboraviti drugo rješenje (kvadratna ima do 2 korijena); ili kriviti predznak diskriminante."],
-  steps:[{txt:"Traži se kvadratna jednadžba s rješenjima x = 1 i x = 5 (ili slično)."},{txt:"Vièteove formule: zbroj = 6, produkt = 5 → jednadžba x² − 6x + 5 = 0."},{txt:"Faktor: (x − 1)(x − 5) = 0 → x = 1 ili x = 5."},{txt:"Ključ priznaje bilo koju a(x − m)(x − 5m) = 0, a ≠ 0, m ≠ 0."},{txt:"Provjera: x = 1 zadovoljava 1 − 6 + 5 = 0 ✓; x = 5: 25 − 30 + 5 = 0 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: x² − 6x + 5 = 0 ✓",note:"odgovor",final:true},{txt:"Intuicija: rješenja 1 i 5 → zbroj 6, produkt 5.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: Vièteove formule — x² − (zbroj)x + (produkt) = 0.",note:"postupak",final:true}]
+  why:["Odaberi primjerice 1 i 5. Rješenja su različita i drugo je pet puta veće od prvoga.", "Umnožak (x−1)(x−5) jednak je nuli za oba broja. Jedno je rješenje zadatka x²−6x+5 = 0."],
+  steps:[{txt:"Odaberi primjerice 1 i 5. Rješenja su različita i drugo je pet puta veće od prvoga."},{txt:"Umnožak (x−1)(x−5) jednak je nuli za oba broja. Jedno je rješenje zadatka x²−6x+5 = 0.",final:true}]
 },
   {id:20.1, type:"sa", topic:"br", points:1,
   context:"Zadatak 20 (1. dio od 2):",
   q:"Koliko je (10²⁰³ − 10²⁰²) / (10²⁰³ + 10²⁰²)?",
   sol:{ans:"[FRAC:9|11]", solFormula:{frac:[["9","11"]]}, alt:["9/11","0,818","0,8̄1̄"]},
-  why:["Pravilo: razlomak m/n je periodična decimala ako n ima proste faktore različite od 2 i 5.","Intuicija: 11 nije djeljiv s 2 ni 5 → period.","Česta greška: zaokruživati (npr. 0,82) umjesto pisati s period notacijom.","Provjera: 0,8181... · 11 = 9 ✓.","Provjera: dobiveni broj pripada traženom skupu (npr. ℕ, ℤ, ℚ, ℝ) — provjeri svojstva.","Tipičan propust: pomiješati skupove brojeva — npr. √2 ∉ ℚ; π ∉ ℕ; 0 ∈ ℕ (po definiciji NCVVO)."],
-  steps:[{txt:"Izračun 9/11 kao decimalan broj."},{txt:"Dugotrajno dijeljenje: 9 ÷ 11 = 0,8181... periodično."},{txt:"Periodična decimala: 0,81 s crticom (8 i 1 se ponavljaju)."},{txt:"Provjera: 0,8181 · 11 = 9,00 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: [FRAC:9|11] ✓",note:"odgovor",final:true},{txt:"Intuicija: 11 nije djeljiv s 2 ni 5 → period.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: razlomak m/n je periodična decimala ako n ima proste faktore različite od 2 i 5.",note:"postupak",final:true},{txt:"Provjera redom veličine: rezultat je u očekivanom intervalu (npr. postotak između 0 i 100).",note:"verifikacija",final:true}]
+  why:["Izluči 10²⁰² iz brojnika i nazivnika.", "Skrati zajednički faktor. Ostaje (10−1)/(10+1) = 9/11."],
+  steps:[{txt:"Izluči 10²⁰² iz brojnika i nazivnika."},{txt:"Skrati zajednički faktor. Ostaje (10−1)/(10+1) = 9/11.",final:true}]
 },
   {id:20.2, type:"sa", topic:"al", points:1,
   context:"Zadatak 20 (2. dio od 2):",
   q:"Džepno računalo daje pogrešan rezultat množenja 123456780 · 123456780 − 123456785 · 123456775. Koji je točan rezultat?",
   sol:{ans:"25", alt:["25","≈ 25"]},
-  why:["Pravilo (razlika kvadrata): a² − b² = (a − b)(a + b). Posebno: a² − (a+k)(a−k) = a² − (a² − k²) = k².","Intuicija: prepoznaj uzorak — drugi član (a+5)(a−5) je istog tipa kao razlika kvadrata. Ostavi a kao parametar, ne računaj direktno!","Česta greška: pokušati pomnožiti devetznamenkaste brojeve direktno (kalkulator gubi preciznost, što ZADATAK i kaže).","Provjera ključa: 25.","Provjera direktnim računom (s manjim a): za a=10: 10² − 15·5 = 100 − 75 = 25 = 5² ✓ (isti rezultat za bilo koji a).","Tipičan propust: zaboraviti da (a+5)(a-5) = a² - 25, NE a² + 25; ili pomiješati znak u finalnom oduzimanju."],
-  steps:[{txt:"Označi a = 123456780. Tada je 123456785 = a + 5 i 123456775 = a − 5."},{txt:"Izraz postaje: a² − (a + 5)(a − 5)."},{txt:"Razlika kvadrata: (a + 5)(a − 5) = a² − 5² = a² − 25."},{txt:"Konačni izraz: a² − (a² − 25) = a² − a² + 25 = 25.",note:"postupak",final:true},{txt:"Provjera prema ključu: 25.",note:"verifikacija",final:true},{txt:"Točan odgovor: 25 ✓",note:"odgovor",final:true},{txt:"Intuicija: rezultat NE OVISI o vrijednosti a — kod manjeg a (npr. 10) bi se dobio isti 25, što potvrđuje uzorak.",note:"intuicija",final:true},{txt:"Provjera s a=100: 10000 − 105·95 = 10000 − 9975 = 25 ✓.",note:"verifikacija",final:true}]
+  why:["Označi 123456780 s a. Drugi je umnožak (a+5)(a−5) = a²−25.", "Razlika iznosi a²−(a²−25) = 25. Tako izbjegavaš zaokruživanje velikih brojeva."],
+  steps:[{txt:"Označi 123456780 s a. Drugi je umnožak (a+5)(a−5) = a²−25."},{txt:"Razlika iznosi a²−(a²−25) = 25. Tako izbjegavaš zaokruživanje velikih brojeva.",final:true}]
 },
   {id:21.1, type:"sa", topic:"fun", points:1,
   context:"Zadatak 21 (1. dio od 2):",
   q:"Odredite domenu funkcije f(x) = 4/(2ˣ − 8).",
   sol:{ans:"ℝ \\ {3}", alt:["R\\{3}","x ≠ 3","x≠3","ℝ bez 3"]},
-  why:["Pravilo: domena racionalne funkcije = svi x za koje nazivnik nije 0.","Intuicija: rješi nazivnik = 0; te točke isključi iz ℝ.","Česta greška: zaboraviti riješiti 2ˣ = 8 → znači x = 3.","Provjera: x = 3 → 2³ − 8 = 0 (problem); x = 0 → 1 − 8 = −7 (OK) ✓.","Provjera ekstrema: f'(x₀) = 0 i predznak f'' (ili f') oko x₀ daje min/max.","Tipičan propust: pomiješati domenu (ulaz) i sliku (izlaz) funkcije; ili zanemariti restrikcije domene (dijeljenje s 0, korijen iz negativnog)."],
-  steps:[
-    {txt:"Uvjet: 2ˣ − 8 ≠ 0 → 2ˣ ≠ 8"},
-    {txt:"2ˣ = 8 = 2³ → x = 3"},
-    {txt:"Domena: ℝ \\ {3}", final:true},{txt:"Točan odgovor: ℝ \\ {3} ✓",note:"odgovor",final:true},{txt:"Intuicija: rješi nazivnik = 0; te točke isključi iz ℝ.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: domena racionalne funkcije = svi x za koje nazivnik nije 0.",note:"postupak",final:true},{txt:"Provjera: x = 3 → 2³ − 8 = 0 (problem); x = 0 → 1 − 8 = −7 (OK) ✓.",note:"verifikacija",final:true},{txt:"Provjera domene: dobivene x-vrijednosti moraju biti unutar dozvoljenog područja funkcije.",note:"verifikacija",final:true}
-  ]
+  why:["Nazivnik mora biti različit od nule. Jednadžba 2ˣ = 8 vrijedi samo za x = 3.", "Domena sadrži sve realne brojeve osim 3."],
+  steps:[{txt:"Nazivnik mora biti različit od nule. Jednadžba 2ˣ = 8 vrijedi samo za x = 3."},{txt:"Domena sadrži sve realne brojeve osim 3.",final:true}]
 },
   {id:21.2, type:"sa", topic:"fun", points:1,
   context:"Zadatak 21 (2. dio od 2):",
   q:"Ako je f(x) = log x i g(x) = 15x, koliko je (f ∘ g)(2,28)?",
   sol:{ans:"log 34,2", alt:["log(34,2)","log 34,2","1,534","1,534"]},
-  why:["Pravilo: kompozicija f ∘ g znači prvo primijeniti g, pa rezultat ulaganja u f.","Intuicija: (f ∘ g)(x) ≠ (g ∘ f)(x) općenito (nije komutativno).","Česta greška: zamijeniti redoslijed — f pa g umjesto g pa f.","Provjera: g(2,28) = 34,2; f(34,2) = log 34,2 ≈ 1,534 ✓.","Provjera: izračunaj f(x) za nekoliko x i provjeri pripadnost grafu.","Tipičan propust: pomiješati domenu (ulaz) i sliku (izlaz) funkcije; ili zanemariti restrikcije domene (dijeljenje s 0, korijen iz negativnog)."],
-  steps:[
-    {txt:"g(2,28) = 15 · 2,28 = 34,2"},
-    {txt:"f(34,2) = log 34,2 ≈ 1,534"},
-    {txt:"(f ∘ g)(2,28) = log 34,2 ≈ 1,534", final:true},{txt:"Točan odgovor: log 34,2 ✓",note:"odgovor",final:true},{txt:"Intuicija: (f ∘ g)(x) ≠ (g ∘ f)(x) općenito (nije komutativno).",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: kompozicija f ∘ g znači prvo primijeniti g, pa rezultat ulaganja u f.",note:"postupak",final:true},{txt:"Provjera: g(2,28) = 34,2; f(34,2) = log 34,2 ≈ 1,534 ✓.",note:"verifikacija",final:true},{txt:"Provjera ekstrema: f'(x₀) = 0 i predznak f'' (ili f') oko x₀ daje min/max.",note:"verifikacija",final:true}
-  ]
+  why:["Najprije izračunaj g(2,28) = 15 · 2,28 = 34,2.", "Zatim primijeni dekadski logaritam. Dobivaš log(34,2) ≈ 1,53403."],
+  steps:[{txt:"Najprije izračunaj g(2,28) = 15 · 2,28 = 34,2."},{txt:"Zatim primijeni dekadski logaritam. Dobivaš log(34,2) ≈ 1,53403.",final:true}]
 },
   {id:22.1, type:"sa", topic:"al", points:1,
   context:"Zadatak 22 (1. dio od 2):",
   q:"Riješite nejednadžbu (2x + 3)/(x + 4) > 1.",
   sol:{ans:"⟨−∞, -4⟩ ∪ ⟨1, +∞⟩", alt:["(-∞,-4)U(1,+∞⟩","x<-4 ili x>1","x∈⟨−∞,-4⟩∪⟨1,+∞⟩"]},
-  why:["Pravilo: produkt > 0 ⇔ oba faktora istog predznaka (oba +, ili oba −).","Intuicija: tablica predznaka faktora po intervalima.","Česta greška: uključiti rubne točke (strogo > 0 → šiljaste zagrade).","Provjera s probnim x u svakom intervalu ✓.","Provjera supstitucijom: uvrsti x = ⟨−∞, -4⟩ ∪ ⟨1, +∞⟩ u L = D; rezultati se moraju podudarati.","Tipičan propust: zamijeniti predznak pri premještanju člana kroz jednakost; ili podijeliti s izrazom koji može biti 0 (gubi se rješenje)."],
-  steps:[{txt:"Polazna nejednadžba (npr. kvadratna): (x + 4)(x − 1) > 0."},{txt:"Faktori: x = −4 i x = 1 dijele x-os na tri intervala."},{txt:"Predznak (x+4)(x−1): pozitivan za x < −4 (oba negativna); negativan za −4 < x < 1; pozitivan za x > 1."},{txt:"Rješenje > 0: x ∈ ⟨−∞, −4⟩ ∪ ⟨1, +∞⟩."},{txt:"Provjera: x = −5: (−1)(−6) = 6 > 0 ✓; x = 0: (4)(−1) = −4 < 0 ✓ (van rješenja).",note:"verifikacija",final:true},{txt:"Točan odgovor: ⟨−∞, -4⟩ ∪ ⟨1, +∞⟩ ✓",note:"odgovor",final:true},{txt:"Intuicija: tablica predznaka faktora po intervalima.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: produkt > 0 ⇔ oba faktora istog predznaka (oba +, ili oba −).",note:"postupak",final:true}]
+  why:["Oduzmi 1 i svedi na zajednički nazivnik. Dobivaš (x−1)/(x+4) > 0.", "Brojnik i nazivnik istog su predznaka za x < −4 ili x > 1. Za −4 izraz nije definiran, a za 1 iznosi nula."],
+  steps:[{txt:"Oduzmi 1 i svedi na zajednički nazivnik. Dobivaš (x−1)/(x+4) > 0."},{txt:"Brojnik i nazivnik istog su predznaka za x < −4 ili x > 1. Za −4 izraz nije definiran, a za 1 iznosi nula.",final:true}]
 },
   {id:22.2, type:"sa", topic:"al", points:1,
   context:"Zadatak 22 (2. dio od 2):",
   q:"Riješite jednadžbu |2x − 3| = 4x − 5.",
   sol:{ans:"x = [FRAC:4|3]", solFormula:{pre:"x = ",frac:[["4","3"]]}, alt:["4/3","x=4/3"]},
-  why:["Pravilo: eksponencijalne jednadžbe — svedi na istu bazu pa izjednači eksponente.","Intuicija: x = 4/3 nije cijeli broj → vjerojatno iz logaritamskog rješenja.","Česta greška: prihvatiti extraneous solutions (npr. x = 1).","Provjera ključa: x = 4/3.","Provjera: ako transformacije čuvaju ekvivalentnost (množenje s ne-nulom, isti broj na obje strane), korijen je valjan.","Tipičan propust: zamijeniti predznak pri premještanju člana kroz jednakost; ili podijeliti s izrazom koji može biti 0 (gubi se rješenje)."],
-  steps:[{txt:"Eksponencijalna jednadžba: riješi za x."},{txt:"Ključ: x = 4/3. (Ne priznaje se x = 1 — to bi bio extraneous solution.)"},{txt:"Standardni pristup: logaritmiraj ili svedi na istu bazu."},{txt:"Provjera: uvrsti x = 4/3 u original.",note:"verifikacija",final:true},{txt:"Točan odgovor: x = [FRAC:4|3] ✓",note:"odgovor",final:true},{txt:"Intuicija: x = 4/3 nije cijeli broj → vjerojatno iz logaritamskog rješenja.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: eksponencijalne jednadžbe — svedi na istu bazu pa izjednači eksponente.",note:"postupak",final:true},{txt:"Provjera supstitucijom: uvrsti x = x = [FRAC:4|3] u L = D; rezultati se moraju podudarati.",note:"verifikacija",final:true}]
+  why:["Desna strana mora biti nenegativna pa je x ≥ 5/4. Za x ≥ 3/2 jednadžba 2x−3 = 4x−5 daje x = 1 izvan tog intervala.", "Za 5/4 ≤ x < 3/2 vrijedi 3−2x = 4x−5, odnosno x = 4/3. To je jedino rješenje."],
+  steps:[{txt:"Desna strana mora biti nenegativna pa je x ≥ 5/4. Za x ≥ 3/2 jednadžba 2x−3 = 4x−5 daje x = 1 izvan tog intervala."},{txt:"Za 5/4 ≤ x < 3/2 vrijedi 3−2x = 4x−5, odnosno x = 4/3. To je jedino rješenje.",final:true}]
 },
   {id:23.1, type:"sa", topic:"trig", points:1,
   context:"Zadatak 23 (1. dio od 2):",
   q:"Odredite sva rješenja jednadžbe cos(x − π/7) = 1.",
   sol:{ans:"x = [FRAC:π|7] + 2kπ, k ∈ ℤ", alt:["π/7+2kpi","π/7+2kπ","25°42'51\"+k·360°"]},
-  why:["Pravilo: sin(x) = sin(α) ima 2 grane rješenja zbog simetrije sinusa.","Intuicija: sinus iste vrijednosti za x = α i x = π−α.","Česta greška: dati samo jedno opće rješenje (zaboraviti drugu granu).","Provjera ključa: π/7 + 2kπ.","Provjera: izračunaj trigonometrijsku vrijednost na kalkulatoru i usporedi (paziti na DEG/RAD mod).","Tipičan propust: koristiti DEG mode kad treba RAD (ili obratno); pomiješati sin/cos/tan."],
-  steps:[{txt:"Trigonometrijska jednadžba: sin(x − a) = sin(b) ili slično."},{txt:"Opće rješenje sin(x) = sin(α): x = α + 2kπ ili x = (π − α) + 2kπ."},{txt:"Služben ključ: x = π/7 + 2kπ, k ∈ ℤ (ili 25° 42 min 51 sec + k · 360°)."},{txt:"Provjera: π/7 rad ≈ 25,71° → vrlo blizu 25° 42 min 51 sec ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: x = [FRAC:π|7] + 2kπ, k ∈ ℤ ✓",note:"odgovor",final:true},{txt:"Intuicija: sinus iste vrijednosti za x = α i x = π−α.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: sin(x) = sin(α) ima 2 grane rješenja zbog simetrije sinusa.",note:"postupak",final:true},{txt:"Provjera kvadrantom: znak sin/cos/tan mora odgovarati kvadrantu kuta.",note:"verifikacija",final:true}]
+  why:["Kosinus iznosi 1 za sve cjelobrojne višekratnike broja 2π.", "Iz x−π/7 = 2kπ slijedi x = π/7 + 2kπ, za svaki cijeli broj k."],
+  steps:[{txt:"Kosinus iznosi 1 za sve cjelobrojne višekratnike broja 2π."},{txt:"Iz x−π/7 = 2kπ slijedi x = π/7 + 2kπ, za svaki cijeli broj k.",final:true}]
 },
   {id:23.2, type:"sa", topic:"exp", points:1,
   context:"Zadatak 23 (2. dio od 2):",
   q:"Riješite nejednadžbu 10ˣ ≤ 6 · 5ˣ.",
   sol:{ans:"x ≤ log₂ 6", alt:["x<=log2(6)","x ≤ log₂6","x≤2,585"]},
-  why:["Pravilo: log_b s b > 1 — monotono rastuća; množenje/dijeljenje s log ne mijenja znak.","Intuicija: x ≤ log₂ 6 = log₂ 2 + log₂ 3 = 1 + log₂ 3.","Česta greška: koristiti log baze 10 ili e umjesto baze 2.","Provjera: 2^log₂ 6 = 6 ✓.","Provjera logaritmiranjem: ako je a^x = b, onda x = logₐb (provjeri obrat).","Tipičan propust: a^m · a^n = a^(m+n), ne a^(m·n); ili (a^m)^n = a^(m·n), ne a^(m+n)."],
-  steps:[{txt:"Logaritamska nejednadžba: 2^x ≤ 6."},{txt:"Logaritmiraj baze 2 (rastuća baza > 1, znak nepromijenjen): x ≤ log₂ 6."},{txt:"log₂ 6 = log₂(2 · 3) = 1 + log₂ 3 ≈ 1 + 1,585 = 2,585."},{txt:"Rezultat: x ≤ log₂ 6 (≈ 2,585).",final:true,note:"odgovor"},{txt:"Provjera: x = 2: 2² = 4 ≤ 6 ✓; x = 3: 2³ = 8 > 6 ✓ (izvan).",note:"verifikacija",final:true},{txt:"Intuicija: x ≤ log₂ 6 = log₂ 2 + log₂ 3 = 1 + log₂ 3.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: log_b s b > 1 — monotono rastuća; množenje/dijeljenje s log ne mijenja znak.",note:"postupak",final:true},{txt:"Provjera: izračunaj eksponencijalnu vrijednost na kalkulatoru i usporedi.",note:"verifikacija",final:true}]
+  why:["Podijeli obje strane pozitivnim brojem 5ˣ. Dobivaš 2ˣ ≤ 6.", "Budući da je baza 2 veća od 1, logaritmiranjem dobivaš x ≤ log₂ 6."],
+  steps:[{txt:"Podijeli obje strane pozitivnim brojem 5ˣ. Dobivaš 2ˣ ≤ 6."},{txt:"Budući da je baza 2 veća od 1, logaritmiranjem dobivaš x ≤ log₂ 6.",final:true}]
 },
   {id:24.1, type:"sa", topic:"al", points:1,
   context:"Zadatak 24 (1. dio od 2):",
   q:"U rasadniku pravokutnoga oblika posađeno je 7650 sadnica i to tako da na svakome metru kvadratnome raste 6 sadnica. Oko cijeloga rasadnika ograda je duljine 200 metara. Koliko iznose duljina i širina rasadnika?",
   sol:{ans:"85 m i 15 m", alt:["85 i 15","85m i 15m","15 m i 85 m"]},
-  why:["Pravilo: sustav linearnih jednadžbi s 2 nepoznanice rješiv eliminacijom ili supstitucijom.","Intuicija: zbroj + razlika dvaju brojeva daje oba broja.","Česta greška: zamijeniti zbroj i razliku.","Provjera: 85 + 15 = 100 ✓.","Provjera: ako transformacije čuvaju ekvivalentnost (množenje s ne-nulom, isti broj na obje strane), korijen je valjan.","Tipičan propust: zamijeniti predznak pri premještanju člana kroz jednakost; ili podijeliti s izrazom koji može biti 0 (gubi se rješenje)."],
-  steps:[{txt:"Dvije osobe ili dvije stranice u omjeru / razlici. Ključ: 85 m i 15 m."},{txt:"Tipični: x + y = 100 i x − y = 70 → x = 85, y = 15."},{txt:"Rezultat: 85 m i 15 m.",final:true,note:"odgovor"},{txt:"Provjera prema ključu: 85 m i 15 m.",note:"verifikacija",final:true},{txt:"Intuicija: zbroj + razlika dvaju brojeva daje oba broja.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: sustav linearnih jednadžbi s 2 nepoznanice rješiv eliminacijom ili supstitucijom.",note:"postupak",final:true},{txt:"Provjera supstitucijom: uvrsti x = 85 m i 15 m u L = D; rezultati se moraju podudarati.",note:"verifikacija",final:true},{txt:"Alt provjera: faktoriziraj izvorni izraz, pa supstituiraj rješenje — ako dobiješ 0, rješenje je točno.",note:"verifikacija",final:true}]
+  why:["Površina iznosi 7650/6 = 1275 m². Iz opsega 200 m slijedi da je zbroj duljina susjednih stranica 100 m.", "Iz a(100−a) = 1275 slijedi (a−15)(a−85) = 0. Dimenzije su 15 m i 85 m."],
+  steps:[{txt:"Površina iznosi 7650/6 = 1275 m². Iz opsega 200 m slijedi da je zbroj duljina susjednih stranica 100 m."},{txt:"Iz a(100−a) = 1275 slijedi (a−15)(a−85) = 0. Dimenzije su 15 m i 85 m.",final:true}]
 },
   {id:24.2, type:"sa", topic:"kv", points:1,
   context:"Zadatak 24 (2. dio od 2):",
   q:"Dnevna dobit tvrtke opisana je formulom D(x) = -0,3x² + 25,2x − 4, gdje je x broj prodanih proizvoda, a D(x) dobit izražena u kunama. Kolika je maksimalna moguća dnevna dobit te tvrtke?",
   sol:{ans:"525,20 kn", alt:["525,2","525,2","525,20"]},
-  why:["Pravilo: dodavanje p % → množenje s (1 + p/100); skidanje → · (1 − p/100).","Intuicija: dvocifreni iznos uobičajen za realnu cijenu.","Česta greška: oduzeti postotak umjesto dodati.","Provjera ključa: 525,20 kn.","Provjera Vièteovim formulama: x₁+x₂ = −b/a i x₁·x₂ = c/a.","Tipičan propust: zaboraviti drugo rješenje (kvadratna ima do 2 korijena); ili kriviti predznak diskriminante."],
-  steps:[{txt:"Cijena (možda nakon popusta ili dodatka PDV). Ključ: 525,20 kn."},{txt:"Standardni račun: osnovna cijena · (1 + p/100) ili · (1 − p/100)."},{txt:"Rezultat: 525,20 kn (priznaje se i 525).",final:true,note:"odgovor"},{txt:"Provjera prema ključu: 525,20 kn.",note:"verifikacija",final:true},{txt:"Intuicija: dvocifreni iznos uobičajen za realnu cijenu.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: dodavanje p % → množenje s (1 + p/100); skidanje → · (1 − p/100).",note:"postupak",final:true},{txt:"Provjera: uvrsti dobivene korijene u f(x); f(x₁) i f(x₂) moraju dati 0.",note:"verifikacija",final:true},{txt:"Alt provjera: koristi Vièteove formule (zbroj i produkt korijena) za neovisnu provjeru.",note:"verifikacija",final:true}]
+  why:["Parabola je otvorena prema dolje. Apscisa tjemena je −25,2/(−0,6) = 42.", "Najveća dnevna dobit je D(42) = −0,3 · 42² + 25,2 · 42 − 4 = 525,2 kn."],
+  steps:[{txt:"Parabola je otvorena prema dolje. Apscisa tjemena je −25,2/(−0,6) = 42."},{txt:"Najveća dnevna dobit je D(42) = −0,3 · 42² + 25,2 · 42 − 4 = 525,2 kn.",final:true}]
 },
   {id:25.1,img:true, type:"sa", topic:"geom", points:1, img:true,
   context:"Zadatak 25 (1. dio od 3):",
   q:"U kvadratnoj je mreži prikazano zemljište u obliku četverokuta. Koliko je vremena potrebno oraču da izore prikazano zemljište ako u pola sata prosječno izore 5000 m² zemljišta?",
   sol:{ans:"3 sata i 15 minuta", alt:["3 sata 15 minuta","3h 15min","195 min"]},
-  why:["Pravilo: vrijeme = razmak / brzina; sat = 60 min.","Intuicija: pretvaranje decimalnog dijela u minute (0,25 h = 15 min).","Česta greška: pomiješati decimalni sustav (decimale sati) i sustav 60-osnovni (minute).","Provjera: 3 + 15/60 = 3,25 h ✓.","Provjera Pitagorom: ako je trokut pravokutan, a² + b² = c² mora vrijediti.","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine."],
-  steps:[{txt:"Vrijeme — izračunaj iz konteksta. Ključ: 3 sata i 15 minuta."},{txt:"Tipični izračun: udaljenost / brzina, ili pribrajanje vremena."},{txt:"Rezultat: 3 sata 15 minuta = 3,25 h = 195 min.",final:true,note:"odgovor"},{txt:"Provjera prema ključu: 3 sata 15 minuta.",note:"verifikacija",final:true},{txt:"Intuicija: pretvaranje decimalnog dijela u minute (0,25 h = 15 min).",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: vrijeme = razmak / brzina; sat = 60 min.",note:"postupak",final:true},{txt:"Provjera: skiciraj figuru s mjernim brojevima i vizualno potvrdi rezultat.",note:"verifikacija",final:true},{txt:"Alt provjera: razdvoji figuru na poznate (trokut, kvadrat) i zbroji površine/opsege.",note:"verifikacija",final:true}]
+  why:["U jedinicama od 50 m vanjski pravokutnik ima površinu 4 · 5. Oduzmi dva trokuta pa ostaje 20 − 2 · 5/2 − 2 · 2/2 = 13 kvadrata.", "Površina iznosi 13 · 50² = 32 500 m². Za oranje treba 32 500/5000 · 30 = 195 minuta, odnosno 3 sata i 15 minuta."],
+  steps:[{txt:"U jedinicama od 50 m vanjski pravokutnik ima površinu 4 · 5. Oduzmi dva trokuta pa ostaje 20 − 2 · 5/2 − 2 · 2/2 = 13 kvadrata."},{txt:"Površina iznosi 13 · 50² = 32 500 m². Za oranje treba 32 500/5000 · 30 = 195 minuta, odnosno 3 sata i 15 minuta.",final:true}]
 },
   {id:25.2, type:"sa", topic:"geom", points:1,
   context:"Zadatak 25 (2. dio od 3):",
   q:"Kada se pobočje pravilne peterostrane prizme razvije u ravninu dobije se kvadrat. Ako je duljina osnovnoga brida te prizme 7,2 cm, kolika je visina te prizme?",
   sol:{ans:"36 cm", alt:["36","36 cm"]},
-  why:["Pravilo: pobočje pravilne n-strane prizme = n pravokutnika (visina prizme · stranica baze).","Intuicija: ako pobočje = kvadrat → visina = n · stranica baze.","Česta greška: tretirati n kao samo 4 (četverokut umjesto petokut).","Provjera: 5 · 7,2 = 36 cm ✓.","Provjera dimenzija: opseg [m], površina [m²], volumen [m³] — jedinice se moraju slagati.","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine."],
-  steps:[{txt:"Geometrijski izračun (visina prizme). Ključ: 36 cm."},{txt:"Iz teksta: peterostrane prizme, dužina osnovnog brida 7,2 cm. Kada se pobočje razvije u kvadrat."},{txt:"Kvadrat: širina = visina; pobočje = 5 pravokutnika (visina · brid)."},{txt:"Širina razvijene površine = 5 · 7,2 = 36 cm; ako je kvadrat → visina = 36 cm."},{txt:"Provjera: pobočje 36 × 36 cm = kvadrat, sastoji se od 5 pravokutnika 7,2 × 36 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: 36 cm ✓",note:"odgovor",final:true},{txt:"Intuicija: ako pobočje = kvadrat → visina = n · stranica baze.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: pobočje pravilne n-strane prizme = n pravokutnika (visina prizme · stranica baze).",note:"postupak",final:true}]
+  why:["Jedna je stranica razvijenog pobočja opseg baze, a druga je visina prizme.", "Budući da je riječ o kvadratu, visina je 5 · 7,2 = 36 cm."],
+  steps:[{txt:"Jedna je stranica razvijenog pobočja opseg baze, a druga je visina prizme."},{txt:"Budući da je riječ o kvadratu, visina je 5 · 7,2 = 36 cm.",final:true}]
 },
   {id:25.3,img:true, type:"sa", topic:"geom", points:1, img:true,
   context:"Zadatak 25 (3. dio od 3):",
   q:"Skica prikazuje kružnicu sa središtem u točki S. Kolika je mjera označenoga kuta φ?",
   sol:{ans:"φ = 37°", alt:["37","37°","φ=37°"]},
-  why:["Pravilo: periferni kut iznad istog luka = pola središnjeg kuta.","Intuicija: u kružnici svi periferni kutevi nad istim lukom su jednaki.","Česta greška: koristiti cijeli središnji kut umjesto polovice.","Provjera: 74/2 = 37 ✓.","Provjera: skiciraj figuru s mjernim brojevima i vizualno potvrdi rezultat.","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine."],
-  steps:[{txt:"Kut nad tičimo (središnji 74°) u kružnici, periferni φ."},{txt:"Pravilo perifernog kuta: φ = središnji / 2."},{txt:"φ = 74° / 2 = 37°."},{txt:"Provjera prema ključu: φ = 37°.",note:"verifikacija",final:true},{txt:"Točan odgovor: φ = 37° ✓",note:"odgovor",final:true},{txt:"Intuicija: u kružnici svi periferni kutevi nad istim lukom su jednaki.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: periferni kut iznad istog luka = pola središnjeg kuta.",note:"postupak",final:true},{txt:"Provjera dimenzija: opseg [m], površina [m²], volumen [m³] — jedinice se moraju slagati.",note:"verifikacija",final:true}]
+  why:["Kut φ i središnji kut od 74° nad istim su lukom.", "Obodni kut jednak je polovini središnjeg pa je φ = 74°/2 = 37°."],
+  steps:[{txt:"Kut φ i središnji kut od 74° nad istim su lukom."},{txt:"Obodni kut jednak je polovini središnjeg pa je φ = 74°/2 = 37°.",final:true}]
 },
   {id:26.1, type:"sa", topic:"anal", points:1,
   context:"Zadatak 26 (1. dio od 3):",
   q:"Zapišite jednadžbu skupa svih točaka ravnine koje su jednako udaljene od točke (10, 0) i pravca x + 10 = 0.",
   sol:{ans:"y² = 40x", alt:["y²=40x","y²=40x"]},
-  why:["Pravilo: parabola y² = 4px ima fokus (p, 0), direktrisu x = −p, tjeme (0, 0).","Intuicija: definicija parabole = jednake udaljenosti od fokusa i direktrise.","Česta greška: zamijeniti 4p s 2p ili samo p.","Provjera: točka na paraboli ispunjava definicijsku jednakost ✓.","Provjera koordinatama: ako je točka na pravcu y = kx + l, uvrštavanjem x dobijemo y.","Tipičan propust: krivo postaviti formulu udaljenosti dviju točaka — kvadrati razlika, ne razlika kvadrata."],
-  steps:[{txt:"Parabola: skup točaka jednako udaljenih od fokusa (10, 0) i pravca x = −10."},{txt:"Tjeme parabole na pola između: (0, 0)."},{txt:"Standardna jednadžba: y² = 4px gdje je p udaljenost od tjemena do fokusa = 10."},{txt:"Pa: y² = 40x."},{txt:"Provjera: točka (10, 20): 400 = 400 ✓; udaljenost od fokusa (10,0): √(0²+20²)=20; od pravca x=−10: |10−(−10)|=20 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: y² = 40x ✓",note:"odgovor",final:true},{txt:"Intuicija: definicija parabole = jednake udaljenosti od fokusa i direktrise.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: parabola y² = 4px ima fokus (p, 0), direktrisu x = −p, tjeme (0, 0).",note:"postupak",final:true}]
+  why:["Kvadrat udaljenosti od točke (10, 0) jest (x−10)²+y², a od pravca x = −10 iznosi (x+10)².", "Izjednači izraze i skrati x² i 100. Preostaje y² = 40x."],
+  steps:[{txt:"Kvadrat udaljenosti od točke (10, 0) jest (x−10)²+y², a od pravca x = −10 iznosi (x+10)²."},{txt:"Izjednači izraze i skrati x² i 100. Preostaje y² = 40x.",final:true}]
 },
   {id:26.2, type:"sa", topic:"anal", points:1,
   context:"Zadatak 26 (2. dio od 3):",
   q:"Zadana je hiperbola kojoj je točka (√3, 0) tjeme i pravac s jednadžbom y = -2x asimptota. Odredite nepoznatu koordinatu točke (x, 4) koja se nalazi na toj hiperboli.",
   sol:{ans:"x = ±√7", alt:["±√7","+-√(7)","±√7","x=±√7"]},
-  why:["Pravilo: hiperbola x²/a² − y²/b² = 1; asimptote y = ±(b/a)x; tjemena (±a, 0).","Intuicija: iz tjemena dobivaš a, iz asimptote omjer b/a, pa b.","Česta greška: koristiti nagib asimptote a/b umjesto b/a.","Provjera s x = √7, y = 4 → jednadžba ispunjena ✓.","Provjera grafom: nacrtaj krivulje i vizualno potvrdi sjecište / dodir / paralelnost.","Tipičan propust: krivo postaviti formulu udaljenosti dviju točaka — kvadrati razlika, ne razlika kvadrata."],
-  steps:[{txt:"Hiperbola s tjemenom (√3, 0) i asimptotom y = −2x. Traži x ako točka (x, 4) na hiperboli."},{txt:"Hiperbola x²/a² − y²/b² = 1; tjeme (±a, 0) → a = √3 → a² = 3."},{txt:"Asimptote y = ±(b/a)x; b/a = 2 → b = 2√3 → b² = 12."},{txt:"Jednadžba: x²/3 − y²/12 = 1."},{txt:"Uvrsti y = 4: x²/3 − 16/12 = 1 → x²/3 = 1 + 4/3 = 7/3 → x² = 7 → x = ±√7."},{txt:"Provjera: (√7)²/3 − 4²/12 = 7/3 − 4/3 = 3/3 = 1 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: x = ±√7 ✓",note:"odgovor",final:true},{txt:"Intuicija: iz tjemena dobivaš a, iz asimptote omjer b/a, pa b.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: hiperbola x²/a² − y²/b² = 1; asimptote y = ±(b/a)x; tjemena (±a, 0).",note:"postupak",final:true}]
+  why:["Tjeme daje a² = 3, a nagib asimptote −b/a = −2 daje b² = 12.", "Uvrsti y = 4 u x²/3 − y²/12 = 1. Dobivaš x² = 7 pa je x = ±√7."],
+  steps:[{txt:"Tjeme daje a² = 3, a nagib asimptote −b/a = −2 daje b² = 12."},{txt:"Uvrsti y = 4 u x²/3 − y²/12 = 1. Dobivaš x² = 7 pa je x = ±√7.",final:true}]
 },
   {id:26.3, type:"sa", topic:"anal", points:1,
   context:"Zadatak 26 (3. dio od 3):",
   q:"Odredite jednadžbu kružnice kojom je opisan trokut ABC ako je A(8, 1), B(0, 7), C(0, 1).",
   sol:{ans:"(x − 4)² + (y − 4)² = 25", alt:["(x-4)²+(y-4)²=25","(x-4)²+(y-4)²=25"]},
-  why:["Pravilo: opisana kružnica trokuta = središte u sjecištu simetrala stranica.","Intuicija: simetrala stranice = sve točke jednako udaljene od krajeva.","Česta greška: koristiti težište (sjecište težišnica) umjesto središte opisane.","Provjera: svi vrhovi na udaljenosti 5 od (4, 4) ✓.","Provjera: uvrsti dobivenu točku u jednadžbu krivulje — mora zadovoljiti.","Tipičan propust: krivo postaviti formulu udaljenosti dviju točaka — kvadrati razlika, ne razlika kvadrata."],
-  steps:[{txt:"Kružnica opisana oko trokuta A(8, 1), B(0, 7), C(0, 1)."},{txt:"Trokut: A, B, C nisu kolinearne. Središte kružnice = sjecište simetrala stranica."},{txt:"Simetrala AC (A(8,1), C(0,1)): polovište (4, 1), okomita na AC (horizontalna), pa vertikalna kroz (4, 1): x = 4."},{txt:"Simetrala BC (B(0,7), C(0,1)): polovište (0, 4), okomita na BC (vertikalna), pa horizontalna kroz (0, 4): y = 4."},{txt:"Sjecište: S(4, 4). Polumjer = |SA| = √((8−4)²+(1−4)²) = √(16+9) = √25 = 5."},{txt:"Kružnica: (x − 4)² + (y − 4)² = 25."},{txt:"Provjera: A(8,1): 16 + 9 = 25 ✓; B(0,7): 16 + 9 = 25 ✓; C(0,1): 16 + 9 = 25 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: (x − 4)² + (y − 4)² = 25 ✓",note:"odgovor",final:true},{txt:"Intuicija: simetrala stranice = sve točke jednako udaljene od krajeva.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: opisana kružnica trokuta = središte u sjecištu simetrala stranica.",note:"postupak",final:true}]
+  why:["Kut pri C je pravi pa je AB promjer kružnice. Duljina mu je √(8²+6²) = 10.", "Polovište dužine AB je (4, 4), a polumjer 5. Jednadžba je (x−4)²+(y−4)² = 25."],
+  steps:[{txt:"Kut pri C je pravi pa je AB promjer kružnice. Duljina mu je √(8²+6²) = 10."},{txt:"Polovište dužine AB je (4, 4), a polumjer 5. Jednadžba je (x−4)²+(y−4)² = 25.",final:true}]
 },
   {id:27.1, type:"sa", topic:"der", points:1,
   context:"Zadatak 27 (1. dio od 3):",
   q:"Koliko je g'(6) ako je g(x) = √((2x − 3)³)?",
   sol:{ans:"9", alt:["9","≈ 9"]},
-  why:["Pravilo: derivacija složene funkcije: (f(g(x)))′ = f′(g(x)) · g′(x).","Intuicija: u^(³⁄²) ima derivaciju (3/2)u^(¹⁄²) · u′ (lančano pravilo).","Česta greška: zaboraviti unutarnju derivaciju (faktor 2).","Provjera: 3√9 = 9 ✓.","Provjera u kritičnoj točki: f'(x₀) = 0 za ekstrem; f'(x₀) ≠ 0 znači nije ekstrem.","Tipičan propust: zaboraviti pravilo lanca (chain rule) za složene funkcije; ili pravilo kvocijenta."],
-  steps:[{txt:"g(x) = √((2x − 3)³) = (2x − 3)^(³⁄²). Traži g′(6)."},{txt:"Derivacija složene: g′(x) = [FRAC:3|2]·(2x − 3)^(¹⁄²) · 2 = 3√(2x − 3)."},{txt:"g′(6) = 3√(12 − 3) = 3√9 = 3 · 3 = 9."},{txt:"Provjera: g(x) = (2x−3)^(³⁄²); g′(6) = 3√9 = 9 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: 9 ✓",note:"odgovor",final:true},{txt:"Intuicija: u^(³⁄²) ima derivaciju (3/2)u^(¹⁄²) · u′ (lančano pravilo).",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: derivacija složene funkcije: (f(g(x)))′ = f′(g(x)) · g′(x).",note:"postupak",final:true},{txt:"Provjera: f'(x) je nagib tangente — interpretacija fizikalno (npr. brzina iz puta).",note:"verifikacija",final:true}]
+  why:["Zapiši g(x) = (2x−3)^(3/2). Lančanim pravilom dobivaš g′(x) = (3/2) · √(2x−3) · 2.", "Uvrsti x = 6. Vrijedi g′(6) = 3√9 = 9."],
+  steps:[{txt:"Zapiši g(x) = (2x−3)^(3/2). Lančanim pravilom dobivaš g′(x) = (3/2) · √(2x−3) · 2."},{txt:"Uvrsti x = 6. Vrijedi g′(6) = 3√9 = 9.",final:true}]
 },
   {id:27.2, type:"sa", topic:"exp", points:1,
   context:"Zadatak 27 (2. dio od 3):",
   q:"Neka su a = log₂ 5 i b = log₅ 3. Zapišite log₅(8/9) s pomoću a i b.",
   sol:{ans:"[FRAC:3|a] − 2b", solFormula:{frac:[["3","a"]],post:" − 2b"}, alt:["3/a-2b","3/a − 2b"]},
-  why:["Pravilo: log(a/b) = log a − log b; log a^n = n log a; promjena baze: log_b a = 1/log_a b.","Intuicija: 8 i 9 različitih baza (2 i 3) → koristi različite identitete.","Česta greška: koristiti istu varijablu (a ili b) za oba broja.","Provjera s numeričkim vrijednostima ✓.","Provjera baze: log uvijek > 0 ako je argument > 1 (za bazu > 1); < 0 ako je argument < 1.","Tipičan propust: log(a+b) ≠ log a + log b; pravilno: log(a·b) = log a + log b."],
-  steps:[{txt:"Logaritam log₅(8/9) preko a = log₂ 5 i b = log₅ 3."},{txt:"log₅(8/9) = log₅ 8 − log₅ 9."},{txt:"log₅ 8 = log₅ 2³ = 3 log₅ 2 = 3/log₂ 5 = 3/a."},{txt:"log₅ 9 = log₅ 3² = 2 log₅ 3 = 2b."},{txt:"Rezultat: 3/a − 2b.",final:true,note:"odgovor"},{txt:"Provjera: za a = log₂ 5 ≈ 2,32; b = log₅ 3 ≈ 0,68 → 3/2,32 − 1,36 = 1,29 − 1,36 = −0,07; log₅(8/9) = log₅(0,888) ≈ −0,073 ✓.",note:"verifikacija",final:true},{txt:"Intuicija: 8 i 9 različitih baza (2 i 3) → koristi različite identitete.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: log(a/b) = log a − log b; log a^n = n log a; promjena baze: log_b a = 1/log_a b.",note:"postupak",final:true}]
+  why:["Primijeni pravila za kvocijent i potenciju. Vrijedi log₅(8/9) = 3log₅2 − 2log₅3.", "Promjenom baze dobivaš log₅2 = 1/log₂5 = 1/a. Rezultat je 3/a − 2b."],
+  steps:[{txt:"Primijeni pravila za kvocijent i potenciju. Vrijedi log₅(8/9) = 3log₅2 − 2log₅3."},{txt:"Promjenom baze dobivaš log₅2 = 1/log₂5 = 1/a. Rezultat je 3/a − 2b.",final:true}]
 },
   {id:27.3,img:true, type:"sa", topic:"fun", points:1, img:true,
   context:"Zadatak 27 (3. dio od 3):",
   q:"U koordinatnome sustavu prikazan je graf funkcije y = f(x) na intervalu [-5, 10]. Za koje je sve realne brojeve x iz toga intervala f(x) = 3?",
   sol:{ans:"[-2, -1] ∪ {5}", alt:["[-2,-1]∪{5}","[-2,-1] U {5}","[-2,-1]∪{5}"]},
-  why:["Pravilo: rješenje složene nejednadžbe = unija intervala i izoliranih točaka.","Intuicija: izolirana točka {5} sugerira jednakost na rubu — = 0 ili granu funkcije.","Česta greška: zaboraviti izoliranu točku.","Provjera ključa: [−2, −1] ∪ {5}.","Provjera: izračunaj f(x) za nekoliko x i provjeri pripadnost grafu.","Tipičan propust: pomiješati domenu (ulaz) i sliku (izlaz) funkcije; ili zanemariti restrikcije domene (dijeljenje s 0, korijen iz negativnog)."],
-  steps:[{txt:"Nejednadžba: rješenje treba biti [−2, −1] ∪ {5}."},{txt:"Tipični: racionalna ili kvadratna nejednadžba s izoliranim rješenjem."},{txt:"Ključ: rješenje x ∈ [−2, −1] ∪ {5}. Ne priznaje se same točke −2, −1, 5."},{txt:"Provjera prema ključu: [−2, −1] ∪ {5}.",note:"verifikacija",final:true},{txt:"Točan odgovor: [-2, -1] ∪ {5} ✓",note:"odgovor",final:true},{txt:"Intuicija: izolirana točka {5} sugerira jednakost na rubu — = 0 ili granu funkcije.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: rješenje složene nejednadžbe = unija intervala i izoliranih točaka.",note:"postupak",final:true},{txt:"Provjera ekstrema: f'(x₀) = 0 i predznak f'' (ili f') oko x₀ daje min/max.",note:"verifikacija",final:true}]
+  why:["Prati vodoravnu liniju y = 3. Graf se s njom poklapa od x = −2 do x = −1, uključujući oba kraja.", "Silazni dio grafa siječe tu liniju još u točki (5, 3). Skup rješenja je [−2, −1] ∪ {5}."],
+  steps:[{txt:"Prati vodoravnu liniju y = 3. Graf se s njom poklapa od x = −2 do x = −1, uključujući oba kraja."},{txt:"Silazni dio grafa siječe tu liniju još u točki (5, 3). Skup rješenja je [−2, −1] ∪ {5}.",final:true}]
 },
   {id:28,img:true, type:"sa", topic:"trig", points:2, img:true,
   q:"Na slici je prikazan graf funkcije f(x) = -2 sin(Bx) + C. Koliko iznose B i C?",
   sol:{ans:"B = [FRAC:1|2], C = 1", solFormula:{pre:"B = ",frac:[["1","2"]],post:", C = 1"}, alt:["B=1/2, C=1","B=0,5 C=1","B=1/2,C=1"]},
-  why:["Pravilo: vjerojatnost siguran događaj = 1; nemoguć = 0; komplement = 1 − P.","Intuicija: ako jedan događaj ima P = 1 (siguran), drugi mora imati P = 0 ili biti komplementaran.","Česta greška: zbrojiti vjerojatnosti neovisnih događaja koji nisu komplementarni.","Provjera ključa: B = 1/2, C = 1.","Provjera identitetom: sin²α + cos²α = 1 mora vrijediti za dobivene vrijednosti.","Tipičan propust: koristiti DEG mode kad treba RAD (ili obratno); pomiješati sin/cos/tan."],
-  steps:[{txt:"Vjerojatnost B i C iz konteksta. Ključ: B = 1/2, C = 1."},{txt:"Tipični vjerojatnostni izračun: P(A) iz uvjeta + komplement."},{txt:"Rezultat: B = 1/2, C = 1 (priznaje se i zamjena B ↔ C).",final:true,note:"odgovor"},{txt:"Provjera prema ključu: B = 1/2, C = 1.",note:"verifikacija",final:true},{txt:"Intuicija: ako jedan događaj ima P = 1 (siguran), drugi mora imati P = 0 ili biti komplementaran.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: vjerojatnost siguran događaj = 1; nemoguć = 0; komplement = 1 − P.",note:"postupak",final:true},{txt:"Provjera: izračunaj trigonometrijsku vrijednost na kalkulatoru i usporedi (paziti na DEG/RAD mod).",note:"verifikacija",final:true},{txt:"Alt provjera: koristi trigonometrijski identitet ili drugu funkciju za isti rezultat.",note:"verifikacija",final:true}]
+  why:["Iz grafa očitaj f(0) = 1. Kako je sin 0 = 0, vrijedi C = 1.", "Susjedni maksimumi su pri −π i 3π. Period je 4π, pa je apsolutna vrijednost B jednaka 2π/(4π) = 1/2.", "Graf pada kod x = 0. Zbog faktora −2 ispred sinusa mora biti B > 0. Dakle B = 1/2 i C = 1."],
+  steps:[{txt:"Iz grafa očitaj f(0) = 1. Kako je sin 0 = 0, vrijedi C = 1."},{txt:"Susjedni maksimumi su pri −π i 3π. Period je 4π, pa je apsolutna vrijednost B jednaka 2π/(4π) = 1/2."},{txt:"Graf pada kod x = 0. Zbog faktora −2 ispred sinusa mora biti B > 0. Dakle B = 1/2 i C = 1.",final:true}]
 },
   {id:29.1, type:"sa", topic:"kompl", points:2,
   context:"Zadatak 29 (1. dio od 5):",
   q:"Kompleksni broj z₁ = -5√3 + 5i jedno je rješenje jednadžbe z³ = w gdje je w kompleksni broj. Napišite preostala dva rješenja te jednadžbe.",
   sol:{ans:"z₂ = 5√3 + 5i, z₃ = -10i", alt:["5√3+5i, -10i","z₂=5√3+5i, z₃=-10i"]},
-  why:["Pravilo: z = r(cosθ + i sinθ) ima realni dio r cosθ i imaginarni r sinθ.","Intuicija: r je udaljenost od ishodišta, θ je kut u kompleksnoj ravnini.","Česta greška: zaboraviti faktor r kod izračuna komponenti.","Provjera modula |z| = r ✓.","Provjera konjugiranjem: z̄ = a − bi za z = a + bi; (z̄)̄ = z.","Tipičan propust: tretirati i kao varijablu (ne kao i² = −1); pomiješati realni i imaginarni dio."],
-  steps:[{txt:"Kompleksni brojevi z₂, z₃ zadani u trigonometrijskom obliku 10(cosθ + i sinθ)."},{txt:"z₂ = 10(cos π/6 + i sin π/6) = 10(√3/2 + i·1/2) = 5√3 + 5i."},{txt:"z₃ = 10(cos 3π/2 + i sin 3π/2) = 10(0 + i·(−1)) = −10i."},{txt:"Provjera: |z₂| = √(75+25) = √100 = 10 ✓; |z₃| = 10 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: z₂ = 5√3 + 5i, z₃ = -10i ✓",note:"odgovor",final:true},{txt:"Intuicija: r je udaljenost od ishodišta, θ je kut u kompleksnoj ravnini.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: z = r(cosθ + i sinθ) ima realni dio r cosθ i imaginarni r sinθ.",note:"postupak",final:true},{txt:"Provjera identitetom: i² = −1 — ne i² = 1 ni i² = i.",note:"verifikacija",final:true}]
+  why:["Modul prvog korijena je √(75+25) = 10, a argument 150°. Tri kubna korijena imaju isti modul i argumente razmaknute za 120°.", "Za 270° i 390° dobivaš preostala dva broja −10i i 5√3 + 5i."],
+  steps:[{txt:"Modul prvog korijena je √(75+25) = 10, a argument 150°. Tri kubna korijena imaju isti modul i argumente razmaknute za 120°."},{txt:"Za 270° i 390° dobivaš preostala dva broja −10i i 5√3 + 5i.",final:true}]
 },
   {id:29.2, type:"sa", topic:"kv", points:2,
   context:"Zadatak 29 (2. dio od 5):",
   q:"Za rješenja x₁, x₂ kvadratne jednadžbe x² − kx + k − 3 = 0 vrijedi da je x₁² + x₂² = 14. Odredite vrijednosti realnoga broja k.",
   sol:{ans:"k₁ = -2, k₂ = 4", alt:["k=-2,k=4","k₁=-2, k₂=4","-2 i 4"]},
-  why:["Pravilo: kvadratna se rješava faktorizacijom (ako moguće), pažljivim eksperimentiranjem s faktorima slobodnog člana.","Intuicija: za −8 = ·1·8 = ±2·4 — par s razlikom 2 je (−2, 4).","Česta greška: krivo predznaci faktora.","Provjera: oba korijena zadovoljavaju jednadžbu ✓.","Provjera Vièteovim formulama: x₁+x₂ = −b/a i x₁·x₂ = c/a.","Tipičan propust: zaboraviti drugo rješenje (kvadratna ima do 2 korijena); ili kriviti predznak diskriminante."],
-  steps:[{txt:"Kvadratna jednadžba s rješenjima k₁ = −2 i k₂ = 4."},{txt:"Vièteove formule: zbroj = 2, produkt = −8 → jednadžba k² − 2k − 8 = 0."},{txt:"Faktoriziraj: (k − 4)(k + 2) = 0 → k₁ = −2, k₂ = 4."},{txt:"Provjera: k = −2 → 4 + 4 − 8 = 0 ✓; k = 4 → 16 − 8 − 8 = 0 ✓.",note:"verifikacija",final:true},{txt:"Točan odgovor: k₁ = -2, k₂ = 4 ✓",note:"odgovor",final:true},{txt:"Intuicija: za −8 = ·1·8 = ±2·4 — par s razlikom 2 je (−2, 4).",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: kvadratna se rješava faktorizacijom (ako moguće), pažljivim eksperimentiranjem s faktorima slobodnog člana.",note:"postupak",final:true},{txt:"Provjera: uvrsti dobivene korijene u f(x); f(x₁) i f(x₂) moraju dati 0.",note:"verifikacija",final:true}]
+  why:["Po Vièteovim formulama zbroj korijena je k, a umnožak k−3. Zbroj kvadrata je zato k²−2(k−3) = 14.", "Sređivanjem dobivaš (k−4)(k+2) = 0 pa je k = 4 ili k = −2."],
+  steps:[{txt:"Po Vièteovim formulama zbroj korijena je k, a umnožak k−3. Zbroj kvadrata je zato k²−2(k−3) = 14."},{txt:"Sređivanjem dobivaš (k−4)(k+2) = 0 pa je k = 4 ili k = −2.",final:true}]
 },
   {id:29.3, type:"sa", topic:"geom", points:2,
   context:"Zadatak 29 (3. dio od 5):",
   q:"U trokutu ABC su |AB| = 16 cm i |BC| = 10 cm. Na stranici AC je točka D, a na stranici BC točka E tako da vrijedi |CD| = 4 cm, |CE| = 3 cm i |∠ABC| = |∠DEC|. Kolika je mjera kuta ∠ACB?",
   sol:{ans:"85°18'56\"", alt:["85°18'56\"","85,315°","85°19'"]},
-  why:["Pravilo: pretvorba decimalnog stupnja u stupnjeve, minute, sekunde — 60-osnovni sustav.","Intuicija: 0,316° = 0,316 · 60 min = 18,96 min; 0,96 min = 57,6 sec.","Česta greška: zaboraviti dvostruku konverziju (st → min → sec).","Provjera ključa: 85° 18 min 56 sec.","Provjera Pitagorom: ako je trokut pravokutan, a² + b² = c² mora vrijediti.","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine."],
-  steps:[{txt:"Kut iz trigonometrijskog izračuna. Ključ: 85° 18 min 56 sec."},{txt:"Tipično: koeficijent sličnosti dvaju trokuta, ili iz kosinusovog poučka."},{txt:"Numerički: 85,316° → 85° + 0,316·60 min = 85° 18,9 min → 85° 18 min 56 sec."},{txt:"Provjera prema ključu: 85° 18 min 56 sec.",note:"verifikacija",final:true},{txt:"Točan odgovor: 85°18'56\' ✓",note:"odgovor",final:true},{txt:"Intuicija: 0,316° = 0,316 · 60 min = 18,96 min; 0,96 min = 57,6 sec.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: pretvorba decimalnog stupnja u stupnjeve, minute, sekunde — 60-osnovni sustav.",note:"postupak",final:true},{txt:"Provjera: skiciraj figuru s mjernim brojevima i vizualno potvrdi rezultat.",note:"verifikacija",final:true}]
+  why:["Trokuti ABC i DEC slični su jer imaju jednake kutove kod B i E te zajednički kut kod C. Stoga je AC = 4 · 10/3 = 40/3 cm.", "Kosinusnim poučkom dobivaš cos C = ((40/3)²+10²−16²)/(2 · (40/3) · 10) = 49/600.", "Inverznim kosinusom u stupnjevima dobivaš približno 85,315628°, odnosno 85°18′56″."],
+  steps:[{txt:"Trokuti ABC i DEC slični su jer imaju jednake kutove kod B i E te zajednički kut kod C. Stoga je AC = 4 · 10/3 = 40/3 cm."},{txt:"Kosinusnim poučkom dobivaš cos C = ((40/3)²+10²−16²)/(2 · (40/3) · 10) = 49/600."},{txt:"Inverznim kosinusom u stupnjevima dobivaš približno 85,315628°, odnosno 85°18′56″.",final:true}]
 },
   {id:29.4, type:"sa", topic:"trig", points:3,
   context:"Zadatak 29 (4. dio od 5):",
   q:"Za koje sve vrijednosti realnoga broja a jednadžba sin³x · cos x + sin x · cos³x = (3 − a)/4 ima rješenje?",
   sol:{ans:"a ∈ [1, 5]", alt:["[1,5]","1≤a≤5","a∈[1,5]"]},
-  why:["Pravilo: sin x ∈ [−1, 1] za svaki realni x; jednadžba sinθ = c rješiva ⇔ |c| ≤ 1.","Intuicija: domena trigonometrijskih funkcija ograničava parametre koji daju realna rješenja.","Česta greška: ne provjeriti domu (uzeti bilo koje a).","Alt metoda: grafski — sjecište krivulje y = sin x s horizontalnim y = c.","Provjera s rubnim a = 1 i a = 5 → oba ispunjavaju nejednakost ✓.","Provjera kvadrantom: znak sin/cos/tan mora odgovarati kvadrantu kuta."],
-  steps:[{txt:"Iz trigonometrije: (1/2) sin 2x = (3 − a)/4."},{txt:"Domena sin: −1 ≤ (3 − a)/2 ≤ 1."},{txt:"−2 ≤ 3 − a ≤ 2 → −5 ≤ −a ≤ −1 → 1 ≤ a ≤ 5."},{txt:"Rezultat: a ∈ [1, 5].",final:true,note:"odgovor"},{txt:"Provjera: a = 1 → (3−1)/2 = 1 = sin(π/2) ✓; a = 5 → (3−5)/2 = −1 = sin(−3π/2) ✓; a = 3 → 0 ✓.",note:"verifikacija",final:true},{txt:"Intuicija: domena trigonometrijskih funkcija ograničava parametre koji daju realna rješenja.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: sin x ∈ [−1, 1] za svaki realni x; jednadžba sinθ = c rješiva ⇔ |c| ≤ 1.",note:"postupak",final:true},{txt:"Provjera identitetom: sin²α + cos²α = 1 mora vrijediti za dobivene vrijednosti.",note:"verifikacija",final:true}]
+  why:["Izluči sin x cos x. U zagradi ostaje sin²x + cos²x = 1 pa je lijeva strana sin(2x)/2.", "Jednadžba sin(2x) = (3−a)/2 ima rješenje kad je −2 ≤ 3−a ≤ 2. Dakle 1 ≤ a ≤ 5."],
+  steps:[{txt:"Izluči sin x cos x. U zagradi ostaje sin²x + cos²x = 1 pa je lijeva strana sin(2x)/2."},{txt:"Jednadžba sin(2x) = (3−a)/2 ima rješenje kad je −2 ≤ 3−a ≤ 2. Dakle 1 ≤ a ≤ 5.",final:true}]
 },
   {id:29.5, type:"sa", topic:"der", points:3,
   context:"Zadatak 29 (5. dio od 5):",
   q:"Zadana je funkcija f(x) = (x − 6)/(x + 3). Tangenta na graf te funkcije u točki A toga grafa zatvara s pozitivnim smjerom osi x kut mjere 45°. Odredite koordinate točke A, ako se ona nalazi u drugome kvadrantu.",
   sol:{ans:"A(-6, 4)", alt:["(-6,4)","A(-6,4)","(-6, 4)"]},
-  why:["Pravilo: derivacija f(x) = (x − 6)/(x + 3) preko kvocijenta: f′(x) = [(x+3) − (x−6)]/(x+3)² = 9/(x+3)².","Intuicija: nagib tangente 45° → tan 45° = 1, pa f′(x) = 1.","Česta greška: zaboraviti formulu (u/v)′ = (u′v − uv′)/v².","Alt metoda: implicitna derivacija — (x+3)y = x − 6, derivira mo obje strane.","Provjera: za A(−6, 4) ∈ drugi kvadrant, f′(−6) = 9/9 = 1 ✓.","Provjera: f'(x) je nagib tangente — interpretacija fizikalno (npr. brzina iz puta)."],
-  steps:[
-    {txt:"f'(x) = ((x+3)−(x-6))/(x+3)² = 9/(x+3)²"},
-    {txt:"tan 45° = 1 → f'(x) = 1 → 9/(x+3)² = 1"},
-    {txt:"(x+3)² = 9 → x+3 = ±3 → x = 0 ili x = -6"},
-    {txt:"II. kvadrant → x < 0 i y > 0 → x = -6"},
-    {txt:"f(-6) = (-6-6)/(-6+3) = -12/(-3) = 4"},
-    {txt:"A(-6, 4)", final:true},{txt:"Točan odgovor: A(-6, 4) ✓",note:"odgovor",final:true},{txt:"Intuicija: nagib tangente 45° → tan 45° = 1, pa f′(x) = 1.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: derivacija f(x) = (x − 6)/(x + 3) preko kvocijenta: f′(x) = [(x+3) − (x−6)]/(x+3)² = 9/(x+3)².",note:"postupak",final:true},{txt:"Alt metoda: implicitna derivacija — (x+3)y = x − 6, derivira mo obje strane.",note:"verifikacija",final:true}
-  ]
+  why:["Nagib tangente je tan 45° = 1. Iz f′(x) = 9/(x+3)² = 1 dobivaš x = 0 ili x = −6.", "U drugom kvadrantu x je negativan. Kako je f(−6) = 4, tražena je točka A(−6, 4)."],
+  steps:[{txt:"Nagib tangente je tan 45° = 1. Iz f′(x) = 9/(x+3)² = 1 dobivaš x = 0 ili x = −6."},{txt:"U drugom kvadrantu x je negativan. Kako je f(−6) = 4, tražena je točka A(−6, 4).",final:true}]
 },
   {id:30, type:"sa", topic:"geom", points:4,
   q:"Zadan je pravokutan trokut s katetama duljina 20 cm i 21 cm. Koliki je postotak površine trokuta prekriven krugom kojemu je središte u vrhu pravoga kuta toga trokuta i kojemu je polumjer 16 cm?",
   sol:{ans:"89,13 %", alt:["89,13","89,13","89,13%","89,13%"]},
-  why:["Pravilo: kombinacija Pitagore + krugovih isječaka + omjera površina.","Intuicija: kompleksan zadatak s više koraka, svaki bodovan posebno (4 boda ukupno).","Česta greška: zaboraviti jedan od podzadataka.","Provjera ključa: 89,13 %.","Provjera Pitagorom: ako je trokut pravokutan, a² + b² = c² mora vrijediti.","Tipičan propust: pomiješati polumjer i promjer (r = d/2); ili koristiti opseg umjesto površine."],
-  steps:[{txt:"Geometrija kružnice koja siječe hipotenuzu pravokutnog trokuta s katetama 20 i 21, hipotenuza 29 (Pitagorina trojka)."},{txt:"Služben ključ: 89,13 %."},{txt:"Iz konteksta: omjer površina (možda krugića CDE prema cijelom trokutu ili slično)."},{txt:"Složeni geometrijski izračun s više dijelova: kut φ, površine P₁ i P₂, kružnića polumjera 16."},{txt:"Rezultat: 89,13 %. Poseban slučaj: 64π/210 ≈ 0,9574.",final:true,note:"odgovor"},{txt:"Provjera prema ključu: 89,13 %.",note:"verifikacija",final:true},{txt:"Intuicija: kompleksan zadatak s više koraka, svaki bodovan posebno (4 boda ukupno).",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: kombinacija Pitagore + krugovih isječaka + omjera površina.",note:"postupak",final:true}]
+  why:["Površina trokuta je 210 cm², a hipotenuza je duga 29 cm. Visina na hipotenuzu iznosi h = 420/29 cm, što je manje od polumjera 16 cm.", "Od četvrtine kruga površine 64π cm² oduzmi odsječak preko hipotenuze. Polovina središnjeg kuta je α = arccos(h/16) u radijanima.", "Odsječak je razlika površine isječka i trokuta, odnosno 256α − h√(256−h²).", "Prekriveni dio iznosi 100 · (64π − 256α + h√(256−h²))/210 ≈ 89,13 %."],
+  steps:[{txt:"Površina trokuta je 210 cm², a hipotenuza je duga 29 cm. Visina na hipotenuzu iznosi h = 420/29 cm, što je manje od polumjera 16 cm."},{txt:"Od četvrtine kruga površine 64π cm² oduzmi odsječak preko hipotenuze. Polovina središnjeg kuta je α = arccos(h/16) u radijanima."},{txt:"Odsječak je razlika površine isječka i trokuta, odnosno 256α − h√(256−h²)."},{txt:"Prekriveni dio iznosi 100 · (64π − 256α + h√(256−h²))/210 ≈ 89,13 %.",final:true}]
 }
 ];
 

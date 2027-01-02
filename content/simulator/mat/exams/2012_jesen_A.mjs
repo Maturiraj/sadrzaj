@@ -676,18 +676,15 @@ export const qs = [
   ],
   why:["Eksponencijalni pad: ako B(t) = B₀ · 2^(−t/T), onda je T vrijeme poluraspada (half-life).","Ovdje 0,06667 ≈ 1/15, pa je T = 15 — vrijeme za prepolavljanje populacije.","Strategija za prepolovljenje: 2^(−kt) = 1/2 → −kt = −1 → t = 1/k.","Česta greška: brkati 2^x i e^x — provjera baze u formuli (ovdje je baza 2).","Provjera domene: dobivene x-vrijednosti moraju biti unutar dozvoljenog područja funkcije.","Tipičan propust: pomiješati domenu (ulaz) i sliku (izlaz) funkcije; ili zanemariti restrikcije domene (dijeljenje s 0, korijen iz negativnog)."]
 },
-  {id:23.2,type:"sa",topic:"fun",points:1,
-  context:"Zadatak 23 (2. dio od 2): B = 500 000 · 2^(−0,06667·t). Pesticid se koristio 20 godina, zatim su pesticidi prestali biti primjenjivani. Godinu dana nakon prekida populacija komaraca porasla je za 30 %.",
-  q:"Koliko je komaraca bilo godinu dana nakon prekida primjene pesticida?",
-  sol:{ans:"≈ 257 941",alt:["257 941","257941","≈257 941"]},
-  steps:[
-    {txt:"Broj komaraca na kraju 20. godine: B(20) = 500 000 · 2^(−0,06667 · 20) = 500 000 · 2^(−1,3333) ≈ 198 416"},
-    {txt:"Nakon godine dana bez pesticida, populacija poraste za 30 %:"},
-    {txt:"B_nova = 198 416 · 1,30 ≈ 257 941 ≈ 257 941",final:true},
-    {txt:"Provjera trendom: B(20) ≈ 198 416 (≈ 4× manje od 500 000); +30% daje ≈ 257 941 — između B(15) i B(0), realno za godinu rasta.",final:true,note:"verifikacija"},{txt:"Sažetak postupka: 2^(−1,3333) ≈ 0,3969 (kalkulator); ekvivalent 2^(−4/3) jer 0,06667 · 20 ≈ 4/3.",note:"postupak",final:true},{txt:"Intuicija: Povećanje za 30% znači množenje faktorom 1,30 (osnovno: 100% + 30% = 130%).",note:"intuicija",final:true},{txt:"Točan odgovor: ≈ 257 941 ✓",note:"odgovor",final:true},{txt:"Provjera domene: dobivene x-vrijednosti moraju biti unutar dozvoljenog područja funkcije.",note:"verifikacija",final:true}
-  ],
-  why:["2^(−1,3333) ≈ 0,3969 (kalkulator); ekvivalent 2^(−4/3) jer 0,06667 · 20 ≈ 4/3.","Povećanje za 30% znači množenje faktorom 1,30 (osnovno: 100% + 30% = 130%).","Strategija: razdvoji procese — prvo izračunaj populaciju na kraju primjene pesticida, pa primijeni rast.","Česta greška: dodati 30% na 500 000 (početnu) umjesto na B(20) — pažljivo redom.","Provjera ekstrema: f'(x₀) = 0 i predznak f'' (ili f') oko x₀ daje min/max.","Tipičan propust: pomiješati domenu (ulaz) i sliku (izlaz) funkcije; ili zanemariti restrikcije domene (dijeljenje s 0, korijen iz negativnog)."]
-},
+  {id:23.2,
+    type:"sa",
+    topic:"fun",
+    points:1,
+    context:"Zadatak 23 (2. dio od 2): B = 500 000 · 2^(−0,06667·t). Pesticid se koristio 20 godina, zatim su pesticidi prestali biti primjenjivani. Godinu dana nakon prekida populacija komaraca porasla je za 30 %.",
+    q:"Koliko je komaraca bilo godinu dana nakon prekida primjene pesticida?",
+    sol:{"ans":"258 000","alt":["258000","258 000"]},
+    steps:[{"txt":"Nakon 20 godina preostaje 500 000 · 2^(−0,06667 · 20) ≈ 198 416 komaraca.","final":false},{"txt":"Porast od 30 % znači množenje s 1,30. Dobivaš oko 257 941 komarca, odnosno 258 000 zaokruženo na tisuću kako je navedeno u ključu.","final":true}],
+    why:["Nakon 20 godina preostaje 500 000 · 2^(−0,06667 · 20) ≈ 198 416 komaraca.","Porast od 30 % znači množenje s 1,30. Dobivaš oko 257 941 komarca, odnosno 258 000 zaokruženo na tisuću kako je navedeno u ključu."]},
   {id:24.1,type:"sa",topic:"al",points:1,
   context:"Zadatak 24 (1. dio od 2):",
   q:"Koliki je koeficijent uz x² u razvoju potencije binoma (2x + 1)⁶?",

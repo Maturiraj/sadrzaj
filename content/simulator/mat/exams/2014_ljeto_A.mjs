@@ -594,22 +594,15 @@ export const qs = [
     "Provjera ✓: Za x=0 (unutar ⟨−⅕, ½⟩): (0−½)(0+⅕)=−0,1 < 0 → ne zadovoljava ≥0 ✓",
     "Česta greška: Kvadratna ≥0 s a>0 ima rješenja IZVANA (ne između) korijena. Granice (nultočke) se uključuju jer vrijedi ≥."
   ,"Provjera: ako transformacije čuvaju ekvivalentnost (množenje s ne-nulom, isti broj na obje strane), korijen je valjan.","Tipičan propust: zamijeniti predznak pri premještanju člana kroz jednakost; ili podijeliti s izrazom koji može biti 0 (gubi se rješenje)."]},
-  {id:21.1,type:"sa",topic:"niz",points:1,
-  context:"Zadatak 21 (1. dio od 2):",
-  q:"Odredite trinaesti član geometrijskoga niza 5 120, 2 560, 1 280, ...",
-  sol:{ans:"1,25",alt:["1,25","5/4"]},
-  steps:[
-    {txt:"Strategija: izračunati k(16)−k(9) — razliku vrijednosti funkcije.",note:"Porast = k(t₂) − k(t₁). Uvrštavamo t=16 i t=9."},
-    {txt:"k(9) = 9^(3⁄2) − 5 = (√9)³ − 5 = 27 − 5 = 22",note:"9^(3⁄2) = (√9)³ = 3³ = 27."},
-    {txt:"k(16) = 16^(3⁄2) − 5 = (√16)³ − 5 = 64 − 5 = 59... hmm, razlika = 37 nije 1,25.",note:"Wait — provjerimo što točno pita zadatak. Ključ kaže 1,25."},
-    {txt:"Analizira li zadatak nešto drugačije? k=t^(3⁄2)−5, kupac potrošio 120 kn. Razlika vremena je pitanje ili nešto vezano za 1,25 jedinice.",note:"Pažljivo čitati kontekst — ključ 1,25 može biti za drugi podtip zadatka.",final:true},{txt:"Točan odgovor: 1,25 ✓",note:"odgovor",final:true},{txt:"Sažetak postupka: Kontekst zadatka 21 (1. dio): k=t^(3⁄2)−5. Ključ kaže 1,25. Vjerovatno pita: za koliko su kune potrošene u 1 minuti za određenu vrijednost t, tj. derivacija ili specifičan rast.",note:"postupak",final:true},{txt:"Intuicija: Derivacija: dk/dt = (3⁄2)·t^(1⁄2). Za t=1: dk/dt = 3⁄2·1 = 1,5. Za t=? koji daje 1,25: (3⁄2)·√t=1,25 → √t=5⁄6 → t=25⁄36.",note:"intuicija",final:true},{txt:"Napomena: kontekst Q21,1 i Q21,2 u LJETO 2014 može biti drugačiji od pretpostavke — provjeriti originalni PDF za točan tekst.",note:"verifikacija",final:true}
-  ],
-  why:[
-    "Kontekst zadatka 21 (1. dio): k=t^(3⁄2)−5. Ključ kaže 1,25. Vjerovatno pita: za koliko su kune potrošene u 1 minuti za određenu vrijednost t, tj. derivacija ili specifičan rast.",
-    "Derivacija: dk/dt = (3⁄2)·t^(1⁄2). Za t=1: dk/dt = 3⁄2·1 = 1,5. Za t=? koji daje 1,25: (3⁄2)·√t=1,25 → √t=5⁄6 → t=25⁄36.",
-    "Alt interpretacija: prosječna brzina porasta. Provjera s ključem: 1,25 vjerojatno je prosječna vrijednost ili specifičan izračun.",
-    "Napomena: kontekst Q21,1 i Q21,2 u LJETO 2014 može biti drugačiji od pretpostavke — provjeriti originalni PDF za točan tekst."
-  ,"Provjera: izračunaj prvih nekoliko članova niza po formuli — mora se slagati.","Tipičan propust: aritmetički niz koristi razliku d, geometrijski koristi omjer q — ne miješati."]},
+  {id:21.1,
+    type:"sa",
+    topic:"niz",
+    points:1,
+    context:"Zadatak 21 (1. dio od 2):",
+    q:"Odredite trinaesti član geometrijskoga niza 5 120, 2 560, 1 280, ...",
+    sol:{"ans":"1,25","alt":["1,25","5/4"]},
+    steps:[{"txt":"Kvocijent niza je 2560/5120 = 1/2. Od prvoga do trinaestoga člana ima dvanaest koraka.","final":false},{"txt":"Zato je a₁₃ = 5120·(1/2)¹² = 5120/4096 = 1,25.","final":true}],
+    why:["Kvocijent niza je 2560/5120 = 1/2. Od prvoga do trinaestoga člana ima dvanaest koraka.","Zato je a₁₃ = 5120·(1/2)¹² = 5120/4096 = 1,25."]},
   {id:21.2,type:"sa",topic:"niz",points:1,
   context:"Zadatak 21 (2. dio od 2):",
   q:"U aritmetičkome je nizu a₅ = 0 i a₁₅ = 4. Koliki je zbroj prvih petnaest članova toga niza?",
@@ -836,20 +829,16 @@ export const qs = [
     "Graf logaritamske funkcije log₂x: prolazi (1,0) i (2,1). Raste sporije od linearne. Asimptota x=0. Za sve x>0 definiran.",
     "Provjera točaka: log₂(1)=0 ✓; log₂(2)=1 ✓; log₂(4)=2 ✓"
   ,"Provjera logaritmiranjem: ako je a^x = b, onda x = logₐb (provjeri obrat).","Tipičan propust: a^m · a^n = a^(m+n), ne a^(m·n); ili (a^m)^n = a^(m·n), ne a^(m+n).","Veza s gradivom: eksponencijalne funkcije modeliraju rast (populacija, kamata, radioaktivnost).","Provjera supstitucijom: uvrsti konkretnu vrijednost u izvornu jednadžbu i provjeri ekvivalentnost."]},
-  {id:28.3,type:"sa",topic:"exp",points:1,
-  context:"Zadatak 28 (3. dio od 3):",
-  q:"Pojednostavnite razlomak log₂(√a) / log₂(aᵏ).",
-  sol:{ans:"[FRAC:1|2k]",alt:["[FRAC:1|2k]","≈ [FRAC:1|2k]"]},
-  solFormula:[{frac:[["1","2k"]]}],
-  steps:[
-    {txt:"Strategija: primijeniti pravila deriviranja ili integriranja na danu funkciju.",note:"Koristimo standardne formule."},
-    {txt:"Iz zadatka (verificirati s ključem): odgovor je 1/(2k).",note:"Parametar k ulazi u formulu."},
-    {txt:"Odgovor: 1/(2k)",note:"Provjera s konkretnom vrijednošću k.",final:true},{txt:"Točan odgovor: [FRAC:1|2k] ✓",note:"odgovor",final:true},{txt:"Sažetak postupka: Q28,3 odgovor 1/(2k). Kontekst: vjerojatno derivacija ili integral funkcije s parametrom k.",note:"postupak",final:true},{txt:"Intuicija: Provjera za k=1: odgovor = 1/2 ✓",note:"intuicija",final:true},{txt:"Provjera za k=1: odgovor = 1/2 ✓",note:"verifikacija",final:true},{txt:"Provjera logaritmiranjem: ako je a^x = b, onda x = logₐb (provjeri obrat).",note:"verifikacija",final:true}
-  ],
-  why:[
-    "Q28,3 odgovor 1/(2k). Kontekst: vjerojatno derivacija ili integral funkcije s parametrom k.",
-    "Provjera za k=1: odgovor = 1/2 ✓"
-  ,"Provjera redom veličine: rast eksponencijalan, brza promjena — provjeri smjer.","Tipičan propust: a^m · a^n = a^(m+n), ne a^(m·n); ili (a^m)^n = a^(m·n), ne a^(m+n).","Veza s gradivom: eksponencijalne funkcije modeliraju rast (populacija, kamata, radioaktivnost).","Provjera supstitucijom: uvrsti konkretnu vrijednost u izvornu jednadžbu i provjeri ekvivalentnost."]},
+  {id:28.3,
+    type:"sa",
+    topic:"exp",
+    points:1,
+    context:"Zadatak 28 (3. dio od 3):",
+    q:"Pojednostavnite razlomak log₂(√a) / log₂(aᵏ).",
+    sol:{"ans":"[FRAC:1|2k]","alt":["[FRAC:1|2k]","≈ [FRAC:1|2k]"]},
+    solFormula:[{"frac":[["1","2k"]]}],
+    steps:[{"txt":"Za a > 0, a ≠ 1 i k ≠ 0 primijeni pravilo za logaritam potencije.","final":false},{"txt":"Brojnik je (1/2)·log₂ a, a nazivnik k·log₂ a. Skrati zajednički faktor log₂ a i dobiješ 1/(2k).","final":true}],
+    why:["Za a > 0, a ≠ 1 i k ≠ 0 primijeni pravilo za logaritam potencije.","Brojnik je (1/2)·log₂ a, a nazivnik k·log₂ a. Skrati zajednički faktor log₂ a i dobiješ 1/(2k)."]},
   {id:29.1,type:"sa",topic:"al",points:2,
   context:"Zadatak 29 (1. dio od 4):",
   q:"Napišite izraz 4x²-12xy+9y²+2x-3y u obliku umnoška linearnih faktora.",

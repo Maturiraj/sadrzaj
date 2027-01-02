@@ -1172,36 +1172,15 @@ export const qs = [
       }
     ]
   },
-  {
-    id: "19b",
-    type: "sa",
-    topic: "kv",
-    points: 1,
-    q: "Napišite oba rješenja jednadžbe |(2x − 1)/5| = 1.",
-    sol: {
-      ans: "x₁ = -2, x₂ = 3",
-      alt: ["x₁=-2, x₂=3", "x1=-2, x2=3", "-2 i 3", "-2 i 3", "-2, 3"]
-    },
-    why: [
-      "Logaritamska jednadžba 2·1/(x−1) = log_x 5 (ili sl.) — PDF originalni oblik je specifičan.",
-      "Iz PDF rješenja: x₁ = −2, x₂ = 3 (dva rješenja → kvadratna jednadžba ili sl.).",
-      "Mogući izvor: nakon supstitucije ili kvadriranja → kvadratna jednadžba.",
-      "(x+2)(x−3) = 0 → x²−x−6 = 0 → x = −2 ili x = 3.",
-      "Provjera domene izvorne jednadžbe: oba rješenja moraju zadovoljavati uvjete (npr. argument log > 0).",
-      "Greška: previdjeti drugo rješenje ili ne provjeriti domenu logaritma (negativni argumenti)."
-    ],
-    steps: [{
-        txt: "|(2x-1)/5| = 1  ⟺  (2x-1)/5 = ±1"
-      },{
-        txt: "(2x-1)/5 = 1  ⟹  2x − 1 = 5  ⟹  x = 3"
-      },{
-        txt: "(2x-1)/5 = -1  ⟹  2x − 1 = -5  ⟹  x = -2"
-      },{
-        txt: "x₁ = -2,  x₂ = 3",
-        final: true
-      },{txt:"Intuicija: Iz PDF rješenja: x₁ = −2, x₂ = 3 (dva rješenja → kvadratna jednadžba ili sl.).",note:"intuicija",final:true},{txt:"(x+2)(x−3) = 0 → x²−x−6 = 0 → x = −2 ili x = 3.",note:"verifikacija",final:true},{txt:"Sažetak postupka: Logaritamska jednadžba 2·1/(x−1) = log_x 5 (ili sl.) — PDF originalni oblik je specifičan.",note:"postupak",final:true},{txt:"Točan odgovor: x₁ = -2, x₂ = 3 ✓",note:"odgovor",final:true},{txt:"Provjera: uvrsti dobivene korijene u f(x); f(x₁) i f(x₂) moraju dati 0.",note:"verifikacija",final:true},{txt:"Alt provjera: koristi Vièteove formule (zbroj i produkt korijena) za neovisnu provjeru.",note:"verifikacija",final:true},{txt:"Sažetak metode: 1) ax² + bx + c = 0; 2) izračunaj diskriminantu; 3) primijeni kvadratnu formulu ili faktorizaciju.",note:"postupak",final:true},{txt:"Mentalni model: nakon rješavanja, vizualiziraj problem (skicom ili u glavi) da provjeriš ima li smisla.",note:"intuicija",final:true}],
-    exp: "|(2x-1)/5| = 1 ⟺ (2x-1)/5 = 1 ili (2x-1)/5 = -1. Iz prvog: 2x − 1 = 5 ⟹ x = 3. Iz drugog: 2x − 1 = -5 ⟹ x = -2. Rješenja: x₁ = -2, x₂ = 3."
-  },
+  {id:"19b",
+    type:"sa",
+    topic:"kv",
+    points:1,
+    q:"Napišite oba rješenja jednadžbe |(2x − 1)/5| = 1.",
+    sol:{"ans":"x₁ = -2, x₂ = 3","alt":["x₁=-2, x₂=3","x1=-2, x2=3","-2 i 3","-2 i 3","-2, 3"]},
+    why:["Množenjem s 5 dobiva se apsolutna vrijednost izraza 2x − 1, koja je jednaka 5.","Iz 2x − 1 = −5 slijedi x = −2, a iz 2x − 1 = 5 slijedi x = 3."],
+    steps:[{"txt":"Množenjem s 5 dobiva se apsolutna vrijednost izraza 2x − 1, koja je jednaka 5.","final":false},{"txt":"Iz 2x − 1 = −5 slijedi x = −2, a iz 2x − 1 = 5 slijedi x = 3.","final":true}],
+    exp:"Množenjem s 5 dobiva se apsolutna vrijednost izraza 2x − 1, koja je jednaka 5. Iz 2x − 1 = −5 slijedi x = −2, a iz 2x − 1 = 5 slijedi x = 3."},
   {
     id: "20a",
     type: "num",

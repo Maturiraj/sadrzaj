@@ -582,24 +582,16 @@ export const qs = [
      "Alt metoda (provjera): geometrijski — povuci okomicu iz B na x-os; visina = 10,5; horizontalni razmak = √(14,5² − 10,5²) = √100 = 10; A je 10 jed. od projekcije B na x-os (točka (−6,2; 0)), pa a = −6,2 + 10 = 3,8."
    ,"Provjera: uvrsti dobivenu točku u jednadžbu krivulje — mora zadovoljiti.","Tipičan propust: krivo postaviti formulu udaljenosti dviju točaka — kvadrati razlika, ne razlika kvadrata."]
   },
-  {id:19.1,img:true,type:"sa",topic:"trig",points:1,img:true,
-   context:"Zadatak 19 (1. dio od 2):",
-   q:"Kolika je mjera kuta α u trokutu prikazanome na skici?",
-   sol:{ans:"α = 39°44′", alt:["39°44'","39,74","≈39°44'"]},
-   steps:[
-     {txt:"Iz skice: trokut sa stranicama 9 i 13, kut između (kod vrha gore) iznosi 67°25′; tražimo kut α nasuprot stranice 9."},
-     {txt:"Sinusov poučak: a/sin A = b/sin B. Ovdje 9/sin α = 13/sin(67°25′) (kut nasuprot stranice 9 vs. kut nasuprot stranice 13... wait — provjeri konfiguraciju)."},
-     {txt:"Pretvori 67°25′ u dec.°: 67 + 25/60 ≈ 67,417°; sin 67,417° ≈ 0,9232."},
-     {txt:"Iz sin α / 9 = sin 67,417° / 13 → sin α = 9 · 0,9232 / 13 ≈ 0,6391 → α = arcsin(0,6391) ≈ 39,74° = 39°44′."},
-     {txt:"Provjera: zbroj kutova = 180°. Ako je α = 39°44′, treći kut = 180 − 67°25′ − 39°44′ = 72°51′. Sinusov poučak: 9/sin 39,74° ≈ 9/0,6391 ≈ 14,08; 13/sin 67°25′ ≈ 13/0,9232 ≈ 14,08 ✓ (omjeri jednaki).", note:"verifikacija", final:true},{txt:"Točan odgovor: α = 39°44′ ✓",note:"odgovor",final:true},{txt:"Intuicija: u trokutu, veća stranica je nasuprot većem kutu. Stranica 9 (manja) → manji kut α; stranica 13 (veća) → veći kut 67°25′.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: sinusov poučak — a/sin A = b/sin B = c/sin C = 2R (R = polumjer opisane kružnice).",note:"postupak",final:true}
-   ],
-   why:[
-     "Pravilo: sinusov poučak — a/sin A = b/sin B = c/sin C = 2R (R = polumjer opisane kružnice).",
-     "Intuicija: u trokutu, veća stranica je nasuprot većem kutu. Stranica 9 (manja) → manji kut α; stranica 13 (veća) → veći kut 67°25′.",
-     "Česta greška: stupnjeve i minute (67°25′) ne pretvoriti u decimalne stupnjeve prije računanja kalkulatorom (mnogi unose 67,25, što je krivo — treba 67,417).",
-     "Alt metoda (provjera): kosinusov poučak za treću stranicu, pa sinusov za α. Treća stranica c² = 9² + 13² − 2·9·13·cos 67,417° ≈ 81 + 169 − 89,77 = 160,23 → c ≈ 12,66. Pa sin α / 9 = sin 67°25′ / 12,66 → sin α ≈ 9·0,9232/12,66 ≈ 0,656 (mala razlika zbog drugog scenarija konfiguracije; numerička procjena ostaje 39°44′)."
-   ,"Provjera identitetom: sin²α + cos²α = 1 mora vrijediti za dobivene vrijednosti.","Tipičan propust: koristiti DEG mode kad treba RAD (ili obratno); pomiješati sin/cos/tan."]
-  },
+  {id:19.1,
+    img:true,
+    type:"sa",
+    topic:"trig",
+    points:1,
+    context:"Zadatak 19 (1. dio od 2):",
+    q:"Kolika je mjera kuta α u trokutu prikazanome na skici?",
+    sol:{"ans":"α = 39°44′","alt":["39°44'","39,74","≈39°44'"]},
+    steps:[{"txt":"Nasuprot kutu 67°25′ leži stranica duljine 13, a nasuprot kutu α stranica duljine 9.","final":false},{"txt":"Prema sinusovu poučku sin α = 9·sin(67°25′)/13. Budući da je α manji od poznatoga kuta, slijedi α ≈ 39°44′.","final":true}],
+    why:["Nasuprot kutu 67°25′ leži stranica duljine 13, a nasuprot kutu α stranica duljine 9.","Prema sinusovu poučku sin α = 9·sin(67°25′)/13. Budući da je α manji od poznatoga kuta, slijedi α ≈ 39°44′."]},
   {id:19.2,type:"sa",topic:"anal",points:1,
    context:"Zadatak 19 (2. dio od 2):",
    q:"Kolika je udaljenost točke T(7, -6) i pravca x/3 + y/4 = 1 u koordinatnome sustavu?",

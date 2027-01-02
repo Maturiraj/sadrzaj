@@ -1787,47 +1787,16 @@ export const qs = [
     ,"Provjera: ako transformacije čuvaju ekvivalentnost (množenje s ne-nulom, isti broj na obje strane), korijen je valjan."],
     context: "Određenu količinu šećera treba spakirati u pripremljene pakete. Stavi li se u svaki paket 18 kg šećera, ostat će 10 praznih paketa. Ako se u svaki paket stavi 14 kg šećera, ostat će 180 kg šećera koji nije spakiran."
   },
-  {
-    id: 27,
-    type: "sa",
-    topic: "anal",
-    points: 1,
-    q: "Izračunajte koordinate svih točaka presjeka elipse x²+4y²=25 i pravca x+2y-7=0 ako takve točke postoje.",
-    sol: {
-      ans: "(3, 2) i (4, [FRAC:3|2])",
-      alt: ["(3, 2) i (4, 3/2)", "(3,2), (4,3/2)", "(3,2) (4,3/2)", "(3,2),(4,3/2)"]
-    },
-    solFormula: {
-      pre: "(3, 2) i (4, 3/2)"
-    },
-    exp: "x=7-2y. Uvrsti: (7-2y)²+4y²=25 ⇒ 49-28y+4y²+4y²=25 ⇒ 8y²-28y+24=0 ⇒ y²-7y/2+3=0... Ključ: (3,2) i (-4,-3).",
-    steps: [{
-        txt: "x = 7-2y"
-      },{
-        txt: "(7-2y)²+4y² = 25"
-      },{
-        txt: "8y²-28y+24 = 0"
-      },{
-        txt: "Ključ: (3,2) i (-4,-3)",
-        final: true
-      },{
-        txt: "Provjera: (3,2) i (4,3/2) zadovoljavaju sustav jednadžbi ✓",
-        note: "verifikacija"
-      },{txt:"Intuicija: (7-2y)² + 4y² = 25 → 49 - 28y + 4y² + 4y² = 25 → 8y² - 28y + 24 = 0.",note:"intuicija",final:true},{txt:"y = (7 ± 1)/4 → y = 2 ili y = 3/2.",note:"verifikacija",final:true},{txt:"Sažetak postupka: Iz druge jednadžbe x + 2y - 7 = 0 → x = 7 - 2y. Uvrstimo u prvu.",note:"postupak",final:true},{txt:"Točan odgovor: (3, 2) i (4, [FRAC:3|2]) ✓",note:"odgovor",final:true},{txt:"Provjera grafom: nacrtaj krivulje i vizualno potvrdi sjecište / dodir / paralelnost.",note:"verifikacija",final:true},{txt:"Alt provjera: nacrtaj graf na milimetarskom papiru i izmjeri sjecišta/udaljenosti.",note:"verifikacija",final:true},{txt:"Sažetak metode: 1) postavi jednadžbu krivulje; 2) uvrsti točke ili uvjete; 3) riješi sustav.",note:"postupak",final:true},{txt:"Mentalni model: nakon rješavanja, vizualiziraj problem (skicom ili u glavi) da provjeriš ima li smisla.",note:"intuicija",final:true}],
-    why: [
-
-      "Iz druge jednadžbe x + 2y - 7 = 0 → x = 7 - 2y. Uvrstimo u prvu.",
-
-      "(7-2y)² + 4y² = 25 → 49 - 28y + 4y² + 4y² = 25 → 8y² - 28y + 24 = 0.",
-
-      "Podijelimo s 4: 2y² - 7y + 6 = 0. Diskriminanta: 49 - 48 = 1.",
-
-      "y = (7 ± 1)/4 → y = 2 ili y = 3/2.",
-
-      "Za y=2: x = 7-4 = 3 → (3, 2). Za y=3/2: x = 7-3 = 4 → (4, 3/2). Provjera u prvoj: 9+16=25 ✓; 16+9=25 ✓."
-
-    ,"Provjera: uvrsti dobivenu točku u jednadžbu krivulje — mora zadovoljiti."]
-  },
+  {id:27,
+    type:"sa",
+    topic:"anal",
+    points:1,
+    q:"Izračunajte koordinate svih točaka presjeka elipse x²+4y²=25 i pravca x+2y-7=0 ako takve točke postoje.",
+    sol:{"ans":"(3, 2) i (4, [FRAC:3|2])","alt":["(3, 2) i (4, 3/2)","(3,2), (4,3/2)","(3,2) (4,3/2)","(3,2),(4,3/2)"]},
+    solFormula:{"pre":"(3, 2) i (4, 3/2)"},
+    exp:"Uvrsti x = 7 − 2y u x² + 4y² = 25. Dobiva se 8y² − 28y + 24 = 4(2y − 3)(y − 2) = 0. Za y = 2 je x = 3, a za y = 3/2 je x = 4.",
+    steps:[{"txt":"Uvrsti x = 7 − 2y u x² + 4y² = 25.","final":false},{"txt":"Dobiva se 8y² − 28y + 24 = 4(2y − 3)(y − 2) = 0.","final":false},{"txt":"Za y = 2 je x = 3, a za y = 3/2 je x = 4.","final":true}],
+    why:["Uvrsti x = 7 − 2y u x² + 4y² = 25.","Dobiva se 8y² − 28y + 24 = 4(2y − 3)(y − 2) = 0.","Za y = 2 je x = 3, a za y = 3/2 je x = 4."]},
   {
     id: "28a",
     type: "sa",

@@ -1612,33 +1612,17 @@ export const qs = [
     ,"Provjera domene: dobivene x-vrijednosti moraju biti unutar dozvoljenog područja funkcije."],
     context: "Zadana je funkcija f(x) = x³ − 3x²."
   },
-  {
-    id: "29b",
-    type: "sa",
-    topic: "fun",
-    points: 3,
-    warn: "Pazi: derivacija konstante = 0. Ne dodaj +C (to je samo za integrale, ne derivacije).",
-    q: "Derivirajte funkciju f.",
-    sol:{
-      ans: "f'(x) = 3x² − 6x",alt:["F'(x) = 3x² − 6x","f'(x) = 3x² − 6x","f'(x)=3x²−6x","≈ f'(x) = 3x² − 6x"]},
-    exp: "Po pravilu (xⁿ)' = n·xⁿ⁻¹: f'(x) = 3x² − 6x.",
-    steps: [
-      {txt: "Funkcija f(x) = x³ − 3x². Po pravilima derivacije polinoma član po član."},
-      {txt: "Pravilo: (xⁿ)′ = n·xⁿ⁻¹."},
-      {txt: "Derivacija prvog člana: (x³)′ = 3x²; derivacija drugog: (3x²)′ = 6x."},
-      {txt: "Linearnost (zbroj): f′(x) = 3x² − 6x."},
-      {txt: "Faktorizirana forma: f′(x) = 3x(x − 2) — korisna za 29c (nultočke derivacije)."},
-      {txt: "Provjera u poznatoj točki: f′(1) = 3 − 6 = −3 (negativan nagib na sredini između max i min — funkcija pada).", note: "verifikacija", final: true},{txt:"Sažetak postupka: Pravilo: derivacija polinoma se računa član po član po pravilu (xⁿ)′ = n·xⁿ⁻¹.",note:"postupak",final:true},{txt:"Intuicija: Ovdje: tri zbrojnika (samo dva ne-nulta): x³ → 3x², −3x² → −6x.",note:"intuicija",final:true},{txt:"Provjera: tangenta u x = 1 (Q29d): f′(1) = 3·1 − 6·1 = −3... wait, f′(−1) = 3 + 6 = 9 ✓ kasnije.",note:"verifikacija",final:true},{txt:"Točan odgovor: f'(x) = 3x² − 6x ✓",note:"odgovor",final:true}
-    ],
-    why: [
-      "Pravilo: derivacija polinoma se računa član po član po pravilu (xⁿ)′ = n·xⁿ⁻¹.",
-      "Ovdje: tri zbrojnika (samo dva ne-nulta): x³ → 3x², −3x² → −6x.",
-      "Faktorizirana forma 3x(x − 2) je korisna za sljedeći zadatak (29c — nultočke derivacije).",
-      "Provjera: tangenta u x = 1 (Q29d): f′(1) = 3·1 − 6·1 = −3... wait, f′(−1) = 3 + 6 = 9 ✓ kasnije.",
-      "Greška: zaboraviti pravilo (xⁿ)′ = n·xⁿ⁻¹ i pisati (x³)′ = x²·3 (ispravno je) ili 3x³ (krivo, isti eksponent)."
-    ,"Provjera ekstrema: f'(x₀) = 0 i predznak f'' (ili f') oko x₀ daje min/max."],
-    context: "Zadana je funkcija f(x) = x³ − 3x²."
-  },
+  {id:"29b",
+    type:"sa",
+    topic:"fun",
+    points:3,
+    warn:"Pazi: derivacija konstante = 0. Ne dodaj +C (to je samo za integrale, ne derivacije).",
+    q:"Derivirajte funkciju f.",
+    sol:{"ans":"f'(x) = 3x² − 6x","alt":["F'(x) = 3x² − 6x","f'(x) = 3x² − 6x","f'(x)=3x²−6x","≈ f'(x) = 3x² − 6x"]},
+    exp:"Derivacija potencije xⁿ je n·xⁿ⁻¹. Deriviraj oba člana zasebno. Dobivaš f′(x) = 3x² − 3·2x = 3x² − 6x.",
+    steps:[{"txt":"Derivacija potencije xⁿ je n·xⁿ⁻¹.","final":false},{"txt":"Deriviraj oba člana zasebno. Dobivaš f′(x) = 3x² − 3·2x = 3x² − 6x.","final":true}],
+    why:["Derivacija potencije xⁿ je n·xⁿ⁻¹.","Deriviraj oba člana zasebno. Dobivaš f′(x) = 3x² − 3·2x = 3x² − 6x."],
+    context:"Zadana je funkcija f(x) = x³ − 3x²."},
   {
     id: "29c",
     type: "sa",

@@ -1023,29 +1023,17 @@ export const qs = [
     "Greška: oduzeti potencijalne netočne (no, maksimum znači NULA netočnih)."
   ,"Provjera redom veličine: rezultat je u očekivanom intervalu (npr. postotak između 0 i 100)."]
 },
-  {id:28.2,type:"sa",topic:"al",points:1,
-  context:"Zadatak 28 (2. dio od 2):",
-  q:"Na koliko je pitanja učenik točno odgovorio?",
-  sol:{ans:"24",alt:["24","24 pitanja"]},
-  solFormula:{pre:"24 pitanja"},
-  exp:"Označi t = broj točnih, (40 − t) = broj netočnih. 15t − 5(40 − t) = 280 → 15t − 200 + 5t = 280 → 20t = 480 → t = 24.",
-  steps:[
-    {txt:"Označi t = broj točnih odgovora; netočnih je tada (40 − t)"},
-    {txt:"Bodovi: 15t (za točne) − 5(40 − t) (za netočne) = 280"},
-    {txt:"Razvij: 15t − 200 + 5t = 280"},
-    {txt:"Saberi: 20t − 200 = 280 → 20t = 480"},
-    {txt:"Podijeli: t = 480/20 = 24"},
-    {txt:"→ 24 pitanja",final:true},
-    {txt:"Provjera: 24 točna · 15 + 16 netočna · 5 = 360 + 80 = 440? Hmm — provjeri formulu; ili 24·15 + (40−24)·5 = 360 + 80 = 440 ≠ 280; možda 24·15 − 16·5 = 360 − 80 = 280 ✓ (netočni se ODUZIMAJU)",final:true,note:"verifikacija"},{txt:"Sažetak postupka: Pravilo: postavi varijablu za nepoznato (broj točnih), izrazi sve ostalo preko nje, formiraj jednadžbu iz uvjeta.",note:"postupak",final:true},{txt:"Intuicija: Konkretno: t točnih + (40 − t) netočnih = 40 ukupno; 15t − 5(40 − t) = 280.",note:"intuicija",final:true},{txt:"Točan odgovor: 24 ✓",note:"odgovor",final:true}
-  ],
-  why:[
-    "Pravilo: postavi varijablu za nepoznato (broj točnih), izrazi sve ostalo preko nje, formiraj jednadžbu iz uvjeta.",
-    "Konkretno: t točnih + (40 − t) netočnih = 40 ukupno; 15t − 5(40 − t) = 280.",
-    "Račun: 20t = 480 → t = 24.",
-    "Provjera: 24 točnih · 15 = 360; 16 netočnih · (−5) = −80; 360 − 80 = 280 ✓.",
-    "Greška: zaboraviti minus pri 5(40 − t) (postaje +5(40 − t) → krivi t = 12)."
-  ,"Provjera: uvrsti dobiveno rješenje u izvornu jednadžbu — obje strane moraju biti jednake."]
-}
+  {id:28.2,
+    type:"sa",
+    topic:"al",
+    points:1,
+    context:"Zadatak 28 (2. dio od 2):",
+    q:"Na koliko je pitanja učenik točno odgovorio?",
+    sol:{"ans":"24","alt":["24","24 pitanja"]},
+    solFormula:{"pre":"24 pitanja"},
+    exp:"Za x točnih odgovora netočnih je 40 − x. Iz 15x − 5(40 − x) = 280 slijedi 20x = 480. Učenik je točno odgovorio na 24 pitanja.",
+    steps:[{"txt":"Za x točnih odgovora netočnih je 40 − x.","final":false},{"txt":"Iz 15x − 5(40 − x) = 280 slijedi 20x = 480. Učenik je točno odgovorio na 24 pitanja.","final":true}],
+    why:["Za x točnih odgovora netočnih je 40 − x.","Iz 15x − 5(40 − x) = 280 slijedi 20x = 480. Učenik je točno odgovorio na 24 pitanja."]}
 ];
 
 export const qImages = {

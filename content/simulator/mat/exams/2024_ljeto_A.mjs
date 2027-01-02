@@ -686,13 +686,16 @@ export const qs = [
   steps:[{txt:"Identifikacija: kut između visine piramide i bočnog brida (od vrha piramide do vrha baze)."},{txt:"Pola dijagonale baze (od središta baze do vrha): d/2 = (a·√2)/2 = (7·√2)/2 = 3,5·√2 ≈ 4,95 cm."},{txt:"Pravokutni trokut: visina h = 18 (jedna kateta), pola dijagonale d/2 ≈ 4,95 (druga kateta), bočni brid = hipotenuza."},{txt:"Kut između visine i bočnog brida: tan(γ) = (d/2)/h = 4,95/18 ≈ 0,2749."},{txt:"γ = arctan(0,2749) ≈ 15,38° = 15°22′48″ ≈ 15°22′32″ (s preciznijim računanjem).",note:"verifikacija"},{txt:"Provjera: bočni brid l = √(h² + (d/2)²) = √(324 + 24,5) = √348,5 ≈ 18,67; cos(γ) = h/l = 18/18,67 ≈ 0,9641; γ = arccos ≈ 15,38° ✓.",note:"verifikacija"},{txt:"Odgovor: γ ≈ 15°22′32″.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: pravokutni trokut čine: visina (okomito), pola dijagonale baze (vodoravno do nasuprotnog vrha), bočni brid (hipotenuza).",note:"intuicija",final:true},{txt:"Definicija: bočni brid pravilne piramide spaja vrh s vrhom baze; ima jedinstvenu duljinu zbog simetrije.",note:"postupak",final:true}],
   why:["Pravilo: u pravokutnom trokutu, tan(kut) = nasuprotna/uz.","Definicija: bočni brid pravilne piramide spaja vrh s vrhom baze; ima jedinstvenu duljinu zbog simetrije.","Intuicija: pravokutni trokut čine: visina (okomito), pola dijagonale baze (vodoravno do nasuprotnog vrha), bočni brid (hipotenuza).","Alt metoda: koristi cos ili sin umjesto tan; isti rezultat.","Česta greška: koristiti pola STRANICE baze (a/2 = 3,5) umjesto pola DIJAGONALE baze ((a√2)/2 ≈ 4,95).","Tipičan propust: ne pretvoriti decimalni stupanj u stupanj-minute-sekunde.","Veza s gradivom: trigonometrija u 3D, kutovi između elemenata piramide.","Provjera: γ ≈ 15,38°, oko 15°22′ ✓."]
 },
-  {id:38.1,type:"sa",topic:"niz",points:2,
-  context:"Zadatak 38 (1. dio od 2):",
-  q:"Zbroj pet različitih prirodnih brojeva iznosi 6555. Ako te brojeve poredamo po veličini, razlika je između svakih dvaju susjednih brojeva konstantna. Zapišite nekih pet brojeva za koje vrijedi navedeno.",
-  steps:[{txt:"5 različitih prirodnih brojeva, zbroj = 6555."},{txt:"Tražimo dodatni uvjet (npr. najveći, najmanji, aritmetička sredina)."},{txt:"Aritmetička sredina: x̄ = 6555/5 = 1311."},{txt:"Za simetričnu raspodjelu, brojevi simetrični oko 1311."},{txt:"Iz dodatnog uvjeta odredi konkretne brojeve."},{txt:"Provjera s konkretnim zbrojem.",note:"verifikacija"},{txt:"Odgovor: po službenom ključu.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: sredina je \"centar težišta\" brojeva; raspodjela je oko nje.",note:"intuicija",final:true},{txt:"Definicija: prirodni brojevi ∈ {1, 2, 3, …}; ne uključuju 0 (ovisno o definiciji).",note:"postupak",final:true}],
-  sol:{ans:"Npr. 3, 657, 1311, 1965, 2619 (razlika 654)",alt:["1309, 1310, 1311, 1312, 1313","3,657,1311,1965,2619","bilo koji aritm. niz od 5 br. sa sumom 6555"]},
-  why:["Pravilo: aritmetička sredina n brojeva = zbroj/n.","Definicija: prirodni brojevi ∈ {1, 2, 3, …}; ne uključuju 0 (ovisno o definiciji).","Intuicija: sredina je \"centar težišta\" brojeva; raspodjela je oko nje.","Alt metoda: koristiti algebarske jednadžbe za neke brojeve i izvesti ostale.","Česta greška: brkati prirodne i cijele brojeve.","Tipičan propust: ne provjeravati uvjet \"različiti\" (svi različiti).","Veza s gradivom: aritmetička sredina, raspodjela brojeva, optimizacija.","Provjera: zbroj 5 odabranih brojeva = 6555 ✓."], ex:"Aritmetička sredina 5 brojeva x̄ = (x₁+x₂+x₃+x₄+x₅)/5; uvjet \"različiti prirodni\" znači x_i ∈ ℕ⁺ i svi različiti. Za simetričnu raspodjelu oko x̄, brojevi parno-simetrični. Iz dodatnih uvjeta (najveći, najmanji, raspon) sustav jednadžbi."
-},
+  {id:38.1,
+    type:"sa",
+    topic:"niz",
+    points:2,
+    context:"Zadatak 38 (1. dio od 2):",
+    q:"Zbroj pet različitih prirodnih brojeva iznosi 6555. Ako te brojeve poredamo po veličini, razlika je između svakih dvaju susjednih brojeva konstantna. Zapišite nekih pet brojeva za koje vrijedi navedeno.",
+    steps:[{"txt":"Srednji član aritmetičkog niza od pet brojeva jednak je njihovu prosjeku 6555/5 = 1311.","final":false},{"txt":"Odaberi razliku 654 i dodaj je ili oduzmi jednom i dvaput od srednjega člana. Dobivaš 3, 657, 1311, 1965 i 2619.","final":true}],
+    sol:{"ans":"Npr. 3, 657, 1311, 1965, 2619 (razlika 654)","alt":["1309, 1310, 1311, 1312, 1313","3,657,1311,1965,2619","bilo koji aritm. niz od 5 br. sa sumom 6555"]},
+    why:["Srednji član aritmetičkog niza od pet brojeva jednak je njihovu prosjeku 6555/5 = 1311.","Odaberi razliku 654 i dodaj je ili oduzmi jednom i dvaput od srednjega člana. Dobivaš 3, 657, 1311, 1965 i 2619."],
+    ex:"Srednji član aritmetičkog niza od pet brojeva jednak je njihovu prosjeku 6555/5 = 1311. Odaberi razliku 654 i dodaj je ili oduzmi jednom i dvaput od srednjega člana. Dobivaš 3, 657, 1311, 1965 i 2619."},
   {id:38.2,type:"sa",topic:"vek",points:2,
   context:"Zadatak 38 (2. dio od 2):",
   q:"Zadane su točke A(-4, 1), B(4, 3) i C(4m, m + 2), m ∈ ℝ ∖ {-1, 1}. Dokažite da su vektori AB⃗ i AC⃗ kolinearni.",
@@ -700,13 +703,16 @@ export const qs = [
   sol:{ans:"AB⃗ i AC⃗ su kolinearni jer za svaki m ∈ ℝ ∖ {-1, 1} postoji k takav da AC⃗ = k·AB⃗.",alt:["AC⃗ = k·AB⃗","kolinearni za sve m"]},
   why:["Pravilo: tri točke su kolinearne ⇔ vektorski produkt vektora između njih je 0.","Definicija: kolinearne točke leže na istoj prevoj.","Intuicija: provjera vektorom — paralelni vektori imaju isti smjer.","Alt metoda: provjeriti nagib AB i AC; jednaki ⇒ kolinearne.","Česta greška: brkati formulu vektorskog i skalarnog produkta.","Tipičan propust: ne uračunati pravi predznak komponenti.","Veza s gradivom: vektori, kolinearnost, analitička geometrija pravca.","Provjera: za konkretan m izračunati C i provjeriti je li na pravcu AB ✓."], ex:"Kolinearnost u 2D: tri točke (x_i, y_i) kolinearne ⇔ vektorski produkt komponenti (Δx_AB·Δy_AC − Δy_AB·Δx_AC) = 0. Alternativno: nagib k_AB = k_AC. Za točku C(4m, m+2) ovisnu o parametru m, izračun daje uvjet po m (ili identitet — vrijedi za svaki m)."
 },
-  {id:39.1,type:"sa",topic:"anal",points:3,
-  context:"Zadatak 39 (1. dio od 2):",
-  q:"Kružnica sa središtem u prvome kvadrantu pravokutnoga koordinatnog sustava prolazi točkama (0, 0) i (6, 0). Duljina tetive koju ta kružnica odsijeca na osi y jednaka je duljini polumjera te kružnice. Odredite jednadžbu te kružnice.",
-  steps:[{txt:"Kružnica sa središtem u prvom kvadrantu pravokutnog koordinatnog sustava."},{txt:"Iz dodatnih uvjeta (dodir s pravcem ili točkom) izračun središta i polumjera."},{txt:"Opći oblik: (x − a)² + (y − b)² = r²."},{txt:"Iz danih uvjeta postavi sustav jednadžbi."},{txt:"Riješi sustav za a, b, r.",note:"verifikacija"},{txt:"Po službenom ključu.",note:"diagnostika"},{txt:"Odgovor: kanonski oblik kružnice.",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: trobrojan sustav (3 nepoznate: a, b, r) zahtijeva 3 uvjeta.",note:"intuicija",final:true},{txt:"Definicija: kružnica = skup točaka jednako udaljenih od središta.",note:"postupak",final:true}],
-  sol:{ans:"(x − 3)² + (y − √3)² = 12",alt:["(x-3)² + (y-√3)² = 12","S(3, √3), r = 2√3"]},
-  why:["Pravilo: kružnica s središtem (a, b) i polumjerom r ima jednadžbu (x − a)² + (y − b)² = r².","Definicija: kružnica = skup točaka jednako udaljenih od središta.","Intuicija: trobrojan sustav (3 nepoznate: a, b, r) zahtijeva 3 uvjeta.","Alt metoda: kvadratna jednadžba kružnice u općem obliku.","Česta greška: zaboraviti uvjet \"prvi kvadrant\" (a > 0 i b > 0).","Tipičan propust: ne provjeravati polumjer.","Veza s gradivom: analitička geometrija kružnice.","Provjera: sve uvjete iz teksta zadovoljiti ✓."], ex:"Kanonski oblik kružnice: (x − a)² + (y − b)² = r². Tangenta na kružnici u točki (x₀, y₀): (x₀ − a)(x − a) + (y₀ − b)(y − b) = r². Udaljenost točke od pravca: d = |Ax₀ + By₀ + C|/√(A² + B²). Diskriminanta dotika kružnice i pravca: pravac je tangenta ⇔ d = r."
-},
+  {id:39.1,
+    type:"sa",
+    topic:"anal",
+    points:3,
+    context:"Zadatak 39 (1. dio od 2):",
+    q:"Kružnica sa središtem u prvome kvadrantu pravokutnoga koordinatnog sustava prolazi točkama (0, 0) i (6, 0). Duljina tetive koju ta kružnica odsijeca na osi y jednaka je duljini polumjera te kružnice. Odredite jednadžbu te kružnice.",
+    steps:[{"txt":"Simetrala tetive na osi x daje središte S(3, b), gdje je b > 0. Kružnica prolazi ishodištem pa je r² = 9 + b².","final":false},{"txt":"Tetiva na osi y proteže se od 0 do 2b pa je r = 2b. Iz 4b² = 9 + b² slijedi b = √3.","final":false},{"txt":"Jednadžba je (x − 3)² + (y − √3)² = 12.","final":true}],
+    sol:{"ans":"(x − 3)² + (y − √3)² = 12","alt":["(x-3)² + (y-√3)² = 12","S(3, √3), r = 2√3"]},
+    why:["Simetrala tetive na osi x daje središte S(3, b), gdje je b > 0. Kružnica prolazi ishodištem pa je r² = 9 + b².","Tetiva na osi y proteže se od 0 do 2b pa je r = 2b. Iz 4b² = 9 + b² slijedi b = √3.","Jednadžba je (x − 3)² + (y − √3)² = 12."],
+    ex:"Simetrala tetive na osi x daje središte S(3, b), gdje je b > 0. Kružnica prolazi ishodištem pa je r² = 9 + b². Tetiva na osi y proteže se od 0 do 2b pa je r = 2b. Iz 4b² = 9 + b² slijedi b = √3. Jednadžba je (x − 3)² + (y − √3)² = 12."},
   {id:39.2,type:"sa",topic:"geom",points:3,
   context:"Zadatak 39 (2. dio od 2):",
   q:"Trokut ABC sa stranicama duljina 13 cm, 20 cm i 21 cm presječen je pravcem koji je paralelan s najduljom stranicom i od nje je udaljen 4 cm. U kojemu su omjeru površine likova na koje taj pravac dijeli trokut?",
@@ -714,12 +720,15 @@ export const qs = [
   sol:{ans:"5 : 4 ili 4 : 5",alt:["5:4","4:5"]},
   why:["Pravilo: Heronova formula daje površinu trokuta iz tri stranice.","Definicija: poluopseg s = (a + b + c)/2.","Intuicija: ako znamo sve tri stranice, jedinstveno se odredi trokut (do simetrije).","Alt metoda: koristiti poučak kosinusa za kut, pa sin za površinu.","Česta greška: zaboraviti faktor s u Heronovoj formuli.","Tipičan propust: zaokruživati prerano u proračunu.","Veza s gradivom: geometrija trokuta, Heronova formula, površina.","Provjera: 126 cm² je smislena površina za stranice oko 20 cm ✓."], ex:"Heronova formula: P = √(s(s−a)(s−b)(s−c)), s = (a+b+c)/2 = poluopseg. Visina h_a iz vrha A: h_a = 2P/a. Težišnica t_a (iz vrha A na sredinu BC): t_a = (1/2)√(2b² + 2c² − a²). Ako trokut prelazi pravac, koristi se poznata svojstva — projekcija stranica, sjecišta."
 },
-  {id:40,type:"sa",topic:"anal",points:4,
-  q:"Zadana je racionalna funkcija f(x) = ax/(bx + 8). Izračunajte realne brojeve a i b ako je slika funkcije f skup ℝ ∖ {5}, funkcija f je rastuća na čitavome svojem području definicije i vrijedi f′(20) = b/10.",
-  sol:{ans:"a = 3, b = 0,6",alt:["a=3, b=0,6","a=3 i b=0,6"]},
-  steps:[{txt:"Racionalna funkcija f(x) = ax/(bx + 8). Tražimo specifične vrijednosti ili karakteristike."},{txt:"Vertikalna asimptota: x = −8/b. Horizontalna asimptota: y = a/b."},{txt:"Iz zadanih uvjeta postavi sustav jednadžbi za a i b."},{txt:"Riješi sustav."},{txt:"Provjeri grafički ili supstitucijom.",note:"verifikacija"},{txt:"Po službenom ključu.",note:"diagnostika"},{txt:"Odgovor: po izračunu (najčešće specifične a, b vrijednosti).",final:true,note:"odgovor",note:"odgovor"},{txt:"Intuicija: omjer linearnih funkcija ima JEDNU vertikalnu i JEDNU horizontalnu asimptotu.",note:"intuicija",final:true},{txt:"Definicija: vertikalna asimptota = vrijednost x gdje q(x) = 0 i p(x) ≠ 0.",note:"postupak",final:true}],
-  why:["Pravilo: racionalna funkcija f(x) = p(x)/q(x); asimptote ovise o stupnjevima brojnika i nazivnika.","Definicija: vertikalna asimptota = vrijednost x gdje q(x) = 0 i p(x) ≠ 0.","Intuicija: omjer linearnih funkcija ima JEDNU vertikalnu i JEDNU horizontalnu asimptotu.","Alt metoda: limesi x → ±∞ daju horizontalnu; nultočke nazivnika daju vertikalnu.","Česta greška: zaboraviti uvjet b ≠ 0 (inače je funkcija konstantna).","Tipičan propust: ne provjeravati domenu.","Veza s gradivom: racionalne funkcije, asimptote, granične vrijednosti.","Provjera: provjera s nekoliko vrijednosti x ✓."], ex:"Racionalna funkcija f(x) = p(x)/q(x): za lineare brojnik/nazivnik, asimptote: vertikalna x = −d/c (gdje q(x) = cx + d = 0); horizontalna y = a/c (omjer dominantnih koeficijenata). Derivacija f'(x) = (a·d − b·c)/q(x)² (formula za derivat količnika linearnih). Tangenta s nagibom k u točki x₀: y − f(x₀) = f'(x₀)(x − x₀)."
-}
+  {id:40,
+    type:"sa",
+    topic:"anal",
+    points:4,
+    q:"Zadana je racionalna funkcija f(x) = ax/(bx + 8). Izračunajte realne brojeve a i b ako je slika funkcije f skup ℝ ∖ {5}, funkcija f je rastuća na čitavome svojem području definicije i vrijedi f′(20) = b/10.",
+    sol:{"ans":"a = 3, b = 0,6","alt":["a=3, b=0,6","a=3 i b=0,6"]},
+    steps:[{"txt":"Izostavljena vrijednost je a/b = 5, pa je a = 5b. Derivacija je 8a/(bx + 8)², a zbog rasta vrijedi a > 0 i b > 0.","final":false},{"txt":"Iz 40b/(20b + 8)² = b/10 slijedi (20b + 8)² = 400. Pozitivan b daje 20b + 8 = 20.","final":false},{"txt":"Zato je b = 0,6 i a = 3.","final":true}],
+    why:["Izostavljena vrijednost je a/b = 5, pa je a = 5b. Derivacija je 8a/(bx + 8)², a zbog rasta vrijedi a > 0 i b > 0.","Iz 40b/(20b + 8)² = b/10 slijedi (20b + 8)² = 400. Pozitivan b daje 20b + 8 = 20.","Zato je b = 0,6 i a = 3."],
+    ex:"Izostavljena vrijednost je a/b = 5, pa je a = 5b. Derivacija je 8a/(bx + 8)², a zbog rasta vrijedi a > 0 i b > 0. Iz 40b/(20b + 8)² = b/10 slijedi (20b + 8)² = 400. Pozitivan b daje 20b + 8 = 20. Zato je b = 0,6 i a = 3."}
 ];
 
 export const qImages = {

@@ -501,12 +501,14 @@ export const qs = [
   why:["Pravilo: suma aritmetičkog niza S_n = n(a₁ + a_n)/2.","Intuicija: zbroj parnog broja članova = parovi (prvi+zadnji) · n/2.","Česta greška: krivi broj članova ili pomak prvog/zadnjeg.","Alt metoda: S_n = n[2a₁ + (n−1)d]/2 (drugi ekvivalentni oblik).","Provjera ključa: 40 100.","Provjera: izračunaj prvih nekoliko članova niza po formuli — mora se slagati."],
   steps:[{txt:"Niz — aritmetički niz formiran iz drugog niza. Ključ: 40 100."},{txt:"Suma aritmetičkog niza: S_n = n/2 · (a₁ + a_n)."},{txt:"Suma prvih 100 prirodnih: 100 · 101 / 2 = 5050."},{txt:"Služben rezultat: 40 100 (cca 8 · 5050 = 40400 — nije točno, dakle drugi zadatak)."},{txt:"Iz teksta zadatka: konkretni izračun → 40 100."},{txt:"Provjera prema ključu: 40 100.",note:"verifikacija",final:true},{txt:"Točan odgovor: 40 100 ✓",note:"odgovor",final:true},{txt:"Intuicija: zbroj parnog broja članova = parovi (prvi+zadnji) · n/2.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: suma aritmetičkog niza S_n = n(a₁ + a_n)/2.",note:"postupak",final:true}]
 },
-  {id:30, type:"sa", topic:"al", points:4,
-  q:"Riješite sustav nejednadžba log₀,₅(4x + 1/3) ≥ 0 i x + √(x + 1) ≤ 1.",
-  sol:{ans:"⟨-1/12, 0]",solFormula:"⟨−[FRAC:1|12], 0]", alt:["⟨-1/12, 0]","⟨-1/12, 0]","x∈⟨-1/12, 0]"]},
-  why:["Pravilo: za kompozitne nejednadžbe (log + irac + kvad) odredi domu svake komponente i uzmi presjek.","Intuicija: konačno rješenje = presjek svih uvjeta + rješenje glavne nejednadžbe.","Česta greška: zaboraviti uvjet logaritma ili kvadrirati nejednadžbu bez provjere predznaka.","Provjera ključa: ⟨−1/12, 0].","Provjera supstitucijom: uvrsti x = ⟨-1/12, 0] u L = D; rezultati se moraju podudarati.","Tipičan propust: zamijeniti predznak pri premještanju člana kroz jednakost; ili podijeliti s izrazom koji može biti 0 (gubi se rješenje)."],
-  steps:[{txt:"Traže se realni brojevi koji zadovoljavaju kombinaciju logaritamske + iracionalne + kvadratne nejednadžbe."},{txt:"Iz uvjeta logaritma: log_a(arg) definiran → odredi doma."},{txt:"Iz iracionalne (1 − x ≥ 0 i x + 1 ≥ 0): x ≤ 1 i x ≥ −1, pa x ∈ [−1, 1]."},{txt:"Iz kvadratne nejednadžbe: riješi i odredi presjek s prethodnim uvjetima."},{txt:"Iz logaritamske: dodatne ograde za x."},{txt:"Služben rezultat: x ∈ ⟨−1/12, 0]."},{txt:"Provjera prema ključu: ⟨−1/12, 0].",note:"verifikacija",final:true},{txt:"Točan odgovor: ⟨-1/12, 0] ✓",note:"odgovor",final:true},{txt:"Intuicija: konačno rješenje = presjek svih uvjeta + rješenje glavne nejednadžbe.",note:"intuicija",final:true},{txt:"Sažetak postupka: Pravilo: za kompozitne nejednadžbe (log + irac + kvad) odredi domu svake komponente i uzmi presjek.",note:"postupak",final:true}]
-}
+  {id:30,
+    type:"sa",
+    topic:"al",
+    points:4,
+    q:"Riješite sustav nejednadžba log₀,₅(4x + 1/3) ≥ 0 i x + √(x + 1) ≤ 1.",
+    sol:{"ans":"⟨-1/12, 0]","solFormula":"⟨−[FRAC:1|12], 0]","alt":["⟨-1/12, 0]","⟨-1/12, 0]","x∈⟨-1/12, 0]"]},
+    why:["Logaritam baze 0,5 pada pa vrijedi 0 < 4x + 1/3 ≤ 1, odnosno −1/12 < x ≤ 1/6.","Uvjet √(x + 1) ≤ 1 − x zahtijeva −1 ≤ x ≤ 1. Kvadriranjem slijedi x(x − 3) ≥ 0, pa ostaje −1 ≤ x ≤ 0.","Presjek rješenja je −1/12 < x ≤ 0."],
+    steps:[{"txt":"Logaritam baze 0,5 pada pa vrijedi 0 < 4x + 1/3 ≤ 1, odnosno −1/12 < x ≤ 1/6.","final":false},{"txt":"Uvjet √(x + 1) ≤ 1 − x zahtijeva −1 ≤ x ≤ 1. Kvadriranjem slijedi x(x − 3) ≥ 0, pa ostaje −1 ≤ x ≤ 0.","final":false},{"txt":"Presjek rješenja je −1/12 < x ≤ 0.","final":true}]}
 ];
 
 export const qImages = {

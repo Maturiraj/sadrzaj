@@ -1,0 +1,15 @@
+namespace atomic_practice
+
+/// Public, one-based option identifiers in the order supplied by the author.
+pub fn option_id(index: u64) -> str {
+    "o${index + 1}"
+}
+
+pub fn option_ids(count: u64) -> str {
+    let ids = ""
+    for i in 0..count {
+        if i > 0 { ids.push(",") }
+        ids.push(option_id(i))
+    }
+    ids
+}
